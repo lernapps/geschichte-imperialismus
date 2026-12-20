@@ -5,59 +5,57 @@ description: Use for any content work in this app - researching, writing, extend
 
 # Content guide of this app
 
-<!--
-Skeleton. Delete this comment when you fill the guide.
-- When: after the plan is confirmed, before any content. Replace every placeholder comment below; none may remain
-  (`lernapps check`, rule app-content-guide, fails once the plan is in Commit).
-- Keep the headings.
-- Concrete, for an agent without your conversation: files, ids, data files, one example.
-  - No: "Use varied exercises with figures where they help."
-  - Yes: "Every page ends with section `uebung`: one `generated` exercise of pattern 'Ohmsches Gesetz' from
-    `src/data/widerstaende.yaml`, one `matching` of symbols and parts."
-- Content decision changes → update this file in the same commit.
-- Public: no personal data, no goals of one learner.
--->
+Explainer "Imperialismus: Europa teilt die Welt" (Epic Geschichte lernapps/apps#546, Issue #518). Strand `geschichte/weltkrieg-weimar`. Built so far: Kapitel 1 `wettlauf`. Kapitel 2 „Deutsche Kolonien“ (competency `deutsche-kolonien`) folgt als Inkrement.
 
 ## Curriculum
 
-<!-- FILL IN: Land, Schulform, Jahrgang; orientation (Lehrplan: document, issuer, year, address, page and unit per
-part; welcome, not required); where the creator's material differs, and which one the app follows. -->
+Geschichte, Sekundarstufe I, Bundesländer mit verschiedenem Zeitpunkt; deshalb keine Klassenstufe in Titeln und Texten. Vorgabe: gemeinsame Regeln des Epics (Branch `vorgaben`: `konzepte/epic/regeln.md`, `konzepte/epic/issues/518.md`). Lehrpläne HE, BY, NW sind Orientierung, nicht Pflicht.
 
 ## Competencies
 
-<!-- FILL IN: every competency as "Ich kann …", grouped by chapter; per competency: page or round (file, id),
-exercise ids. -->
+Kapitel `wettlauf` (`src/wettlauf/`):
+- `imperialismus` „Ich kann Motive des Imperialismus erklären …“: `weltkarte.yaml` (Karte, Begriffe; Übungen staat-kolonie, neu-dazu, kolonie-frei, reihenfolge, schaetzung) und `motive.yaml` (zitat-motiv, rhodes-bote, sicht-naoroji, rassismus-stimmt).
+- `aufteilung-afrikas` „Ich kann beschreiben, wie europäische Staaten um 1900 Afrika unter sich aufteilten“: `berliner-konferenz.yaml` (wer-fehlte, beschluesse, aethiopien, karikatur-fehlt, reihenfolge) und `afrika-karte.yaml` (unabhaengig, groesste, land-macht, lineal, grenzen-aendern).
+- `leben-in-den-kolonien` „Ich kann an einem Beispiel beschreiben, was die Kolonialherrschaft bedeutete“: `leben-unter-herrschaft.yaml` (geiseln, sicht, kongo-reihenfolge, kritik) und `heute.yaml` (spur-ursache, belege, urteilsart, heute-folgen).
+- `recap.yaml`: Sammel-Wiederholung für `industrialisierung-deutschland` und `liberalismus-und-nationalismus`.
 
 ## Content structure
 
-<!-- FILL IN: how a chapter, page or round is built: sections or question groups in order, ids or titles, what
-each holds; length. -->
+Jede Seite: Abschnitte `einstieg` (Ziel in zwei Sätzen, Zeitstrahl, erste Aufgabe oder Quelle), Erklärung (Abschnitt-IDs je nach Inhalt), `uebung` (4–5 Übungen verschiedener Art). Jede Seite zeigt den Zeitstrahl (G-01, Abschnitt 1880–1914, Name „Kolonien“ kurz wegen Rand bei 360 px). Leitfrage steht auf `weltkarte` und `heute` (Urteil). Höchstens 350 Wörter Text je Seite; nie fünf Textblöcke hintereinander.
 
 ## Terminology
 
-<!-- FILL IN: terms used and avoided (why); units, notation; how learners are addressed; glossary terms with
-wording. -->
+Du-Form, einfache Sprache. „Kolonisierte“ (Menschen in einer Kolonie), „Kolonialmacht“, „Imperialismus“. Glossar (je einmal in der App definiert): Kolonie, Imperialismus (`weltkarte`), Rassismus (`motive`), Zwangsarbeit (`leben-unter-herrschaft`), Benin-Bronzen (`heute`). Wo ein Begriff auf einer anderen Seite wieder vorkommt, kurz im Text erklären. Wörter wie „Eingeborene“ nur im Zitat einer Quelle. Rassistische Aussagen stehen nur als Quelle der Zeit mit Einordnung.
 
 ## Exercise patterns
 
-<!-- FILL IN: per pattern: name, competency, archetype form (block or question type, fixed parts, what varies),
-one example (file, id), data file. -->
+- Quelle einem Motiv zuordnen: `matching` mit Zitat links, Motiv rechts (motive, zitat-motiv).
+- Wessen Sicht: `matching` Aussage -> Sprecher (leben-unter-herrschaft, sicht).
+- Karte lesen: Übung fragt nach Wissen, das die `KarteAnzeige` der Seite zeigt (weltkarte, neu-dazu; afrika-karte, land-macht).
+- Reihenfolge: `ordering` ohne Zahl in den Optionen; Jahre stehen in der Rückmeldung.
+- Urteil: `multiple-choice` Belege, `single-choice` Urteilsart (heute).
+- Falsche Optionen sind glaubhaft und ähnlich lang.
 
 ## Figures
 
-<!-- FILL IN: figure kinds and images, for what; conventions (colours, labels, units, orientation, sizes); alt
-texts and captions; image origin and licence. -->
+- `ZeitstrahlAnzeige` (G-01) und `KarteAnzeige` (G-02), kopiert aus lernapps/geschichte-zeit-und-quellen und lernapps/geschichte-griechenland (Vorgaben-Branch, Herkunft im Dateikopf). Beide zeigen nur.
+- Karten: Grundkarte Welt `src/data/welt-grundkarte.yaml`; Gebiete `src/data/kolonien-gebiete.yaml` (erzeugt aus Längen- und Breitengraden, eigene grobe Zeichnung, kein Atlas abgezeichnet); Orte `kolonien-orte.yaml`. Muster 1 Großbritannien, 2 Frankreich, 3 Deutsches Reich, 4 Belgien, 5 Portugal, 6 Italien und Niederlande. Zwei Stände: um 1880, um 1914; „… dazu“-Gebiete sind neu.
+- `images/konferenztisch.svg`: eigene schematische Zeichnung, `labelled-figure`, Beschriftung als Marker A bis C, Alt-Text nennt alle Teile. Keine Nachzeichnung eines historischen Bildes. Die Rhodes-Karikatur ist nur beschrieben (Wikimedia Commons war nicht erreichbar), mit Kärtchen.
 
 ## Sources
 
-<!-- FILL IN: sources linked or relied on (Lehrplan, second explanations, videos, articles), how verified, what
-is left out; the creator's material stays local, never committed. -->
+Casement-Bericht 1904 (Project Gutenberg 50573, gemeinfrei, im Volltext geprüft: Wortwechsel mit dem Wachposten, Chamberlain-Zitat der Kongo-Regierung). Ferry 1885, Rhodes 1895, Bülow 1897, Salisbury 1890, Menelik II. 1891: Wortlaut aus der Überlieferung, eigene Übersetzung, in `source` benannt; **Menelik und Salisbury sind nicht am Original geprüft**. Naoroji 1901 nur nacherzählt. Fakten: Berliner Konferenz 15.11.1884–26.2.1885, 14 Teilnehmerstaaten; Adwa 1896; Benin 1897, Rückgabe der Besitzrechte 2022. Opferzahlen im Kongo werden nicht genannt, nur „strittig, mehrere Millionen“.
 
 ## Adding a chapter or round
 
-<!-- FILL IN: the steps for a new chapter (explainer) or round (quiz), in order, with the files: competencies,
-content, exercises from the patterns, entry topics, check, commit. -->
+1. Neue Datei `src/<kapitel>/<seite>.yaml`, in `pages` der `chapter.yaml` eintragen, Kompetenz-ID aus der Lernlandkarte.
+2. Zeitstrahl-Block wie in `weltkarte.yaml` kopieren, Abschnitt anpassen (Name kurz).
+3. Quellen mit Kärtchen (`table`, Fragen Was? Wer? Wann? Für wen? Warum? Überrest oder Tradition?) und mindestens eine Stimme der Kolonisierten.
+4. Übungen nach den Mustern oben; 1 bis 3 ihrer Übungen in `selfAssessment` aufnehmen, wie Skill `lernapps-explainer-self-assessment` sagt.
+5. `npx vp check --fix`, `npx --no -- lernapps check`, Commit.
+Kapitel 2 „Deutsche Kolonien“: Karte der deutschen Kolonien mit `KarteAnzeige` (Ausschnitt), Herero und Nama mit Stimmen (Quellen der Betroffenen), Spuren in der eigenen Stadt, Debatte um Anerkennung und Rückgabe.
 
 ## Rules learned from mistakes
 
-<!-- FILL IN: one line per rule with the mistake it came from. "None yet." until the first. -->
+- Der Balkenname der `ZeitstrahlAnzeige` läuft bei 360 px über den Rand, wenn der Abschnitt rechts liegt: kurzer Name („Kolonien“).
+- Eine Tabelle mit drei Spalten wird bei 360 px zu breit: zwei Spalten.

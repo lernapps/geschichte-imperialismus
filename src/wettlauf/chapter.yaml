@@ -6,3 +6,25 @@ summary:
   de: "Warum teilten europäische Staaten um 1900 die Welt unter sich auf, und was bedeutete das für die Menschen dort?"
   en: "Why did European states divide the world up among themselves around 1900, and what did this mean for the people living there?"
 pages: [recap, weltkarte, motive, berliner-konferenz, afrika-karte, leben-unter-herrschaft, heute]
+selfAssessment:
+  pages:
+    - exercises:
+        - /wettlauf/weltkarte/#staat-kolonie
+        - /wettlauf/weltkarte/#kolonie-frei
+        - /wettlauf/weltkarte/#reihenfolge
+    - exercises:
+        - /wettlauf/motive/#zitat-motiv
+        - /wettlauf/motive/#rassismus-stimmt
+    - exercises:
+        - /wettlauf/berliner-konferenz/#wer-fehlte
+        - /wettlauf/berliner-konferenz/#beschluesse
+        - /wettlauf/berliner-konferenz/#aethiopien
+    - exercises:
+        - /wettlauf/afrika-karte/#land-macht
+        - /wettlauf/afrika-karte/#lineal
+    - exercises:
+        - /wettlauf/leben-unter-herrschaft/#sicht
+        - /wettlauf/leben-unter-herrschaft/#kongo-reihenfolge
+    - exercises:
+        - /wettlauf/heute/#spur-ursache
+        - /wettlauf/heute/#belege

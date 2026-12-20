@@ -82,6 +82,7 @@ blocks:
             - id: s1914
               name: { de: "Um 1914", en: "About 1914" }
               ausschnitt: { west: -20, ost: 52, sued: -36, nord: 38 }
+              orte: [aethiopien, liberia]
               gebiete: [gb-alt, gb-neu, fr-alt, fr-neu, de-neu, be-neu, pt-alt, it-neu, nl-alt]
               satz:
                 de: "Um 1914: dazu Deutschland, Belgien und Italien. Großbritannien und Frankreich haben große Teile Afrikas und Südostasiens dazugewonnen."
