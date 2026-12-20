@@ -1,0 +1,21 @@
+# Orte der Karten zu Kolonialreichen (Längen- und Breitengrade in der Projektion der Grundkarte Welt)
+- id: berlin
+  name: { de: Berlin, en: Berlin }
+  x: 537.2
+  y: 69.3
+- id: kapstadt
+  name: { de: Kapstadt, en: Cape Town }
+  x: 551.1
+  y: 259.4
+- id: kairo
+  name: { de: Kairo, en: Cairo }
+  x: 586.7
+  y: 118.8
+- id: addis
+  name: { de: Addis Abeba, en: Addis Ababa }
+  x: 607.5
+  y: 165.0
+- id: benin
+  name: { de: Benin-Stadt, en: Benin City }
+  x: 515.6
+  y: 170.9

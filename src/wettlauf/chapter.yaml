@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Wettlauf um die Welt
+  en: The race for the world
+summary:
+  de: "Warum teilten europäische Staaten um 1900 die Welt unter sich auf, und was bedeutete das für die Menschen dort?"
+  en: "Why did European states divide the world up among themselves around 1900, and what did this mean for the people living there?"
+pages: [weltkarte]

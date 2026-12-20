@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+format: 2
+strand: geschichte/weltkrieg-weimar
+title:
+  de: "Imperialismus: Europa teilt die Welt"
+  en: "Imperialism: Europe divides the world"
+intro:
+  de: |
+    Um 1900 beherrschten wenige europäische Staaten, auch das Deutsche Reich, große Teile von Afrika und Asien. Du liest eine Weltkarte, hörst Stimmen aus der Zeit und fragst: Wer saß am Tisch, wer nicht? Was bedeutete die Herrschaft für die Menschen in den Kolonien? Und was davon wirkt bis heute?
+  en: |
+    About 1900 a few European states, including the German Empire, ruled large parts of Africa and Asia. You read a world map, hear voices from the time and ask: who sat at the table, and who did not? What did this rule mean for the people in the colonies? And what still has an effect today?
+languages: [de, en]
+chapters: [wettlauf]
+sources:
+  - title:
+      {
+        de: "Bericht von Roger Casement über den Kongo-Freistaat, 1904 (Project Gutenberg)",
+        en: "Report of Roger Casement on the Congo Free State, 1904 (Project Gutenberg)",
+      }
+    url: "https://www.gutenberg.org/ebooks/50573"
+  - title: { de: "Natural Earth: Karten (gemeinfrei)", en: "Natural Earth: maps (public domain)" }
+    url: "https://www.naturalearthdata.com/"
