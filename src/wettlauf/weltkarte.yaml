@@ -69,7 +69,7 @@ blocks:
         component: ZeitstrahlAnzeige
         props:
           massstab: gross
-          abschnitt: { von: 1880, bis: 1914, name: { de: Imperialismus, en: Imperialism } }
+          abschnitt: { von: 1880, bis: 1914, name: { de: Kolonien, en: Colonies } }
           frueher:
             - { name: { de: Industrialisierung, en: Industrialisation }, jahr: 1850 }
             - { name: { de: Reichsgründung, en: German Empire }, jahr: 1871 }

@@ -1,0 +1,37 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Das brauchst du hier
+  en: What you need here
+description:
+  de: "Kurze Wiederholung: Industrialisierung in Deutschland, Liberalismus und Nationalismus."
+  en: "A short recap: industrialisation in Germany, liberalism and nationalism."
+recap: [geschichte/industrialisierung-deutschland, geschichte/liberalismus-und-nationalismus]
+blocks:
+  - type: text
+    text:
+      de: |
+        Kannst du das schon? **Industrialisierung in Deutschland:** Ich kann erklären, wie die Industrialisierung in Deutschland ablief und welche Rolle die Eisenbahn und der Zollverein dabei spielten. Fabriken stellten viel mehr Waren her als Handwerker. Dafür brauchten sie Rohstoffe und Käufer.
+
+        **Liberalismus und Nationalismus:** Ich kann erklären, was Liberale und Nationale im 19. Jahrhundert forderten. Viele Menschen wollten einen eigenen Nationalstaat und waren stolz auf ihre Nation. Das Deutsche Reich entstand 1871.
+      en: |
+        Can you do this already? **Industrialisation in Germany:** I can explain how industrialisation went in Germany and what role the railway and the customs union played. Factories made far more goods than craftspeople. They needed raw materials and buyers.
+
+        **Liberalism and nationalism:** I can explain what liberals and nationalists demanded in the 19th century. Many people wanted a nation state of their own and were proud of their nation. The German Empire was founded in 1871.
+  - type: self-test
+    question:
+      de: "Was brauchten Fabriken besonders dringend, um viele Waren herzustellen und zu verkaufen?"
+      en: "What did factories especially need in order to make and sell many goods?"
+    options:
+      - text:
+          { de: "Rohstoffe und Märkte, auf denen man verkaufen kann", en: "Raw materials and markets on which to sell" }
+        correct: true
+        info:
+          { de: "Genau, das wird im Imperialismus wichtig.", en: "Exactly, and that becomes important in imperialism." }
+      - text: { de: "Möglichst wenig Maschinen", en: "As few machines as possible" }
+        correct: false
+        info: { de: "Maschinen machten die Fabrik aus.", en: "Machines were what made a factory." }
+      - text: { de: "Nur Handwerker, die alles von Hand machen", en: "Only craftspeople who make everything by hand" }
+        correct: false
+        info: { de: "Fabriken ersetzten viel Handarbeit.", en: "Factories replaced much handwork." }
+    right: { de: "Richtig. Damit fängt die erste Seite an.", en: "Right. The first page starts from this." }
+    wrong: { de: "Lies die Wiederholung noch einmal.", en: "Read the recap once more." }

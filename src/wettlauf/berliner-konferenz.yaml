@@ -1,0 +1,295 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: "Die Berliner Konferenz: Wer saß am Tisch?"
+  en: "The Berlin Conference: who sat at the table?"
+description:
+  de: "Die Berliner Konferenz 1884/85 mit der Frage lesen, wer mitentschied und wer nicht, und eine Bildquelle prüfen."
+  en: "Read the Berlin Conference of 1884/85 by asking who took part in the decisions and who did not, and test a picture source."
+competencies: [aufteilung-afrikas]
+blocks:
+  - type: section
+    id: einstieg
+    title: { de: "Ein Tisch in Berlin", en: "A table in Berlin" }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Nach dieser Seite kannst du erklären, wie Europa Afrika aufteilte, und auch sagen, wer dabei fehlte. Die Seite davor hat gezeigt, was die Staaten wollten. Jetzt geht es um ein Treffen im Winter 1884/85.
+
+            Der deutsche Reichskanzler Otto von Bismarck lud 14 Staaten nach Berlin ein: europäische Staaten, das Osmanische Reich und die USA. Die Berliner Konferenz tagte vom 15. November 1884 bis zum 26. Februar 1885. Das Bild ist eine eigene Zeichnung zur Sitzordnung, keine Nachzeichnung eines historischen Bildes.
+          en: |
+            After this page you can explain how Europe divided Africa, and also say who was missing. The page before showed what the states wanted. Now it is about a meeting in the winter of 1884/85.
+
+            The German chancellor Otto von Bismarck invited 14 states to Berlin: European states, the Ottoman Empire and the USA. The Berlin Conference met from 15 November 1884 to 26 February 1885. The picture is our own drawing of the seating, not a copy of a historical picture.
+      - type: vue-component
+        component: ZeitstrahlAnzeige
+        props:
+          massstab: gross
+          abschnitt: { von: 1880, bis: 1914, name: { de: Kolonien, en: Colonies } }
+          frueher:
+            - { name: { de: Industrialisierung, en: Industrialisation }, jahr: 1850 }
+            - { name: { de: Reichsgründung, en: German Empire }, jahr: 1871 }
+          ereignisse:
+            - { name: { de: Berliner Konferenz, en: Berlin Conference }, jahr: 1884 }
+          texte:
+            massstab: { de: "Maßstab: die Neuzeit", en: "Scale: modern times" }
+            kaestchen: { de: "Maßstab: Epochen.", en: "Scale: periods." }
+            satz:
+              de: "Zeitstrahl der Neuzeit. Hervorgehoben ist der Imperialismus von 1880 bis 1914. Davor liegen die deutsche Reichsgründung 1871 und die Industrialisierung."
+              en: "Timeline of modern times. Highlighted is imperialism from 1880 to 1914. Before it come the founding of the German Empire in 1871 and industrialisation."
+            ur: { de: "Ur­ge­schich­te", en: "Pre­his­tory" }
+            antike: { de: "Antike", en: "Ancient times" }
+            mittelalter: { de: "Mittel­alter", en: "Middle Ages" }
+            neuzeit: { de: "Neuzeit", en: "Modern times" }
+            schrift: { de: "ca. 3000 v. Chr.", en: "about 3000 BC" }
+            christi: { de: "Christi Geburt", en: "Birth of Christ" }
+            heute: { de: "heute", en: "today" }
+            vChr: { de: "v. Chr.", en: "BC" }
+            ereignisse: { de: "Eingetragen:", en: "Marked:" }
+            davor: { de: "Davor schon eingetragen:", en: "Already marked before:" }
+        nojs:
+          de: "Zeitstrahl der Neuzeit. Hervorgehoben ist der Imperialismus von 1880 bis 1914. Davor: Industrialisierung um 1850 und Reichsgründung 1871. Im Abschnitt: die Berliner Konferenz 1884."
+          en: "Timeline of modern times. Highlighted is imperialism from 1880 to 1914. Before it: industrialisation about 1850 and the German Empire in 1871. Inside: the Berlin Conference in 1884."
+      - type: labelled-figure
+        image: images/konferenztisch.svg
+        alt:
+          de: "Zeichnung eines langen Tisches von oben. Oben und unten sitzen blau markierte Delegierte aus 13 Staaten, rechts unten ein lila markierter Delegierter des Osmanischen Reichs. Am rechten Tischende ist ein gestrichelter roter Kreis ohne Person: der Platz, den kein Vertreter Afrikas einnahm."
+          en: "Drawing of a long table seen from above. Above and below sit delegates marked blue from 13 states, bottom right one marked purple from the Ottoman Empire. At the right end of the table is a dashed red circle with nobody in it: the place that no representative of Africa took."
+        caption:
+          de: "Schematische Sitzordnung der Konferenz, eigene Zeichnung."
+          en: "Schematic seating of the conference, own drawing."
+        source: { de: "eigene Zeichnung", en: "own drawing" }
+        licence: CC0-1.0
+        labels:
+          - {
+              marker: A,
+              x: 21,
+              y: 25,
+              text:
+                {
+                  de: "Delegierte aus 12 europäischen Staaten und den USA",
+                  en: "Delegates from 12 European states and the USA",
+                },
+            }
+          - {
+              marker: B,
+              x: 81,
+              y: 75,
+              text: { de: "Delegierter des Osmanischen Reichs", en: "Delegate of the Ottoman Empire" },
+            }
+          - {
+              marker: C,
+              x: 91,
+              y: 50,
+              text:
+                {
+                  de: "Der Platz, den kein Vertreter Afrikas einnahm",
+                  en: "The place that no representative of Africa took",
+                },
+            }
+      - type: single-choice
+        id: wer-fehlte
+        text:
+          de: "Wer entschied auf der Berliner Konferenz 1884/85 über Regeln für Afrika mit, und wer nicht?"
+          en: "Who took part in deciding rules for Africa at the Berlin Conference of 1884/85, and who did not?"
+        options:
+          - text:
+              {
+                de: "Europäische Staaten, die USA und das Osmanische Reich, aber keine afrikanischen Herrscher",
+                en: "European states, the USA and the Ottoman Empire, but no African rulers",
+              }
+            correct: true
+            info:
+              {
+                de: "Kein afrikanisches Reich und keine afrikanische Gemeinschaft war eingeladen.",
+                en: "No African kingdom and no African community was invited.",
+              }
+          - text:
+              {
+                de: "Europäische Staaten und afrikanische Herrscher gemeinsam, aber ohne die USA",
+                en: "European states and African rulers together, but without the USA",
+              }
+            correct: false
+            info:
+              {
+                de: "Die USA waren dabei, afrikanische Herrscher nicht.",
+                en: "The USA took part, African rulers did not.",
+              }
+          - text:
+              {
+                de: "Nur die Staaten, die schon Kolonien in Afrika hatten",
+                en: "Only the states that already had colonies in Africa",
+              }
+            correct: false
+            info:
+              {
+                de: "Es kamen auch Staaten ohne Kolonien dort, etwa die USA und Russland.",
+                en: "States without colonies there came too, such as the USA and Russia.",
+              }
+        explanation:
+          de: "Über Afrika wurde ohne die Menschen in Afrika beraten. Das gilt als Kern der Kritik an der Konferenz."
+          en: "Africa was discussed without the people of Africa. This is the heart of the criticism of the conference."
+  - type: section
+    id: ergebnis
+    title: { de: "Was die Konferenz beschloss", en: "What the conference decided" }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Die Konferenz teilte Afrika **nicht** auf einer Karte auf. Sie legte Spielregeln fest. Der Handel auf den Flüssen Kongo und Niger sollte frei sein. Und: Ein Staat durfte Küstengebiet nur beanspruchen, wenn er es **wirklich besetzte** („effektive Besetzung“). Danach rannten die Staaten los, um ins Landesinnere zu kommen und Land zu sichern. Der Wettlauf um Afrika begann.
+          en: |
+            The conference did **not** divide Africa up on a map. It laid down rules. Trade on the rivers Congo and Niger should be free. And: a state could claim coastal land only if it **really occupied** it (“effective occupation”). After that the states rushed inland to secure land. The race for Africa began.
+      - type: multiple-choice
+        id: beschluesse
+        text:
+          de: "Was beschloss die Berliner Konferenz 1884/85?"
+          en: "What did the Berlin Conference of 1884/85 decide?"
+        options:
+          - text:
+              {
+                de: "Der Handel auf Kongo und Niger sollte frei sein.",
+                en: "Trade on the Congo and the Niger should be free.",
+              }
+            correct: true
+            info: { de: "Das war einer der Beschlüsse.", en: "That was one of the decisions." }
+          - text:
+              {
+                de: "Küstengebiet beanspruchen durfte nur, wer es wirklich besetzte.",
+                en: "Only a state that really occupied a coast could claim it.",
+              }
+            correct: true
+            info: { de: "Diese Regel löste den Wettlauf aus.", en: "This rule set off the race." }
+          - text: { de: "Afrikanische Herrscher bekamen ein Mitspracherecht.", en: "African rulers got a say." }
+            correct: false
+            info: { de: "Sie waren nicht eingeladen.", en: "They were not invited." }
+          - text:
+              {
+                de: "Afrika wurde Land für Land genau aufgeteilt.",
+                en: "Africa was divided up exactly, country by country.",
+              }
+            correct: false
+            info:
+              {
+                de: "Die Aufteilung geschah erst danach, durch Verträge und Besetzung.",
+                en: "The division came afterwards, through treaties and occupation.",
+              }
+        explanation:
+          de: "Die Konferenz setzte Spielregeln. Die Aufteilung folgte danach."
+          en: "The conference set rules. The division followed afterwards."
+  - type: section
+    id: stimme
+    title: { de: "Eine Stimme aus Afrika", en: "A voice from Africa" }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Äthiopien war ein altes Reich. Sein Kaiser Menelik II. wusste, was Europa vorhatte. 1891 schrieb er an die europäischen Mächte. Dieser Satz wird oft zitiert:
+          en: |
+            Ethiopia was an old empire. Its emperor Menelik II knew what Europe planned. In 1891 he wrote to the European powers. This sentence is often quoted:
+      - type: quote
+        text:
+          de: "Wenn Mächte von weit her kommen und Afrika unter sich aufteilen wollen, werde ich kein gleichgültiger Zuschauer sein."
+          en: "If powers at a distance come forward to partition Africa between them, I do not intend to be an indifferent spectator."
+        origin:
+          author: Menelik II.
+          work: { de: "Rundschreiben an die europäischen Mächte", en: "Circular letter to the European powers" }
+          year: 1891
+        source:
+          {
+            de: "eigene Übersetzung nach der englischen Überlieferung; Wortlaut nicht am Original geprüft",
+            en: "own translation of the English tradition; wording not checked against the original",
+          }
+        licence: CC0-1.0
+      - type: text
+        text:
+          de: |
+            Menelik hielt Wort. 1896 besiegte sein Heer bei Adwa die Truppen Italiens, das Äthiopien beherrschen wollte. Äthiopien blieb unabhängig, bis Italien es 1936 angriff. Liberia, gegründet von befreiten Sklaven aus Amerika, war das andere Land, das nicht Kolonie wurde.
+          en: |
+            Menelik kept his word. In 1896 his army defeated the troops of Italy at Adwa; Italy had wanted to rule Ethiopia. Ethiopia stayed independent until Italy attacked it in 1936. Liberia, founded by freed slaves from America, was the other country that did not become a colony.
+      - type: true-false
+        id: aethiopien
+        text:
+          de: "Äthiopien blieb unabhängig, weil sein Heer 1896 bei Adwa die italienischen Truppen besiegte."
+          en: "Ethiopia stayed independent because its army defeated the Italian troops at Adwa in 1896."
+        answer: true
+        explanation:
+          de: "Menelik II. verteidigte sein Land. Das zeigt, dass Afrikaner Widerstand leisteten und nicht nur zuschauten."
+          en: "Menelik II defended his country. It shows that Africans resisted and did not just watch."
+  - type: section
+    id: bild
+    title: { de: "Ein Bild von damals prüfen", en: "Testing a picture from the time" }
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Bildquelle:** 1892 erschien in der britischen Zeitschrift „Punch“ eine Karikatur von Edward Linley Sambourne. Sie zeigt Cecil Rhodes als Riesen, der mit einem Fuß in Kapstadt und mit dem anderen in Kairo steht und ein Telegrafenkabel durch Afrika spannt. Es wurde für Leser in Großbritannien gedruckt. Es ist eine **Darstellung** der Sicht eines Zeichners. Es zeigt nicht, wie Afrika war. (Beschrieben, kein Bild gezeigt.)
+          en: |
+            **Picture source:** In 1892 the British magazine “Punch” printed a cartoon by Edward Linley Sambourne. It shows Cecil Rhodes as a giant with one foot in Cape Town and the other in Cairo, stringing a telegraph cable across Africa. It was printed for readers in Britain. It is a **view** of one cartoonist. It does not show what Africa was like. (Described, no picture shown.)
+      - type: table
+        caption: { de: "Kärtchen zur Karikatur", en: "Card for the cartoon" }
+        header:
+          - { de: Frage, en: Question }
+          - { de: Antwort, en: Answer }
+        rowHeaders: true
+        rows:
+          - - { de: "Was?", en: "What?" }
+            - { de: "Karikatur: Rhodes als Riese über Afrika", en: "Cartoon: Rhodes as a giant over Africa" }
+          - - { de: "Wer? Wann?", en: "Who? When?" }
+            - { de: "Edward Linley Sambourne, 1892", en: "Edward Linley Sambourne, 1892" }
+          - - { de: "Für wen?", en: "For whom?" }
+            - { de: "Leser einer britischen Zeitschrift", en: "Readers of a British magazine" }
+          - - { de: "Warum?", en: "Why?" }
+            - {
+                de: "Sie macht sich über Rhodes' Plan lustig und zeigt ihn zugleich als mächtig.",
+                en: "It pokes fun at Rhodes's plan and shows him as powerful at the same time.",
+              }
+          - - { de: "Überrest oder Tradition?", en: "Unintentional or intentional?" }
+            - { de: "Tradition: Sie wurde für Leser gemacht.", en: "Intentional: it was made for readers." }
+  - type: section
+    id: uebung
+    title: { de: Übung, en: Practice }
+    blocks:
+      - type: single-choice
+        id: karikatur-fehlt
+        text:
+          de: "Eine britische Zeitschrift druckt 1892 eine Karikatur: Rhodes als Riese über Afrika, ohne einen einzigen Afrikaner. Was sagt das Bild vor allem aus?"
+          en: "A British magazine prints a cartoon in 1892: Rhodes as a giant over Africa, without a single African. What does the picture mainly tell us?"
+        options:
+          - text:
+              {
+                de: "Wie ein Zeichner Afrika als etwas sah, das man sich nehmen kann",
+                en: "How a cartoonist saw Africa as something one could take",
+              }
+            correct: true
+            info:
+              { de: "Es zeigt die Sicht eines Briten für Briten.", en: "It shows the view of a Briton for Britons." }
+          - text: { de: "Wie die Menschen in Afrika wirklich lebten", en: "How the people of Africa really lived" }
+            correct: false
+            info: { de: "Davon zeigt das Bild nichts.", en: "The picture shows nothing of that." }
+          - text:
+              {
+                de: "Dass die Menschen in Afrika den Plan unterstützten",
+                en: "That the people of Africa supported the plan",
+              }
+            correct: false
+            info:
+              {
+                de: "Sie kommen im Bild nicht vor, also sagt es dazu nichts.",
+                en: "They do not appear in the picture, so it says nothing about this.",
+              }
+        explanation:
+          de: "Ein Bild zeigt, was jemand zeigen wollte. Wer fehlt, gehört zur Quellenkritik dazu."
+          en: "A picture shows what someone wanted to show. Who is missing is part of judging a source."
+      - type: ordering
+        id: reihenfolge
+        text:
+          de: "Bringe die Ereignisse in die richtige Reihenfolge, das früheste zuerst."
+          en: "Put the events in the right order, the earliest first."
+        items:
+          - { de: "Die Berliner Konferenz tagt", en: "The Berlin Conference meets" }
+          - { de: "Menelik II. schreibt an die europäischen Mächte", en: "Menelik II writes to the European powers" }
+          - { de: "Äthiopien siegt bei Adwa", en: "Ethiopia wins at Adwa" }
+          - { de: "Der Erste Weltkrieg beginnt", en: "The First World War begins" }
+        explanation:
+          de: "Berlin 1884/85, Meneliks Brief 1891, Adwa 1896, der Krieg 1914."
+          en: "Berlin 1884/85, Menelik's letter 1891, Adwa 1896, the war 1914."

@@ -1,0 +1,195 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: "Spuren heute und ein Urteil"
+  en: "Traces today and a judgement"
+description:
+  de: "Folgen der Kolonialzeit heute nennen und die Leitfrage des Kapitels mit Belegen beantworten."
+  en: "Name effects of colonial times today and answer the key question of the chapter with evidence."
+competencies: [leben-in-den-kolonien]
+blocks:
+  - type: section
+    id: einstieg
+    title: { de: "Die Kolonialzeit ist nicht vorbei", en: "Colonial times are not over" }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Nach dieser Seite kannst du Folgen der Kolonialzeit heute nennen und die Leitfrage des Kapitels beantworten. Die Seite davor handelte vom Alltag im Kongo. Jetzt fragst du: Was davon spüren wir bis heute?
+
+            **Grenzen.** Viele Staatsgrenzen in Afrika gehen auf Linien zurück, die Europäer um 1900 zogen.
+
+            **Straßennamen.** In vielen deutschen Städten tragen Straßen die Namen von Männern, die Kolonien eroberten. Menschen streiten darüber, ob das so bleiben soll.
+
+            **Museumsobjekte.** 1897 plünderten britische Soldaten die Stadt Benin im heutigen Nigeria. Tausende Kunstwerke aus Messing, die **Benin-Bronzen**, kamen nach Europa, auch in deutsche Museen. 2022 gab Deutschland die Besitzrechte an Nigeria zurück, und erste Stücke wurden zurückgegeben.
+          en: |
+            After this page you can name effects of colonial times today and answer the key question of the chapter. The page before was about everyday life in the Congo. Now you ask: what do we still feel today?
+
+            **Borders.** Many state borders in Africa go back to lines that Europeans drew around 1900.
+
+            **Street names.** In many German cities streets bear the names of men who conquered colonies. People argue about whether this should stay.
+
+            **Museum objects.** In 1897 British soldiers looted the city of Benin in today's Nigeria. Thousands of brass works of art, the **Benin Bronzes**, came to Europe, also to German museums. In 2022 Germany returned the ownership to Nigeria, and the first pieces were handed back.
+      - type: vue-component
+        component: ZeitstrahlAnzeige
+        props:
+          massstab: gross
+          abschnitt: { von: 1880, bis: 1914, name: { de: Kolonien, en: Colonies } }
+          frueher:
+            - { name: { de: Industrialisierung, en: Industrialisation }, jahr: 1850 }
+            - { name: { de: Reichsgründung, en: German Empire }, jahr: 1871 }
+          ereignisse:
+            - { name: { de: Berliner Konferenz, en: Berlin Conference }, jahr: 1884 }
+          texte:
+            massstab: { de: "Maßstab: die Neuzeit", en: "Scale: modern times" }
+            kaestchen: { de: "Maßstab: Epochen.", en: "Scale: periods." }
+            satz:
+              de: "Zeitstrahl der Neuzeit. Hervorgehoben ist der Imperialismus von 1880 bis 1914. Davor liegen die deutsche Reichsgründung 1871 und die Industrialisierung."
+              en: "Timeline of modern times. Highlighted is imperialism from 1880 to 1914. Before it come the founding of the German Empire in 1871 and industrialisation."
+            ur: { de: "Ur­ge­schich­te", en: "Pre­his­tory" }
+            antike: { de: "Antike", en: "Ancient times" }
+            mittelalter: { de: "Mittel­alter", en: "Middle Ages" }
+            neuzeit: { de: "Neuzeit", en: "Modern times" }
+            schrift: { de: "ca. 3000 v. Chr.", en: "about 3000 BC" }
+            christi: { de: "Christi Geburt", en: "Birth of Christ" }
+            heute: { de: "heute", en: "today" }
+            vChr: { de: "v. Chr.", en: "BC" }
+            ereignisse: { de: "Eingetragen:", en: "Marked:" }
+            davor: { de: "Davor schon eingetragen:", en: "Already marked before:" }
+        nojs:
+          de: "Zeitstrahl der Neuzeit. Hervorgehoben ist der Imperialismus von 1880 bis 1914. Davor: Industrialisierung um 1850 und Reichsgründung 1871. Im Abschnitt: die Berliner Konferenz 1884."
+          en: "Timeline of modern times. Highlighted is imperialism from 1880 to 1914. Before it: industrialisation about 1850 and the German Empire in 1871. Inside: the Berlin Conference in 1884."
+      - type: definition
+        term: { de: Benin-Bronzen, en: "Benin Bronzes" }
+        explanation:
+          de: "Kunstwerke, vor allem aus Messing, aus dem Königreich Benin im heutigen Nigeria. Britische Soldaten nahmen sie 1897 mit."
+          en: "Works of art, mostly of brass, from the kingdom of Benin in today's Nigeria. British soldiers took them in 1897."
+      - type: matching
+        id: spur-ursache
+        text:
+          de: "Welche Spur von heute hat welchen Ursprung in der Kolonialzeit?"
+          en: "Which trace of today has which origin in colonial times?"
+        pairs:
+          - {
+              left: { de: "Fast gerade Staatsgrenzen in Afrika", en: "Almost straight state borders in Africa" },
+              right: { de: "Verträge der Kolonialmächte", en: "Treaties of the colonial powers" },
+            }
+          - {
+              left: { de: "Benin-Bronzen in Museen in Europa", en: "Benin Bronzes in museums in Europe" },
+              right: { de: "Plünderung der Stadt Benin 1897", en: "Looting of the city of Benin in 1897" },
+            }
+          - {
+              left: { de: "Streit um Straßennamen", en: "Dispute about street names" },
+              right: { de: "Ehrung von Kolonialherren", en: "Honouring of colonial rulers" },
+            }
+        distractors:
+          - { de: "Eine Entscheidung der Vereinten Nationen", en: "A decision of the United Nations" }
+        explanation:
+          de: "Alle drei Spuren führen zu Entscheidungen von Europäern in der Kolonialzeit."
+          en: "All three traces lead to decisions of Europeans in colonial times."
+  - type: section
+    id: urteil
+    title: { de: "Mein Urteil zur Leitfrage", en: "My judgement on the key question" }
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Warum teilten europäische Staaten um 1900 die Welt unter sich auf, und was bedeutete das für die Menschen dort?**
+
+            Nutze, was du im Kapitel gelesen hast: Quellen von Kolonialherren, Stimmen aus Afrika und Indien und Spuren von heute.
+          en: |
+            **Key question: Why did European states divide the world up among themselves around 1900, and what did this mean for the people living there?**
+
+            Use what you read in the chapter: sources of colonial rulers, voices from Africa and India, and traces of today.
+  - type: section
+    id: uebung
+    title: { de: Übung, en: Practice }
+    blocks:
+      - type: multiple-choice
+        id: belege
+        text:
+          de: "Welche Belege aus dem Kapitel stützen diese Antwort: Die Aufteilung diente vor allem den Interessen der Kolonialmächte, nicht denen der Menschen vor Ort?"
+          en: "Which evidence from the chapter supports this answer: the division served mainly the interests of the colonial powers, not of the people on the spot?"
+        options:
+          - text:
+              {
+                de: "Kein afrikanischer Herrscher saß 1884/85 am Tisch der Berliner Konferenz.",
+                en: "No African ruler sat at the table of the Berlin Conference in 1884/85.",
+              }
+            correct: true
+            info:
+              {
+                de: "Die Regeln wurden ohne die Betroffenen gemacht.",
+                en: "The rules were made without those affected.",
+              }
+          - text:
+              {
+                de: "Im Kongo hielten Wachposten Frauen fest, damit Männer Kautschuk lieferten.",
+                en: "In the Congo guards held women so that men delivered rubber.",
+              }
+            correct: true
+            info: { de: "Gewalt sicherte den Gewinn der Firmen.", en: "Violence secured the companies' profits." }
+          - text:
+              {
+                de: "Ferry sagte, Kolonien seien eine gute Geldanlage für reiche Länder.",
+                en: "Ferry said colonies were a good investment for rich countries.",
+              }
+            correct: true
+            info:
+              {
+                de: "Er nennt das Interesse seines Landes als Grund.",
+                en: "He names the interest of his own country as the reason.",
+              }
+          - text:
+              {
+                de: "Äthiopien blieb unabhängig und wurde von keinem Staat angegriffen.",
+                en: "Ethiopia stayed independent and was attacked by no state.",
+              }
+            correct: false
+            info:
+              {
+                de: "Italien griff Äthiopien an und verlor 1896 bei Adwa.",
+                en: "Italy attacked Ethiopia and lost at Adwa in 1896.",
+              }
+        explanation:
+          de: "Gute Belege sind Quellen, die zeigen, wer entschied und wer die Folgen trug."
+          en: "Good evidence is sources that show who decided and who bore the consequences."
+      - type: single-choice
+        id: urteilsart
+        text:
+          de: "Welche Art Urteil ist diese Aussage: „Die Kolonialherrschaft war Unrecht, weil die Menschen nicht mitentscheiden durften.“?"
+          en: "What kind of judgement is this statement: “Colonial rule was unjust because the people were not allowed to take part in the decision.”?"
+        options:
+          - text:
+              {
+                de: "Ein Werturteil, das ich mit Quellen begründen kann",
+                en: "A value judgement that I can back with sources",
+              }
+            correct: true
+            info:
+              {
+                de: "Es sagt, was richtig oder falsch war, und stützt sich auf Belege.",
+                en: "It says what was right or wrong and relies on evidence.",
+              }
+          - text:
+              { de: "Eine Tatsache, die jede Quelle gleich belegt", en: "A fact that every source proves the same way" }
+            correct: false
+            info:
+              {
+                de: "„Unrecht“ ist ein Urteil und keine Messung.",
+                en: "“Unjust” is a judgement and not a measurement.",
+              }
+          - text: { de: "Eine Meinung, die man nicht begründen muss", en: "An opinion that need not be justified" }
+            correct: false
+            info: { de: "Ein Urteil in Geschichte braucht Belege.", en: "A judgement in history needs evidence." }
+        explanation:
+          de: "In Geschichte begründest du dein Urteil mit Quellen und nennst, aus welcher Sicht du urteilst."
+          en: "In history you justify your judgement with sources and say from whose view you judge."
+      - type: true-false
+        id: heute-folgen
+        text:
+          de: "Die Kolonialzeit hat heute keine Folgen mehr, weil sie vor über hundert Jahren endete."
+          en: "Colonial times have no effects today because they ended over a hundred years ago."
+        answer: false
+        explanation:
+          de: "Grenzen, Museumsobjekte und Straßennamen zeigen, dass die Folgen bis heute wirken."
+          en: "Borders, museum objects and street names show that the effects still work today."

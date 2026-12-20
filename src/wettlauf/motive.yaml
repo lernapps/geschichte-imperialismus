@@ -1,0 +1,255 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: "Warum wollten Staaten Kolonien? Die Motive"
+  en: "Why did states want colonies? The motives"
+description:
+  de: "Vier Motive des Imperialismus aus Stimmen der Zeit herauslesen und mit der Sicht der Menschen in den Kolonien vergleichen."
+  en: "Find four motives of imperialism in voices of the time and compare them with the view of the people in the colonies."
+competencies: [imperialismus]
+blocks:
+  - type: section
+    id: einstieg
+    title: { de: "Drei Männer, drei Begründungen", en: "Three men, three reasons" }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Nach dieser Seite kannst du Motive des Imperialismus nennen und an Quellen belegen. Auf der Seite davor hast du gesehen, wer welche Kolonien hatte. Jetzt fragst du: **Warum?** Drei Politiker sagten es selbst. Beachte: Sie wollten ihre Politik gut begründen. Ihre Worte sind eine Quelle für ihre Sicht, nicht für die Wahrheit.
+          en: |
+            After this page you can name motives of imperialism and back them with sources. On the page before you saw who had which colonies. Now you ask: **Why?** Three politicians said it themselves. Note: they wanted to justify their policy well. Their words are a source for their view, not for the truth.
+      - type: vue-component
+        component: ZeitstrahlAnzeige
+        props:
+          massstab: gross
+          abschnitt: { von: 1880, bis: 1914, name: { de: Kolonien, en: Colonies } }
+          frueher:
+            - { name: { de: Industrialisierung, en: Industrialisation }, jahr: 1850 }
+            - { name: { de: Reichsgründung, en: German Empire }, jahr: 1871 }
+          ereignisse:
+            - { name: { de: Berliner Konferenz, en: Berlin Conference }, jahr: 1884 }
+          texte:
+            massstab: { de: "Maßstab: die Neuzeit", en: "Scale: modern times" }
+            kaestchen: { de: "Maßstab: Epochen.", en: "Scale: periods." }
+            satz:
+              de: "Zeitstrahl der Neuzeit. Hervorgehoben ist der Imperialismus von 1880 bis 1914. Davor liegen die deutsche Reichsgründung 1871 und die Industrialisierung."
+              en: "Timeline of modern times. Highlighted is imperialism from 1880 to 1914. Before it come the founding of the German Empire in 1871 and industrialisation."
+            ur: { de: "Ur­ge­schich­te", en: "Pre­his­tory" }
+            antike: { de: "Antike", en: "Ancient times" }
+            mittelalter: { de: "Mittel­alter", en: "Middle Ages" }
+            neuzeit: { de: "Neuzeit", en: "Modern times" }
+            schrift: { de: "ca. 3000 v. Chr.", en: "about 3000 BC" }
+            christi: { de: "Christi Geburt", en: "Birth of Christ" }
+            heute: { de: "heute", en: "today" }
+            vChr: { de: "v. Chr.", en: "BC" }
+            ereignisse: { de: "Eingetragen:", en: "Marked:" }
+            davor: { de: "Davor schon eingetragen:", en: "Already marked before:" }
+        nojs:
+          de: "Zeitstrahl der Neuzeit. Hervorgehoben ist der Imperialismus von 1880 bis 1914. Davor: Industrialisierung um 1850 und Reichsgründung 1871. Im Abschnitt: die Berliner Konferenz 1884."
+          en: "Timeline of modern times. Highlighted is imperialism from 1880 to 1914. Before it: industrialisation about 1850 and the German Empire in 1871. Inside: the Berlin Conference in 1884."
+      - type: quote
+        text:
+          de: "Die Kolonialpolitik ist die Tochter der Industriepolitik. Für die reichen Länder ist die Kolonie eine der besten Geldanlagen. Die höheren Rassen haben ein Recht gegenüber den niederen Rassen. Sie haben die Pflicht, die niederen Rassen zu zivilisieren."
+          en: "Colonial policy is the daughter of industrial policy. For rich countries a colony is one of the best ways to invest money. The superior races have a right over the inferior races. They have the duty to civilise the inferior races."
+        origin:
+          author: Jules Ferry
+          work: { de: "Rede in der französischen Abgeordnetenkammer", en: "Speech in the French Chamber of Deputies" }
+          year: 1885
+        source:
+          {
+            de: "eigene Übersetzung (gekürzt) aus dem Französischen; Original gemeinfrei",
+            en: "own translation (shortened) from the French; original in the public domain",
+          }
+        licence: CC0-1.0
+      - type: quote
+        text:
+          de: "Ich war gestern im Londoner East End und hörte Arbeitslose rufen: Brot, Brot! Das Reich ist eine Brotfrage. Wenn ihr einen Bürgerkrieg vermeiden wollt, müsst ihr Imperialisten werden und neue Länder gewinnen, um die überzähligen Menschen anzusiedeln und neue Märkte für die Waren aus Fabriken und Bergwerken zu schaffen."
+          en: "I was in the East End of London yesterday and attended a meeting of the unemployed. I heard the cries of “bread, bread”. The Empire is a bread and butter question. If you want to avoid civil war, you must become imperialists and acquire new lands to settle the surplus population and to provide new markets for the goods from the factories and mines."
+        origin:
+          author: Cecil Rhodes
+          work: { de: "Gespräch, überliefert von einem Zuhörer", en: "A conversation, passed on by a listener" }
+          year: 1895
+        source:
+          {
+            de: "eigene Übersetzung nach der englischen Überlieferung; gekürzt; Original gemeinfrei",
+            en: "own translation of the English tradition, shortened; original in the public domain",
+          }
+        licence: CC0-1.0
+      - type: quote
+        text:
+          de: "Wir wollen niemand in den Schatten stellen, aber wir verlangen auch unseren Platz an der Sonne."
+          en: "We do not want to put anyone in the shade, but we also demand our place in the sun."
+        origin:
+          author: Bernhard von Bülow
+          work: { de: "Rede im Reichstag", en: "Speech in the Reichstag" }
+          year: 1897
+        source:
+          {
+            de: "Reichstagsrede, 6. Dezember 1897; Übersetzung eigen; Original gemeinfrei",
+            en: "Reichstag speech, 6 December 1897; own translation; original in the public domain",
+          }
+        licence: CC0-1.0
+      - type: table
+        caption: { de: "Quellenkärtchen zu den drei Reden", en: "Source card for the three speeches" }
+        header:
+          - { de: Quelle, en: Source }
+          - { de: "Wer, wann, für wen, warum?", en: "Who, when, for whom, why?" }
+        rowHeaders: true
+        rows:
+          - - { de: "Ferry", en: Ferry }
+            - {
+                de: "Französischer Politiker, 1885, für die Abgeordneten. Er wollte Geld für Kolonien bekommen.",
+                en: "French politician, 1885, for the deputies. He wanted to win money for colonies.",
+              }
+          - - { de: "Rhodes", en: Rhodes }
+            - {
+                de: "Unternehmer und Politiker, 1895, für Zuhörer. Er warb für das Empire.",
+                en: "Businessman and politician, 1895, for listeners. He promoted the Empire.",
+              }
+          - - { de: "Bülow", en: "Bülow" }
+            - {
+                de: "Deutscher Staatssekretär, 1897, für den Reichstag. Er wollte Zustimmung für Flotte und Kolonien.",
+                en: "German secretary of state, 1897, for the Reichstag. He wanted support for a fleet and colonies.",
+              }
+  - type: section
+    id: motive
+    title: { de: "Vier Motive", en: "Four motives" }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Aus solchen Stimmen lesen Historikerinnen und Historiker vier Motive heraus. **Wirtschaft:** Fabriken brauchten Rohstoffe wie Kautschuk und Märkte, auf denen sie verkaufen konnten. **Macht und Prestige:** Ein starker Staat besaß Kolonien. **Überlegenheitsdenken:** Viele Europäer behaupteten, sie seien anderen Menschen überlegen und müssten sie „zivilisieren“. Wir nennen so etwas **Rassismus**. Er hat keine wissenschaftliche Grundlage. Er diente dazu, Herrschaft zu rechtfertigen. **Siedlung und Mission:** Menschen wollten Land gewinnen oder Menschen zum Christentum bekehren.
+          en: |
+            From such voices historians read four motives. **Economy:** factories needed raw materials such as rubber, and markets on which to sell. **Power and prestige:** a strong state owned colonies. **Belief in superiority:** many Europeans claimed they were better than other people and had to “civilise” them. We call this **racism**. It has no scientific basis. It served to justify rule. **Settlement and mission:** people wanted to gain land, or to convert people to Christianity.
+      - type: definition
+        term: { de: Rassismus, en: Racism }
+        explanation:
+          de: "Die falsche Ansicht, Menschen seien wegen ihrer Herkunft oder ihres Aussehens mehr oder weniger wert. Sie hat keine wissenschaftliche Grundlage."
+          en: "The false view that people are worth more or less because of their origin or looks. It has no scientific basis."
+      - type: text
+        text:
+          de: |
+            **Die andere Seite:** Dadabhai Naoroji, ein Inder, der im britischen Parlament saß, schrieb 1901 ein Buch. Darin rechnete er vor: Jedes Jahr floss viel Geld aus Indien nach Großbritannien, für Gehälter von Beamten, Pensionen und Zinsen. Er nannte das „Abfluss“ („drain“). Indien bekomme dafür zu wenig zurück. (Nacherzählung, kein Wortlaut.)
+          en: |
+            **The other side:** Dadabhai Naoroji, an Indian who sat in the British Parliament, wrote a book in 1901. In it he worked out that each year much money flowed out of India to Britain, for officials' salaries, pensions and interest. He called it the “drain”. India received too little in return. (Retelling, not his exact words.)
+  - type: section
+    id: uebung
+    title: { de: Übung, en: Practice }
+    blocks:
+      - type: matching
+        id: zitat-motiv
+        text:
+          de: "Welches Motiv steckt vor allem in jeder Aussage?"
+          en: "Which motive is mainly in each statement?"
+        pairs:
+          - left:
+              {
+                de: "„Für die reichen Länder ist die Kolonie eine der besten Geldanlagen.“ (Ferry 1885)",
+                en: "“For rich countries a colony is one of the best ways to invest money.” (Ferry 1885)",
+              }
+            right: { de: Wirtschaft, en: Economy }
+          - left:
+              {
+                de: "„Wir verlangen auch unseren Platz an der Sonne.“ (Bülow 1897)",
+                en: "“We also demand our place in the sun.” (Bülow 1897)",
+              }
+            right: { de: "Macht und Prestige", en: "Power and prestige" }
+          - left:
+              {
+                de: "„Die höheren Rassen haben die Pflicht, die niederen zu zivilisieren.“ (Ferry 1885)",
+                en: "“The superior races have the duty to civilise the inferior.” (Ferry 1885)",
+              }
+            right: { de: Überlegenheitsdenken, en: "Belief in superiority" }
+        distractors:
+          - { de: "Schutz vor einem Angriff", en: "Protection from an attack" }
+        explanation:
+          de: "Ferry nennt Geld und Rassenlehre in einer Rede. Eine Quelle kann mehrere Motive enthalten."
+          en: "Ferry names money and racist ideas in one speech. One source can hold several motives."
+      - type: single-choice
+        id: rhodes-bote
+        text:
+          de: "Rhodes sagt: „Das Reich ist eine Brotfrage.“ Wie sieht er den Zusammenhang zwischen Imperialismus und Arbeitslosigkeit in Großbritannien?"
+          en: "Rhodes says: “The Empire is a bread and butter question.” How does he see the link between imperialism and unemployment in Britain?"
+        options:
+          - text:
+              {
+                de: "Neue Länder sollen Märkte und Platz für Menschen schaffen, damit Unruhe zu Hause sinkt.",
+                en: "New lands should provide markets and room for people so that unrest at home falls.",
+              }
+            correct: true
+            info:
+              {
+                de: "Genau, er sieht Kolonien als Lösung für Probleme im eigenen Land.",
+                en: "Exactly, he sees colonies as a solution for problems at home.",
+              }
+          - text:
+              {
+                de: "Die Arbeitslosen sollen in die Kolonien reisen, um die Menschen dort zu befreien.",
+                en: "The unemployed should travel to the colonies in order to free the people there.",
+              }
+            correct: false
+            info: { de: "Davon ist in der Quelle keine Rede.", en: "The source says nothing of this." }
+          - text:
+              {
+                de: "Kolonien sollen Großbritannien billiger zu verteidigen machen und Soldaten sparen.",
+                en: "Colonies are meant to make Britain cheaper to defend and to save soldiers.",
+              }
+            correct: false
+            info:
+              {
+                de: "Rhodes spricht von Märkten und Land für Menschen, nicht von Verteidigung.",
+                en: "Rhodes speaks of markets and land for people, not of defence.",
+              }
+        explanation:
+          de: "Rhodes spricht zu seinen Landsleuten. Er will zeigen, dass Kolonien auch ihnen nützen. Die Menschen in den Kolonien kommen bei ihm nicht vor."
+          en: "Rhodes speaks to his own countrymen. He wants to show that colonies help them too. The people in the colonies do not appear in what he says."
+      - type: multiple-choice
+        id: sicht-naoroji
+        text:
+          de: "Was sagt Naorojis Sicht über die Begründungen von Ferry und Rhodes?"
+          en: "What does Naoroji's view say about the reasons of Ferry and Rhodes?"
+        options:
+          - text:
+              {
+                de: "Sie lassen weg, dass das Land und die Menschen in den Kolonien dafür zahlten.",
+                en: "They leave out that the land and people in the colonies paid for it.",
+              }
+            correct: true
+            info:
+              {
+                de: "Naoroji rechnete vor, dass Geld aus Indien abfloss.",
+                en: "Naoroji worked out that money flowed out of India.",
+              }
+          - text:
+              {
+                de: "Die Begründungen zeigen nur die Sicht der Kolonialherren.",
+                en: "The reasons show only the view of the colonial rulers.",
+              }
+            correct: true
+            info:
+              {
+                de: "Ferry, Rhodes und Bülow sprachen zu Europäern.",
+                en: "Ferry, Rhodes and Bülow spoke to Europeans.",
+              }
+          - text:
+              {
+                de: "Alle drei Begründungen stimmen und sind unabhängig geprüft.",
+                en: "All three reasons are correct and independently checked.",
+              }
+            correct: false
+            info:
+              {
+                de: "Es sind Reden von Politikern, die ihre Politik rechtfertigen wollten.",
+                en: "They are speeches by politicians who wanted to justify their policy.",
+              }
+        explanation:
+          de: "Quellen der Herrschenden zeigen ihre Sicht. Für ein ganzes Bild braucht man auch Stimmen der Beherrschten."
+          en: "Sources of the rulers show their view. For the whole picture you also need voices of the ruled."
+      - type: true-false
+        id: rassismus-stimmt
+        text:
+          de: "Die Behauptung, Europäer seien anderen Menschen überlegen, ist wissenschaftlich begründet."
+          en: "The claim that Europeans were superior to other people has a scientific basis."
+        answer: false
+        explanation:
+          de: "Rassismus hat keine wissenschaftliche Grundlage. Er diente damals dazu, Herrschaft zu rechtfertigen."
+          en: "Racism has no scientific basis. At the time it served to justify rule."

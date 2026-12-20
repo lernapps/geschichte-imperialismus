@@ -1,0 +1,260 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: "Leben unter Kolonialherrschaft: Das Beispiel Kongo"
+  en: "Life under colonial rule: the example of the Congo"
+description:
+  de: "Am Beispiel Kongo beschreiben, was Kolonialherrschaft für die Menschen bedeutete, mit Stimmen von beiden Seiten."
+  en: "Describe with the example of the Congo what colonial rule meant for the people, with voices from both sides."
+competencies: [leben-in-den-kolonien]
+blocks:
+  - type: section
+    id: einstieg
+    title: { de: "Ein Wachposten und gefangene Frauen", en: "A guard and women held prisoner" }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Nach dieser Seite kannst du an einem Beispiel beschreiben, was Kolonialherrschaft für die Menschen bedeutete. **Kolonisierte** nennen wir die Menschen, die in einer Kolonie unter fremder Herrschaft lebten. Die Seiten davor handelten von den Plänen der Staaten. Jetzt geht es um den Alltag.
+
+            Der Kongo wurde 1885 zum „Kongo-Freistaat“. Er gehörte dem belgischen König Leopold II. persönlich. Das Land lieferte Kautschuk für Reifen und Schläuche, ein sehr gefragter Rohstoff. 1903 reiste der britische Konsul Roger Casement durch das Land. Er schrieb auf, was er sah und hörte. Dies ist ein Wortwechsel mit einem Wachposten einer Kautschukfirma. Der Wachposten war selbst ein Kongolese:
+          en: |
+            After this page you can describe with one example what colonial rule meant for the people. **The colonised** is the name for the people who lived in a colony under foreign rule. The pages before were about the plans of the states. Now it is about everyday life.
+
+            The Congo became the “Congo Free State” in 1885. It belonged personally to the Belgian king Leopold II. The land supplied rubber for tyres and tubes, a raw material in great demand. In 1903 the British consul Roger Casement travelled through the country. He wrote down what he saw and heard. This is an exchange with a guard of a rubber company. The guard was himself a Congolese:
+      - type: vue-component
+        component: ZeitstrahlAnzeige
+        props:
+          massstab: gross
+          abschnitt: { von: 1880, bis: 1914, name: { de: Kolonien, en: Colonies } }
+          frueher:
+            - { name: { de: Industrialisierung, en: Industrialisation }, jahr: 1850 }
+            - { name: { de: Reichsgründung, en: German Empire }, jahr: 1871 }
+          ereignisse:
+            - { name: { de: Berliner Konferenz, en: Berlin Conference }, jahr: 1884 }
+          texte:
+            massstab: { de: "Maßstab: die Neuzeit", en: "Scale: modern times" }
+            kaestchen: { de: "Maßstab: Epochen.", en: "Scale: periods." }
+            satz:
+              de: "Zeitstrahl der Neuzeit. Hervorgehoben ist der Imperialismus von 1880 bis 1914. Davor liegen die deutsche Reichsgründung 1871 und die Industrialisierung."
+              en: "Timeline of modern times. Highlighted is imperialism from 1880 to 1914. Before it come the founding of the German Empire in 1871 and industrialisation."
+            ur: { de: "Ur­ge­schich­te", en: "Pre­his­tory" }
+            antike: { de: "Antike", en: "Ancient times" }
+            mittelalter: { de: "Mittel­alter", en: "Middle Ages" }
+            neuzeit: { de: "Neuzeit", en: "Modern times" }
+            schrift: { de: "ca. 3000 v. Chr.", en: "about 3000 BC" }
+            christi: { de: "Christi Geburt", en: "Birth of Christ" }
+            heute: { de: "heute", en: "today" }
+            vChr: { de: "v. Chr.", en: "BC" }
+            ereignisse: { de: "Eingetragen:", en: "Marked:" }
+            davor: { de: "Davor schon eingetragen:", en: "Already marked before:" }
+        nojs:
+          de: "Zeitstrahl der Neuzeit. Hervorgehoben ist der Imperialismus von 1880 bis 1914. Davor: Industrialisierung um 1850 und Reichsgründung 1871. Im Abschnitt: die Berliner Konferenz 1884."
+          en: "Timeline of modern times. Highlighted is imperialism from 1880 to 1914. Before it: industrialisation about 1850 and the German Empire in 1871. Inside: the Berlin Conference in 1884."
+      - type: quote
+        text:
+          de: "Frage: Warum nehmt ihr die Frauen fest und nicht die Männer? – Antwort: Siehst du nicht? Würde ich die Männer festhalten, wer sollte dann den Kautschuk sammeln? Nehme ich ihre Frauen, wollen die Männer sie schnell zurückhaben, und der Kautschuk kommt rasch und in der richtigen Menge."
+          en: "“Then why do you catch the women and not the men?” – “Don't you see,” was the answer, “if I caught and kept the men, who would work the rubber? But if I catch their wives, the husbands are anxious to have them home again, and so the rubber is brought in quickly and quite up to the mark.”"
+        origin:
+          author:
+            { de: "Ein Wachposten, aufgeschrieben von Roger Casement", en: "A guard, written down by Roger Casement" }
+          work: { de: "Bericht an die britische Regierung", en: "Report to the British government" }
+          year: 1904
+        source:
+          {
+            de: "Report of Roger Casement, Project Gutenberg 50573; Übersetzung eigen, leicht gekürzt",
+            en: "Report of Roger Casement, Project Gutenberg 50573; own translation of the quoted German, slightly shortened",
+          }
+        licence: CC0-1.0
+      - type: single-choice
+        id: geiseln
+        text:
+          de: "Im Kongo nahmen Wachposten Frauen fest. Warum taten sie das nach den Worten des Wachpostens?"
+          en: "In the Congo guards seized women. Why did they do it, in the words of the guard?"
+        options:
+          - text:
+              {
+                de: "Damit die Männer schneller die verlangte Menge Kautschuk brachten",
+                en: "So that the men brought the demanded amount of rubber faster",
+              }
+            correct: true
+            info:
+              {
+                de: "Er sagt das ausdrücklich: Die Männer wollten ihre Frauen zurück.",
+                en: "He says so plainly: the men wanted their wives back.",
+              }
+          - text:
+              {
+                de: "Weil die Frauen sich geweigert hatten, Kautschuk zu sammeln",
+                en: "Because the women had refused to collect rubber",
+              }
+            correct: false
+            info:
+              { de: "Er sagt, Kautschuk sammeln sei Männerarbeit.", en: "He says collecting rubber was men's work." }
+          - text:
+              {
+                de: "Um sie vor Kämpfen zwischen Dörfern zu schützen",
+                en: "To protect them from fights between villages",
+              }
+            correct: false
+            info:
+              {
+                de: "Davon redet er nur bei vier anderen Geiseln, nicht bei diesen.",
+                en: "He says this only of four other hostages, not of these.",
+              }
+        explanation:
+          de: "Das Festhalten von Angehörigen war ein Mittel, um Menschen zur Arbeit zu zwingen."
+          en: "Holding relatives was a means of forcing people to work."
+  - type: section
+    id: erklaerung
+    title: { de: "Was das für die Menschen hieß", en: "What it meant for the people" }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Die Firmen und Beamten verlangten von jedem Dorf eine Menge Kautschuk. Wer sie nicht lieferte, wurde bestraft oder verlor Angehörige als **Geiseln**. Casement berichtet auch von Menschen, denen Soldaten die Hand abgehauen hatten. Ein Junge erzählte ihm, er habe sich totgestellt, um nicht getötet zu werden. Der belgische Staat bestritt manches und schrieb eine eigene Antwort. Heute sind sich Historiker einig: Es gab sehr viel Gewalt. Wie viele Menschen starben, ist unter ihnen **strittig**; die Schätzungen reichen von mehreren Millionen.
+
+            Auch in anderen Kolonien litten die Menschen unter **Zwangsarbeit** und Steuern. Der britische Kolonialminister Joseph Chamberlain sagte 1901, man müsse die Menschen in Afrika zur Arbeit erziehen:
+          en: |
+            The companies and officials demanded a quantity of rubber from each village. Whoever did not deliver was punished or lost relatives as **hostages**. Casement also reports on people whose hands had been cut off by soldiers. A boy told him he had lain still, pretending to be dead, so as not to be killed. The Belgian state denied some of it and wrote its own reply. Today historians agree: there was a great deal of violence. How many people died is **disputed** among them; the estimates run to several millions.
+
+            In other colonies too people suffered from **forced labour** and taxes. The British colonial secretary Joseph Chamberlain said in 1901 that people in Africa must be taught to work:
+      - type: definition
+        term: { de: Zwangsarbeit, en: "Forced labour" }
+        explanation:
+          de: "Arbeit, die Menschen unter Drohung oder Gewalt leisten müssen und nicht frei wählen können."
+          en: "Work that people have to do under threat or violence and cannot freely choose."
+      - type: quote
+        text:
+          de: "Im Interesse der Eingeborenen in ganz Afrika müssen wir sie lehren zu arbeiten."
+          en: "In the interests of the natives all over Africa, we have to teach them to work."
+        origin:
+          author: Joseph Chamberlain
+          work: { de: "Rede im britischen Unterhaus", en: "Speech in the British House of Commons" }
+          year: 1901
+        source:
+          {
+            de: "zitiert im Casement-Bericht (Antwort der Kongo-Regierung); eigene Übersetzung; Original gemeinfrei",
+            en: "quoted in the Casement report (reply of the Congo government); original in the public domain",
+          }
+        licence: CC0-1.0
+      - type: text
+        text:
+          de: |
+            Chamberlain sagt, die Menschen müssten arbeiten lernen. Dabei arbeiteten sie schon. Mit einer Steuer, die man nur in Geld bezahlen konnte, wurden sie gezwungen, für Firmen zu arbeiten. Doch die Menschen leisteten Widerstand: Äthiopien besiegte Italien. In Deutsch-Ostafrika erhoben sich viele zwischen 1905 und 1907 im Maji-Maji-Aufstand.
+          en: |
+            Chamberlain says people had to learn to work. Yet they were already working. With a tax that could only be paid in money, they were forced to work for companies. But people resisted: Ethiopia defeated Italy. In German East Africa many rose up between 1905 and 1907 in the Maji Maji uprising.
+      - type: matching
+        id: sicht
+        text:
+          de: "Wessen Sicht gibt jede Aussage wieder?"
+          en: "Whose view does each statement give?"
+        pairs:
+          - left: { de: "„Wir müssen sie lehren zu arbeiten.“", en: "“We have to teach them to work.”" }
+            right: { de: "Ein britischer Kolonialminister", en: "A British colonial secretary" }
+          - left: { de: "„Wer sollte sonst den Kautschuk sammeln?“", en: "“Who would work the rubber otherwise?”" }
+            right: { de: "Ein Wachposten einer Kautschukfirma", en: "A guard of a rubber company" }
+          - left:
+              { de: "Er lag still und hoffte, nicht getötet zu werden.", en: "He lay still hoping not to be killed." }
+            right: { de: "Ein Junge, dem die Hand abgehackt wurde", en: "A boy whose hand was cut off" }
+        distractors:
+          - { de: "Ein deutscher Reichskanzler", en: "A German chancellor" }
+        explanation:
+          de: "Jede Aussage hat einen Sprecher und einen Zweck. Das gehört zum Lesen von Quellen."
+          en: "Every statement has a speaker and a purpose. That is part of reading sources."
+  - type: section
+    id: quellen
+    title: { de: "Wessen Sicht ist das?", en: "Whose view is this?" }
+    blocks:
+      - type: table
+        caption: { de: "Kärtchen zum Wortwechsel mit dem Wachposten", en: "Card for the exchange with the guard" }
+        header:
+          - { de: Frage, en: Question }
+          - { de: Antwort, en: Answer }
+        rowHeaders: true
+        rows:
+          - - { de: "Was?", en: "What?" }
+            - {
+                de: "Wortwechsel mit einem Wachposten, aufgeschrieben im Bericht",
+                en: "An exchange with a guard, written down in the report",
+              }
+          - - { de: "Wer?", en: "Who?" }
+            - { de: "Roger Casement, britischer Konsul, 1903", en: "Roger Casement, British consul, 1903" }
+          - - { de: "Für wen?", en: "For whom?" }
+            - {
+                de: "Für die britische Regierung und die Öffentlichkeit",
+                en: "For the British government and the public",
+              }
+          - - { de: "Warum?", en: "Why?" }
+            - {
+                de: "Er wollte Misstände belegen. Der Bericht half, den Kongo zu verändern.",
+                en: "He wanted to prove abuses. The report helped to change the Congo.",
+              }
+          - - { de: "Überrest oder Tradition?", en: "Unintentional or intentional?" }
+            - {
+                de: "Tradition: Er schrieb den Bericht, damit er gelesen wird.",
+                en: "Intentional: he wrote the report to be read.",
+              }
+  - type: section
+    id: uebung
+    title: { de: Übung, en: Practice }
+    blocks:
+      - type: ordering
+        id: kongo-reihenfolge
+        text:
+          de: "Bringe die Ereignisse zum Kongo in die richtige Reihenfolge, das früheste zuerst."
+          en: "Put the events about the Congo in the right order, the earliest first."
+        items:
+          - {
+              de: "Leopold II. erhält den Kongo als eigenen Besitz",
+              en: "Leopold II obtains the Congo as his own property",
+            }
+          - { de: "Casement legt seinen Bericht vor", en: "Casement presents his report" }
+          - { de: "Der belgische Staat übernimmt den Kongo", en: "The Belgian state takes over the Congo" }
+        explanation:
+          de: "1885 Leopold II., 1904 der Bericht, 1908 der belgische Staat."
+          en: "1885 Leopold II, 1904 the report, 1908 the Belgian state."
+      - type: multiple-choice
+        id: kritik
+        text:
+          de: "Was solltest du beachten, wenn du Casements Bericht liest?"
+          en: "What should you keep in mind when you read Casement's report?"
+        options:
+          - text:
+              {
+                de: "Er schrieb ihn für die britische Regierung, um Missstände zu belegen.",
+                en: "He wrote it for the British government to prove abuses.",
+              }
+            correct: true
+            info: { de: "Sein Zweck prägt, was er auswählt.", en: "His purpose shapes what he selects." }
+          - text:
+              {
+                de: "Die Regierung des Kongo bestritt Teile davon.",
+                en: "The government of the Congo denied parts of it.",
+              }
+            correct: true
+            info: { de: "Man liest beide Seiten und vergleicht.", en: "You read both sides and compare." }
+          - text:
+              {
+                de: "Ein Bericht eines Konsuls ist immer ganz neutral.",
+                en: "A consul's report is always completely neutral.",
+              }
+            correct: false
+            info:
+              {
+                de: "Jeder Bericht hat einen Verfasser und einen Zweck.",
+                en: "Every report has an author and a purpose.",
+              }
+          - text:
+              {
+                de: "Weil er Brite war, darf man ihm nichts glauben.",
+                en: "Because he was British, nothing he says can be believed.",
+              }
+            correct: false
+            info:
+              {
+                de: "Viele Angaben sind durch andere Quellen und Fotos belegt.",
+                en: "Many details are backed by other sources and photographs.",
+              }
+        explanation:
+          de: "Quellenkritik heißt: Verfasser, Zweck und andere Quellen prüfen, ohne alles zu glauben oder alles abzulehnen."
+          en: "Source criticism means checking author, purpose and other sources, without believing everything or rejecting everything."

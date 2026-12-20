@@ -1,0 +1,238 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: "Afrika wird aufgeteilt: Grenzen mit dem Lineal"
+  en: "Africa is divided up: borders drawn with a ruler"
+description:
+  de: "Auf einer Karte zeigen, wie Afrika zwischen 1880 und 1914 aufgeteilt wurde, und die Folgen für die Grenzen heute nennen."
+  en: "Show on a map how Africa was divided up between 1880 and 1914, and name the effects on borders today."
+competencies: [aufteilung-afrikas]
+blocks:
+  - type: section
+    id: einstieg
+    title: { de: "Ein Kontinent wird verteilt", en: "A continent is shared out" }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Nach dieser Seite kannst du beschreiben, wie Afrika zwischen 1880 und 1914 aufgeteilt wurde. Auf der Seite davor hast du die Berliner Konferenz kennengelernt. Hier siehst du, was danach geschah.
+          en: |
+            After this page you can describe how Africa was divided up between 1880 and 1914. On the page before you got to know the Berlin Conference. Here you see what happened afterwards.
+      - type: number
+        id: unabhaengig
+        text:
+          de: "Um 1880 gehörte nur etwa ein Zehntel Afrikas zu europäischen Staaten. Um 1914 waren nur noch wenige Länder unabhängig. Wie viele schätzt du?"
+          en: "About 1880 only about a tenth of Africa belonged to European states. About 1914 only a few countries were still independent. How many do you estimate?"
+        answer: 2
+        tolerance: 0
+        unit: { de: Länder, en: countries }
+        mistakes:
+          - answer: 0
+            message:
+              {
+                de: "Zwei Länder wurden keine Kolonien. Schau auf die Karte unten: Äthiopien und Liberia sind frei.",
+                en: "Two countries did not become colonies. Look at the map below: Ethiopia and Liberia are free.",
+              }
+        explanation:
+          de: "Es waren zwei: Äthiopien und Liberia. Fast alle anderen Gebiete waren aufgeteilt."
+          en: "There were two: Ethiopia and Liberia. Almost all other areas were divided up."
+      - type: vue-component
+        component: ZeitstrahlAnzeige
+        props:
+          massstab: gross
+          abschnitt: { von: 1880, bis: 1914, name: { de: Kolonien, en: Colonies } }
+          frueher:
+            - { name: { de: Industrialisierung, en: Industrialisation }, jahr: 1850 }
+            - { name: { de: Reichsgründung, en: German Empire }, jahr: 1871 }
+          ereignisse:
+            - { name: { de: Berliner Konferenz, en: Berlin Conference }, jahr: 1884 }
+          texte:
+            massstab: { de: "Maßstab: die Neuzeit", en: "Scale: modern times" }
+            kaestchen: { de: "Maßstab: Epochen.", en: "Scale: periods." }
+            satz:
+              de: "Zeitstrahl der Neuzeit. Hervorgehoben ist der Imperialismus von 1880 bis 1914. Davor liegen die deutsche Reichsgründung 1871 und die Industrialisierung."
+              en: "Timeline of modern times. Highlighted is imperialism from 1880 to 1914. Before it come the founding of the German Empire in 1871 and industrialisation."
+            ur: { de: "Ur­ge­schich­te", en: "Pre­his­tory" }
+            antike: { de: "Antike", en: "Ancient times" }
+            mittelalter: { de: "Mittel­alter", en: "Middle Ages" }
+            neuzeit: { de: "Neuzeit", en: "Modern times" }
+            schrift: { de: "ca. 3000 v. Chr.", en: "about 3000 BC" }
+            christi: { de: "Christi Geburt", en: "Birth of Christ" }
+            heute: { de: "heute", en: "today" }
+            vChr: { de: "v. Chr.", en: "BC" }
+            ereignisse: { de: "Eingetragen:", en: "Marked:" }
+            davor: { de: "Davor schon eingetragen:", en: "Already marked before:" }
+        nojs:
+          de: "Zeitstrahl der Neuzeit. Hervorgehoben ist der Imperialismus von 1880 bis 1914. Davor: Industrialisierung um 1850 und Reichsgründung 1871. Im Abschnitt: die Berliner Konferenz 1884."
+          en: "Timeline of modern times. Highlighted is imperialism from 1880 to 1914. Before it: industrialisation about 1850 and the German Empire in 1871. Inside: the Berlin Conference in 1884."
+      - type: vue-component
+        component: KarteAnzeige
+        props:
+          grundkarte: { data: welt-grundkarte }
+          gebiete: { data: kolonien-gebiete }
+          orte: { data: kolonien-orte }
+          start: s1880
+          staende:
+            - id: s1880
+              name: { de: "Um 1880", en: "About 1880" }
+              ausschnitt: { west: -20, ost: 52, sued: -36, nord: 38 }
+              gebiete: [gb-alt, fr-alt, pt-alt, nl-alt]
+              satz:
+                de: "Um 1880: Großbritannien, Frankreich, Portugal und die Niederlande haben Kolonien. In Afrika sind es vor allem Küstenstreifen."
+                en: "About 1880: Britain, France, Portugal and the Netherlands have colonies. In Africa they are mostly strips along the coast."
+            - id: s1914
+              name: { de: "Um 1914", en: "About 1914" }
+              ausschnitt: { west: -20, ost: 52, sued: -36, nord: 38 }
+              gebiete: [gb-alt, gb-neu, fr-alt, fr-neu, de-neu, be-neu, pt-alt, it-neu, nl-alt]
+              satz:
+                de: "Um 1914: dazu Deutschland, Belgien und Italien. Großbritannien und Frankreich haben große Teile Afrikas und Südostasiens dazugewonnen."
+                en: "About 1914: Germany, Belgium and Italy have joined. Britain and France have gained large parts of Africa and Southeast Asia."
+          texte:
+            staende: { de: "Stand der Karte", en: "Stage of the map" }
+            gebiete: { de: "Gebiete:", en: "Areas:" }
+            orte: { de: "Orte:", en: "Places:" }
+            neu: { de: "neu", en: "new" }
+            neuLegende: { de: "Neu:", en: "New:" }
+            schmal:
+              de: "Die Kürzel stehen in der Karte, die Namen in der Liste."
+              en: "The letters are in the map, the names in the list."
+            karte: { de: "Karte von Afrika.", en: "Map of Africa." }
+        nojs:
+          de: "Karte der Welt mit den Kolonialreichen um 1880 und um 1914. Um 1880 gehören Gebiete in Indien, Kanada, Australien, Algerien und an den Küsten Afrikas zu Großbritannien, Frankreich, Portugal und den Niederlanden. Um 1914 ist fast ganz Afrika aufgeteilt: Großbritannien, Frankreich, Deutschland, Belgien, Italien und Portugal. Nur Äthiopien und Liberia sind unabhängig."
+          en: "Map of the world with the colonial empires about 1880 and about 1914. About 1880 areas in India, Canada, Australia, Algeria and on the coasts of Africa belong to Britain, France, Portugal and the Netherlands. About 1914 nearly all of Africa is divided up: Britain, France, Germany, Belgium, Italy and Portugal. Only Ethiopia and Liberia are independent."
+  - type: section
+    id: erklaerung
+    title: { de: "Das Lineal im Kopf", en: "The ruler in the mind" }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Schalte auf **um 1914**. Großbritannien und Frankreich haben die größten Gebiete, dazu kommen Belgien (Kongo), das Deutsche Reich, Portugal und Italien. Äthiopien und Liberia sind nicht gefärbt: Sie blieben unabhängig.
+
+            Viele Grenzen wurden in Europa am Schreibtisch gezogen, oft **gerade wie mit dem Lineal**. Der britische Premierminister Lord Salisbury sagte 1890 selbst darüber:
+          en: |
+            Switch to **about 1914**. Britain and France have the largest areas; Belgium (Congo), the German Empire, Portugal and Italy come in as well. Ethiopia and Liberia are not coloured: they stayed independent.
+
+            Many borders were drawn in Europe at a desk, often **straight as with a ruler**. The British prime minister Lord Salisbury himself said about it in 1890:
+      - type: quote
+        text:
+          de: "Wir haben Linien auf Karten gezogen, in Gegenden, in die noch nie ein weißer Mensch seinen Fuß gesetzt hat. Wir haben einander Berge, Flüsse und Seen geschenkt. Nur wussten wir nicht genau, wo diese Berge, Flüsse und Seen lagen."
+          en: "We have been engaged in drawing lines upon maps where no white man's feet have ever trod. We have been giving away mountains and rivers and lakes to each other, only hindered by the small impediment that we never knew exactly where the mountains and rivers and lakes were."
+        origin:
+          author: Lord Salisbury
+          work: { de: "Rede in London, überliefert", en: "Speech in London, as passed down" }
+          year: 1890
+        source:
+          {
+            de: "eigene Übersetzung, gekürzt; Original gemeinfrei, Wortlaut nach der englischen Überlieferung",
+            en: "own translation, shortened; original in the public domain, wording from the English tradition",
+          }
+        licence: CC0-1.0
+      - type: text
+        text:
+          de: |
+            Wer ist hier nicht gefragt? Die Menschen, die dort lebten. Gemeinschaften wurden durch neue Grenzen getrennt, andere wurden in einer Kolonie zusammengefasst, obwohl sie wenig verband.
+          en: |
+            Who is not asked here? The people who lived there. Communities were split by new borders, others were joined in one colony although little connected them.
+  - type: section
+    id: heute
+    title: { de: "Folgen bis heute", en: "Effects today" }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Heute gibt es in Afrika über 50 Staaten. Viele Grenzen gehen auf die Kolonialzeit zurück. Als die Staaten unabhängig wurden, standen sie vor einer Wahl: Neue Grenzen ziehen, das hätte Streit gebracht. 1964 beschlossen die Staaten Afrikas in der Organisation für Afrikanische Einheit, die Grenzen aus der Kolonialzeit zu behalten. Konflikte heute haben viele Gründe, die Grenzen sind nur einer davon.
+          en: |
+            Today there are over 50 states in Africa. Many borders go back to colonial times. When the states became independent they faced a choice: drawing new borders would have caused disputes. In 1964 the states of Africa agreed in the Organisation of African Unity to keep the borders from colonial times. Conflicts today have many causes; the borders are only one of them.
+  - type: section
+    id: uebung
+    title: { de: Übung, en: Practice }
+    blocks:
+      - type: single-choice
+        id: groesste
+        text:
+          de: "Welche zwei Staaten beherrschten um 1914 die größten Teile Afrikas?"
+          en: "Which two states ruled the largest parts of Africa about 1914?"
+        options:
+          - text: { de: "Großbritannien und Frankreich", en: "Britain and France" }
+            correct: true
+            info:
+              {
+                de: "Sie hatten die größten Gebiete von Nordafrika bis zum Kap.",
+                en: "They had the largest areas from North Africa to the Cape.",
+              }
+          - text: { de: "Deutsches Reich und Italien", en: "German Empire and Italy" }
+            correct: false
+            info: { de: "Beide kamen spät und bekamen kleinere Gebiete.", en: "Both came late and got smaller areas." }
+          - text: { de: "Belgien und Portugal", en: "Belgium and Portugal" }
+            correct: false
+            info:
+              {
+                de: "Der Kongo war riesig, aber Großbritannien und Frankreich hatten mehr.",
+                en: "The Congo was huge, but Britain and France had more.",
+              }
+        explanation:
+          de: "Großbritannien und Frankreich waren die großen Kolonialmächte."
+          en: "Britain and France were the big colonial powers."
+      - type: matching
+        id: land-macht
+        text:
+          de: "Welcher Staat beherrschte um 1914 welches Gebiet?"
+          en: "Which state ruled which area about 1914?"
+        pairs:
+          - { left: { de: Kongo, en: Congo }, right: { de: Belgien, en: Belgium } }
+          - { left: { de: Togo, en: Togo }, right: { de: Deutsches Reich, en: German Empire } }
+          - { left: { de: Nigeria, en: Nigeria }, right: { de: Großbritannien, en: Britain } }
+          - { left: { de: Algerien, en: Algeria }, right: { de: Frankreich, en: France } }
+          - { left: { de: Libyen, en: Libya }, right: { de: Italien, en: Italy } }
+        distractors:
+          - { de: Spanien, en: Spain }
+        explanation:
+          de: "Italien eroberte Libyen 1911/12. Spanien hatte in Afrika nur kleine Gebiete."
+          en: "Italy conquered Libya in 1911/12. Spain had only small areas in Africa."
+      - type: single-choice
+        id: lineal
+        text:
+          de: "Warum verlaufen viele Grenzen in Afrika fast gerade?"
+          en: "Why do many borders in Africa run almost straight?"
+        options:
+          - text:
+              {
+                de: "Sie wurden in Europa gezogen, ohne auf Gemeinschaften und Gelände zu achten.",
+                en: "They were drawn in Europe without regard for communities or terrain.",
+              }
+            correct: true
+            info:
+              {
+                de: "Salisbury sagte selbst, man habe Linien auf Karten gezogen.",
+                en: "Salisbury himself said that lines were drawn on maps.",
+              }
+          - text:
+              {
+                de: "Afrikanische Herrscher haben sie nach alten Grenzen so festgelegt.",
+                en: "African rulers fixed them like this along old borders.",
+              }
+            correct: false
+            info: { de: "Afrikanische Herrscher saßen nicht am Tisch.", en: "African rulers were not at the table." }
+          - text:
+              {
+                de: "Die Flüsse und Berge in Afrika sind besonders gerade.",
+                en: "The rivers and mountains of Africa are especially straight.",
+              }
+            correct: false
+            info:
+              {
+                de: "Gerade Grenzen gehen oft quer durch Flüsse und Berge.",
+                en: "Straight borders often cut across rivers and mountains.",
+              }
+        explanation:
+          de: "Die Grenzen entstanden aus Verträgen der Kolonialmächte."
+          en: "The borders came from treaties between the colonial powers."
+      - type: true-false
+        id: grenzen-aendern
+        text:
+          de: "1964 beschlossen die afrikanischen Staaten, die Grenzen aus der Kolonialzeit zu behalten."
+          en: "In 1964 the African states agreed to keep the borders from colonial times."
+        answer: true
+        explanation:
+          de: "Sie wollten Streit um neue Grenzen vermeiden. Das zeigt, dass Afrikaner selbst über die Folgen der Aufteilung entschieden."
+          en: "They wanted to avoid disputes over new borders. It shows that Africans themselves decided about the effects of the division."
