@@ -63,6 +63,17 @@ blocks:
         explanation:
           de: "Kunstwerke, vor allem aus Messing, aus dem Königreich Benin im heutigen Nigeria. Britische Soldaten nahmen sie 1897 mit."
           en: "Works of art, mostly of brass, from the kingdom of Benin in today's Nigeria. British soldiers took them in 1897."
+      - type: figure
+        image: images/benin-messingplatte.jpg
+        alt:
+          de: "Reliefplatte aus Messing mit der Figur eines Mannes mit Kopfschmuck, umgeben von rosettenförmigen Verzierungen."
+          en: "Brass relief plaque showing a man in a headdress surrounded by rosette-shaped ornaments."
+        caption:
+          de: "Messingplatte aus dem Königreich Benin (16. oder 17. Jahrhundert). Britische Truppen nahmen solche Platten 1897 mit. Heute liegt diese im British Museum in London."
+          en: "Brass plaque from the Kingdom of Benin (16th or 17th century). British troops took such plaques in 1897. This one is now in the British Museum in London."
+        source: "https://commons.wikimedia.org/wiki/File:Benin_brass_plaque_03_(cropped).jpg"
+        author: "Michel wal (Foto, 2009); Platte: Künstler des Königreichs Benin"
+        licence: CC-BY-SA-3.0
       - type: matching
         id: spur-ursache
         text:

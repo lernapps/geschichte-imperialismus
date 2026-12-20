@@ -157,6 +157,17 @@ blocks:
         explanation:
           de: "Jede Aussage hat einen Sprecher und einen Zweck. Das gehört zum Lesen von Quellen."
           en: "Every statement has a speaker and a purpose. That is part of reading sources."
+      - type: figure
+        image: images/in-the-rubber-coils-punch-1906.jpg
+        alt:
+          de: "Schwarz-weiße Karikatur einer riesigen Schlange mit dem Kopf eines gekrönten Königs, die sich um einen Mann im Kongo windet. Im Hintergrund hält eine Frau ein Kind."
+          en: "Black-and-white cartoon of a giant snake with the head of a crowned king coiled around a man in the Congo. In the background a woman holds a child."
+        caption:
+          de: "„In the Rubber Coils“, Karikatur von Edward Linley Sambourne, Punch, 28. November 1906: Leopold II. als Würgeschlange. Britische Kritik an der Kautschukherrschaft, eine Sicht von außen. Die Menschen im Kongo erscheinen darin nur als Opfer."
+          en: "“In the Rubber Coils”, cartoon by Edward Linley Sambourne, Punch, 28 November 1906: Leopold II as a constrictor snake. British criticism of the rubber regime, a view from outside. The people of the Congo appear in it only as victims."
+        source: "https://commons.wikimedia.org/wiki/File:Punch_congo_rubber_cartoon.jpg"
+        author: "Edward Linley Sambourne, 1906"
+        licence: gemeinfrei
   - type: section
     id: quellen
     title: { de: "Wessen Sicht ist das?", en: "Whose view is this?" }

@@ -40,7 +40,7 @@ Du-Form, einfache Sprache. „Kolonisierte“ (Menschen in einer Kolonie), „Ko
 
 - `ZeitstrahlAnzeige` (G-01) und `KarteAnzeige` (G-02), kopiert aus lernapps/geschichte-zeit-und-quellen und lernapps/geschichte-griechenland (Vorgaben-Branch, Herkunft im Dateikopf). Beide zeigen nur.
 - Karten: Grundkarte Welt `src/data/welt-grundkarte.yaml`; Gebiete `src/data/kolonien-gebiete.yaml` (erzeugt aus Längen- und Breitengraden, eigene grobe Zeichnung, kein Atlas abgezeichnet); Orte `kolonien-orte.yaml`. Muster 1 Großbritannien, 2 Frankreich, 3 Deutsches Reich, 4 Belgien, 5 Portugal, 6 Italien und Niederlande. Zwei Stände: um 1880, um 1914; „… dazu“-Gebiete sind neu.
-- `images/konferenztisch.svg`: eigene schematische Zeichnung, `labelled-figure`, Beschriftung als Marker A bis C, Alt-Text nennt alle Teile. Keine Nachzeichnung eines historischen Bildes. Die Rhodes-Karikatur ist nur beschrieben (Wikimedia Commons war nicht erreichbar), mit Kärtchen.
+- Historische Bilder nur im Original (Nachtrag 4), `figure` mit Nachweis, aus Branch `vorgaben` `bilder/geschichte-imperialismus/nachweis.yaml`: Kongokonferenz 1884, Rhodes-Koloss 1892, Menelik II., Adwa 1896, „In the Rubber Coils“ 1906, Benin-Platte (CC-BY-SA-3.0). Karikaturen und Zeitungsbilder stehen als Quellen der Zeit mit Einordnung in der Bildunterschrift. Eigene SVG nur für Karten und Zeitstrahl.
 
 ## Sources
 

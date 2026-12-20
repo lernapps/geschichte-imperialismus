@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 2
-failedChecks: { checks-pass: 2, usable-at-360px: 2 }
+failedChecks: { checks-pass: 4, usable-at-360px: 2 }
 ---
 
 # Plan: geschichte-imperialismus, first version

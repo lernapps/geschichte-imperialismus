@@ -16,11 +16,11 @@ blocks:
           de: |
             Nach dieser Seite kannst du erklären, wie Europa Afrika aufteilte, und auch sagen, wer dabei fehlte. Die Seite davor hat gezeigt, was die Staaten wollten. Jetzt geht es um ein Treffen im Winter 1884/85.
 
-            Der deutsche Reichskanzler Otto von Bismarck leitete in Berlin eine Konferenz, zu der Deutschland und Frankreich 14 Staaten einluden: europäische Staaten, das Osmanische Reich und die USA. Die Berliner Konferenz tagte vom 15. November 1884 bis zum 26. Februar 1885. Das Bild ist eine eigene Zeichnung zur Sitzordnung, keine Nachzeichnung eines historischen Bildes.
+            Der deutsche Reichskanzler Otto von Bismarck leitete in Berlin eine Konferenz, zu der Deutschland und Frankreich 14 Staaten einluden: europäische Staaten, das Osmanische Reich und die USA. Die Berliner Konferenz tagte vom 15. November 1884 bis zum 26. Februar 1885. Das Bild unten ist ein zeitgenössischer Stich.
           en: |
             After this page you can explain how Europe divided Africa, and also say who was missing. The page before showed what the states wanted. Now it is about a meeting in the winter of 1884/85.
 
-            The German chancellor Otto von Bismarck led a conference in Berlin to which Germany and France invited 14 states: European states, the Ottoman Empire and the USA. The Berlin Conference met from 15 November 1884 to 26 February 1885. The picture is our own drawing of the seating, not a copy of a historical picture.
+            The German chancellor Otto von Bismarck led a conference in Berlin to which Germany and France invited 14 states: European states, the Ottoman Empire and the USA. The Berlin Conference met from 15 November 1884 to 26 February 1885. The picture below is a contemporary engraving.
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
@@ -50,43 +50,17 @@ blocks:
         nojs:
           de: "Zeitstrahl der Neuzeit. Hervorgehoben ist der Imperialismus von 1880 bis 1914. Davor: Industrialisierung um 1850 und Reichsgründung 1871. Im Abschnitt: die Berliner Konferenz 1884."
           en: "Timeline of modern times. Highlighted is imperialism from 1880 to 1914. Before it: industrialisation about 1850 and the German Empire in 1871. Inside: the Berlin Conference in 1884."
-      - type: labelled-figure
-        image: images/konferenztisch.svg
+      - type: figure
+        image: images/berliner-kongokonferenz-1884.jpg
         alt:
-          de: "Zeichnung eines langen Tisches von oben. Oben und unten sitzen blau markierte Delegierte aus 13 Staaten, rechts unten ein lila markierter Delegierter des Osmanischen Reichs. Am rechten Tischende ist ein gestrichelter roter Kreis ohne Person: der Platz, den kein Vertreter Afrikas einnahm."
-          en: "Drawing of a long table seen from above. Above and below sit delegates marked blue from 13 states, bottom right one marked purple from the Ottoman Empire. At the right end of the table is a dashed red circle with nobody in it: the place that no representative of Africa took."
+          de: "Schwarz-weißer Stich von Männern in Anzügen und Uniformen an einem langen Tisch vor einer großen Afrikakarte. Es sind nur Europäer zu sehen."
+          en: "Black-and-white engraving of men in suits and uniforms at a long table in front of a large map of Africa. Only Europeans can be seen."
         caption:
-          de: "Schematische Sitzordnung der Konferenz, eigene Zeichnung."
-          en: "Schematic seating of the conference, own drawing."
-        source: { de: "eigene Zeichnung", en: "own drawing" }
+          de: "Die Berliner Konferenz 1884/85, Holzstich nach einer Zeichnung von Adalbert von Rößler. Das Bild ist eine Darstellung der Zeit für Zeitungsleser in Europa. Es zeigt Vertreter europäischer Mächte vor einer Afrikakarte, aber keine Afrikaner."
+          en: "The Berlin Conference 1884/85, wood engraving after a drawing by Adalbert von Rößler. The picture is an account of the time for newspaper readers in Europe. It shows representatives of European powers before a map of Africa, but no Africans."
+        source: "https://commons.wikimedia.org/wiki/File:Kongokonferenz.jpg"
+        author: "Adalbert von Rößler, 1884/85"
         licence: gemeinfrei
-        labels:
-          - {
-              marker: A,
-              x: 21,
-              y: 25,
-              text:
-                {
-                  de: "Delegierte aus 12 europäischen Staaten und den USA",
-                  en: "Delegates from 12 European states and the USA",
-                },
-            }
-          - {
-              marker: B,
-              x: 81,
-              y: 75,
-              text: { de: "Delegierter des Osmanischen Reichs", en: "Delegate of the Ottoman Empire" },
-            }
-          - {
-              marker: C,
-              x: 91,
-              y: 50,
-              text:
-                {
-                  de: "Der Platz, den kein Vertreter Afrikas einnahm",
-                  en: "The place that no representative of Africa took",
-                },
-            }
       - type: single-choice
         id: wer-fehlte
         text:
@@ -182,6 +156,17 @@ blocks:
             Äthiopien war ein altes Reich. Sein Kaiser Menelik II. wusste, was Europa vorhatte. 1891 schrieb er an die europäischen Mächte. Dieser Satz wird oft zitiert:
           en: |
             Ethiopia was an old empire. Its emperor Menelik II knew what Europe planned. In 1891 he wrote to the European powers. This sentence is often quoted:
+      - type: figure
+        image: images/menelik-ii-kroenungsornat.jpg
+        alt:
+          de: "Schwarz-weiß-Foto eines Mannes mit hoher Krone und reich verziertem Mantel, der auf einem Thron sitzt und einen Stab hält."
+          en: "Black-and-white photo of a man wearing a tall crown and richly decorated cloak, seated on a throne holding a staff."
+        caption:
+          de: "Menelik II., Kaiser von Äthiopien, im Krönungsornat. Das Foto ist ein Herrscherbild und zeigt, wie er gesehen werden wollte."
+          en: "Menelik II, emperor of Ethiopia, in coronation dress. The photo is a ruler's portrait and shows how he wished to be seen."
+        source: "https://commons.wikimedia.org/wiki/File:Menelik_II_in_coronation_garb,_Emperor_of_Ethiopia.jpg"
+        author: "unbekannt, um 1900"
+        licence: gemeinfrei
       - type: quote
         text:
           de: "Wenn Mächte von weit her kommen und Afrika unter sich aufteilen wollen, werde ich kein gleichgültiger Zuschauer sein."
@@ -240,6 +225,17 @@ blocks:
         explanation:
           de: "Widerstand und ein starkes Heer waren entscheidend."
           en: "Resistance and a strong army were decisive."
+      - type: figure
+        image: images/menelik-adwa-petit-journal-1896.jpg
+        alt:
+          de: "Farbige Zeichnung eines gekrönten Reiters auf einem weißen Pferd mit Soldaten in einer Berglandschaft."
+          en: "Coloured illustration of a crowned rider on a white horse with soldiers in a mountain landscape."
+        caption:
+          de: "Menelik II. bei Adwa 1896, Titelbild der französischen Zeitung Le Petit Journal von Fortuné Méaulle. Das Bild ist eine Darstellung für Leser in Frankreich und stellt ihn idealisiert dar."
+          en: "Menelik II at Adwa 1896, cover of the French newspaper Le Petit Journal by Fortuné Méaulle. The picture is an account for readers in France and shows him in an idealised way."
+        source: "https://commons.wikimedia.org/wiki/File:Menelik_-_Adoua-2_(cropped).jpg"
+        author: "Fortuné Méaulle, 1896"
+        licence: gemeinfrei
   - type: section
     id: bild
     title: { de: "Ein Bild von damals prüfen", en: "Testing a picture from the time" }
@@ -247,9 +243,20 @@ blocks:
       - type: text
         text:
           de: |
-            **Bildquelle:** 1892 erschien in der britischen Zeitschrift „Punch“ eine Karikatur von Edward Linley Sambourne. Sie zeigt Cecil Rhodes als Riesen, der mit einem Fuß in Kapstadt und mit dem anderen in Kairo steht und ein Telegrafenkabel durch Afrika spannt. Es wurde für Leser in Großbritannien gedruckt. Es ist eine **Darstellung** der Sicht eines Zeichners. Es zeigt nicht, wie Afrika war. (Beschrieben, kein Bild gezeigt.)
+            **Bildquelle:** 1892 erschien in der britischen Zeitschrift „Punch“ eine Karikatur von Edward Linley Sambourne. Sie zeigt Cecil Rhodes als Riesen, der mit einem Fuß in Kapstadt und mit dem anderen in Kairo steht und ein Telegrafenkabel durch Afrika spannt. Es wurde für Leser in Großbritannien gedruckt. Es ist eine **Darstellung** der Sicht eines Zeichners. Es zeigt nicht, wie Afrika war.
           en: |
-            **Picture source:** In 1892 the British magazine “Punch” printed a cartoon by Edward Linley Sambourne. It shows Cecil Rhodes as a giant with one foot in Cape Town and the other in Cairo, stringing a telegraph cable across Africa. It was printed for readers in Britain. It is a **view** of one cartoonist. It does not show what Africa was like. (Described, no picture shown.)
+            **Picture source:** In 1892 the British magazine “Punch” printed a cartoon by Edward Linley Sambourne. It shows Cecil Rhodes as a giant with one foot in Cape Town and the other in Cairo, stringing a telegraph cable across Africa. It was printed for readers in Britain. It is a **view** of one cartoonist. It does not show what Africa was like.
+      - type: figure
+        image: images/rhodes-colossus-punch-1892.jpg
+        alt:
+          de: "Karikatur eines Mannes mit Gewehr, der breitbeinig über Afrika steht und ein Telegrafenkabel in den Händen hält."
+          en: "Caricature of a man with a rifle standing astride Africa holding a telegraph wire in his hands."
+        caption:
+          de: "„The Rhodes Colossus“, Karikatur von Edward Linley Sambourne, Punch, 10. Dezember 1892. Eine Bildquelle der Zeit. Sie zeigt die Sicht eines Briten für britische Leser."
+          en: "“The Rhodes Colossus”, cartoon by Edward Linley Sambourne, Punch, 10 December 1892. A picture source of the time. It shows the view of a Briton for British readers."
+        source: "https://commons.wikimedia.org/wiki/File:Punch_Rhodes_Colossus.png"
+        author: "Edward Linley Sambourne, 1892"
+        licence: gemeinfrei
       - type: table
         caption: { de: "Kärtchen zur Karikatur", en: "Card for the cartoon" }
         header:
