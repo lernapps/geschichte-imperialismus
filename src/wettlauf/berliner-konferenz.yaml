@@ -95,40 +95,36 @@ blocks:
         options:
           - text:
               {
-                de: "Europäische Staaten, die USA und das Osmanische Reich, aber keine afrikanischen Herrscher",
-                en: "European states, the USA and the Ottoman Empire, but no African rulers",
+                de: "Europäische Staaten, die USA und das Osmanische Reich, aber keine Herrscher Afrikas",
+                en: "European states, the USA and the Ottoman Empire, but no rulers of Africa",
               }
             correct: true
-            info:
-              {
-                de: "Kein afrikanisches Reich und keine afrikanische Gemeinschaft war eingeladen.",
-                en: "No African kingdom and no African community was invited.",
-              }
+            info: { de: "Kein afrikanisches Reich war eingeladen.", en: "No African kingdom was invited." }
           - text:
               {
-                de: "Europäische Staaten und afrikanische Herrscher gemeinsam, aber ohne die USA",
-                en: "European states and African rulers together, but without the USA",
+                de: "Europäische Staaten und wichtige Herrscher Afrikas, aber ohne die USA",
+                en: "European states and important rulers of Africa, but without the USA",
               }
             correct: false
             info:
               {
-                de: "Die USA waren dabei, afrikanische Herrscher nicht.",
-                en: "The USA took part, African rulers did not.",
+                de: "Die USA waren dabei, die Herrscher Afrikas nicht.",
+                en: "The USA took part, the rulers of Africa did not.",
               }
           - text:
               {
-                de: "Nur die Staaten, die schon Kolonien in Afrika hatten",
-                en: "Only the states that already had colonies in Africa",
+                de: "Nur Staaten mit Kolonien in Afrika, ohne USA und Osmanisches Reich",
+                en: "Only states with colonies in Africa, without the USA and the Ottoman Empire",
               }
             correct: false
             info:
               {
-                de: "Es kamen auch Staaten ohne Kolonien dort, etwa die USA und Russland.",
-                en: "States without colonies there came too, such as the USA and Russia.",
+                de: "Es kamen auch Staaten ohne Kolonien dort, etwa die USA.",
+                en: "States without colonies there came too, such as the USA.",
               }
         explanation:
-          de: "Über Afrika wurde ohne die Menschen in Afrika beraten. Das gilt als Kern der Kritik an der Konferenz."
-          en: "Africa was discussed without the people of Africa. This is the heart of the criticism of the conference."
+          de: "Über Afrika wurde ohne die Menschen in Afrika beraten."
+          en: "Africa was discussed without the people of Africa."
   - type: section
     id: ergebnis
     title: { de: "Was die Konferenz beschloss", en: "What the conference decided" }
@@ -206,15 +202,44 @@ blocks:
             Menelik hielt Wort. 1896 besiegte sein Heer bei Adwa die Truppen Italiens, das Äthiopien beherrschen wollte. Äthiopien blieb unabhängig, bis Italien es 1935 angriff und 1936 besetzte. Menelik eroberte allerdings selbst Gebiete von Nachbarvölkern. Liberia, gegründet von befreiten versklavten Menschen aus Amerika und lange von deren Nachkommen regiert, war das andere Land, das nicht Kolonie wurde.
           en: |
             Menelik kept his word. In 1896 his army defeated the troops of Italy at Adwa; Italy had wanted to rule Ethiopia. Ethiopia stayed independent until Italy attacked it in 1935 and occupied it in 1936. Menelik, however, conquered areas of neighbouring peoples himself. Liberia, founded by formerly enslaved people from America and long ruled by their descendants, was the other country that did not become a colony.
-      - type: true-false
+      - type: single-choice
         id: aethiopien
         text:
-          de: "Äthiopien blieb unabhängig, auch weil sein Heer 1896 bei Adwa die italienischen Truppen besiegte."
-          en: "Ethiopia stayed independent partly because its army defeated the Italian troops at Adwa in 1896."
-        answer: true
+          de: "Warum blieb Äthiopien unabhängig, als fast ganz Afrika aufgeteilt wurde?"
+          en: "Why did Ethiopia stay independent when nearly all of Africa was divided up?"
+        options:
+          - text:
+              {
+                de: "Ein starkes Heer unter Menelik II. besiegte 1896 Italiens Truppen",
+                en: "A strong army under Menelik II defeated Italy's troops in 1896",
+              }
+            correct: true
+            info:
+              {
+                de: "Äthiopien wurde angegriffen und verteidigte sich.",
+                en: "Ethiopia was attacked and defended itself.",
+              }
+          - text:
+              {
+                de: "Die Berliner Konferenz hatte das Land ausdrücklich unter Schutz gestellt",
+                en: "The Berlin Conference had expressly placed the country under protection",
+              }
+            correct: false
+            info:
+              {
+                de: "Die Konferenz hat Afrikas Herrscher gar nicht beteiligt.",
+                en: "The conference did not involve Africa's rulers at all.",
+              }
+          - text:
+              {
+                de: "Kein europäischer Staat wollte das arme Land und griff es je an",
+                en: "No European state wanted the poor country or ever attacked it",
+              }
+            correct: false
+            info: { de: "Italien griff an und verlor bei Adwa.", en: "Italy attacked and lost at Adwa." }
         explanation:
-          de: "Menelik II. verteidigte sein Land. Das zeigt, dass Afrikaner Widerstand leisteten und nicht nur zuschauten."
-          en: "Menelik II defended his country. It shows that Africans resisted and did not just watch."
+          de: "Widerstand und ein starkes Heer waren entscheidend."
+          en: "Resistance and a strong army were decisive."
   - type: section
     id: bild
     title: { de: "Ein Bild von damals prüfen", en: "Testing a picture from the time" }
@@ -252,34 +277,41 @@ blocks:
       - type: single-choice
         id: karikatur-fehlt
         text:
-          de: "Eine britische Zeitschrift druckt 1892 eine Karikatur: Rhodes als Riese über Afrika. Was sagt das Bild vor allem aus?"
-          en: "A British magazine prints a cartoon in 1892: Rhodes as a giant over Africa. What does the picture mainly tell us?"
+          de: "Eine britische Zeitschrift druckt 1892 eine Karikatur: Rhodes als Riese über Afrika. Was verrät sie vor allem?"
+          en: "A British magazine prints a cartoon in 1892: Rhodes as a giant over Africa. What does it mainly reveal?"
         options:
           - text:
               {
-                de: "Wie ein Zeichner Afrika als etwas sah, das man sich nehmen kann",
-                en: "How a cartoonist saw Africa as something one could take",
+                de: "Wie ein Zeichner für britische Leser Afrika als Gebiet darstellte, das ein Mann überspannt",
+                en: "How a cartoonist showed Africa to British readers as an area one man could span",
               }
             correct: true
             info:
-              { de: "Es zeigt die Sicht eines Briten für Briten.", en: "It shows the view of a Briton for Britons." }
-          - text: { de: "Wie die Menschen in Afrika wirklich lebten", en: "How the people of Africa really lived" }
-            correct: false
-            info: { de: "Davon zeigt das Bild nichts.", en: "The picture shows nothing of that." }
+              {
+                de: "Es zeigt eine Sicht von außen und für Leser in Großbritannien.",
+                en: "It shows a view from outside, for readers in Britain.",
+              }
           - text:
               {
-                de: "Dass die Menschen in Afrika den Plan unterstützten",
-                en: "That the people of Africa supported the plan",
+                de: "Wie Menschen in Afrika die Pläne von Rhodes damals sahen und bewerteten",
+                en: "How people in Africa saw and judged the plans of Rhodes at the time",
+              }
+            correct: false
+            info: { de: "Ihre Sicht kommt im Bild nicht vor.", en: "Their view does not appear in the picture." }
+          - text:
+              {
+                de: "Wie Afrika um 1892 aussah, weil der Zeichner es genau vermessen hatte",
+                en: "What Africa looked like about 1892, because the artist had surveyed it exactly",
               }
             correct: false
             info:
               {
-                de: "Sie kommen im Bild nicht vor, also sagt es dazu nichts.",
-                en: "They do not appear in the picture, so it says nothing about this.",
+                de: "Eine Karikatur übertreibt und zeigt keine genaue Karte.",
+                en: "A cartoon exaggerates and is no exact map.",
               }
         explanation:
-          de: "Ein Bild zeigt, was jemand zeigen wollte. Wer fehlt, gehört zur Quellenkritik dazu."
-          en: "A picture shows what someone wanted to show. Who is missing is part of judging a source."
+          de: "Ein Bild zeigt, was jemand zeigen wollte."
+          en: "A picture shows what someone wanted to show."
       - type: ordering
         id: reihenfolge
         text:

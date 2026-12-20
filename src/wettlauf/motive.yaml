@@ -171,41 +171,41 @@ blocks:
       - type: single-choice
         id: rhodes-bote
         text:
-          de: "Rhodes sagt: „Das Reich ist eine Brotfrage.“ Wie sieht er den Zusammenhang zwischen Imperialismus und Arbeitslosigkeit in Großbritannien?"
-          en: "Rhodes says: “The Empire is a bread and butter question.” How does he see the link between imperialism and unemployment in Britain?"
+          de: "Rhodes sagt: „Das Reich ist eine Brotfrage.“ Welchen Zusammenhang sieht er zwischen Imperialismus und Arbeitslosigkeit in Großbritannien?"
+          en: "Rhodes says: “The Empire is a bread and butter question.” What link does he see between imperialism and unemployment in Britain?"
         options:
           - text:
               {
-                de: "Neue Länder sollen Märkte und Platz für Menschen schaffen, damit Unruhe zu Hause sinkt.",
-                en: "New lands should provide markets and room for people so that unrest at home falls.",
+                de: "Neue Märkte und Siedlungsland sollen die Unruhe im eigenen Land verringern",
+                en: "New markets and land to settle should reduce unrest at home",
               }
             correct: true
             info:
               {
-                de: "Genau, er sieht Kolonien als Lösung für Probleme im eigenen Land.",
-                en: "Exactly, he sees colonies as a solution for problems at home.",
+                de: "Genau: Kolonien sollen Probleme zu Hause lösen.",
+                en: "Exactly: colonies should solve problems at home.",
               }
           - text:
               {
-                de: "Die Arbeitslosen sollen in die Kolonien reisen, um die Menschen dort zu befreien.",
-                en: "The unemployed should travel to the colonies in order to free the people there.",
-              }
-            correct: false
-            info: { de: "Davon ist in der Quelle keine Rede.", en: "The source says nothing of this." }
-          - text:
-              {
-                de: "Kolonien sollen Großbritannien billiger zu verteidigen machen und Soldaten sparen.",
-                en: "Colonies are meant to make Britain cheaper to defend and to save soldiers.",
+                de: "Die Kolonien sollen den Menschen dort Arbeit und Wohlstand bringen",
+                en: "The colonies should bring work and prosperity to the people there",
               }
             correct: false
             info:
               {
-                de: "Rhodes spricht von Märkten und Land für Menschen, nicht von Verteidigung.",
-                en: "Rhodes speaks of markets and land for people, not of defence.",
+                de: "Davon spricht Rhodes nicht. Die Menschen in den Kolonien kommen bei ihm nicht vor.",
+                en: "Rhodes does not say this. The people in the colonies do not appear in his words.",
               }
+          - text:
+              {
+                de: "Arbeitslose sollen als Soldaten dienen, damit der Staat weniger zahlen muss",
+                en: "The unemployed should serve as soldiers so that the state pays less",
+              }
+            correct: false
+            info: { de: "Er nennt Märkte und Land, nicht das Heer.", en: "He names markets and land, not the army." }
         explanation:
-          de: "Rhodes spricht zu seinen Landsleuten. Er will zeigen, dass Kolonien auch ihnen nützen. Die Menschen in den Kolonien kommen bei ihm nicht vor."
-          en: "Rhodes speaks to his own countrymen. He wants to show that colonies help them too. The people in the colonies do not appear in what he says."
+          de: "Rhodes spricht zu seinen Landsleuten und nennt ihren Nutzen."
+          en: "Rhodes speaks to his own countrymen and names their benefit."
       - type: multiple-choice
         id: sicht-naoroji
         text:
@@ -248,12 +248,45 @@ blocks:
         explanation:
           de: "Quellen der Herrschenden zeigen ihre Sicht. Für ein ganzes Bild braucht man auch Stimmen der Beherrschten."
           en: "Sources of the rulers show their view. For the whole picture you also need voices of the ruled."
-      - type: true-false
+      - type: single-choice
         id: rassismus-stimmt
         text:
-          de: "Die Behauptung, Europäer seien anderen Menschen überlegen, ist wissenschaftlich begründet."
-          en: "The claim that Europeans were superior to other people has a scientific basis."
-        answer: false
+          de: "Ferry behauptet, „höhere Rassen“ hätten ein Recht über „niedere“. Wozu diente diese Behauptung vor allem?"
+          en: "Ferry claims that “superior races” had a right over “inferior” ones. What did this claim mainly serve?"
+        options:
+          - text:
+              {
+                de: "Sie ließ Herrschaft und Gewinn wie eine Pflicht zur Zivilisierung aussehen",
+                en: "It made rule and profit look like a duty to civilise",
+              }
+            correct: true
+            info:
+              {
+                de: "So wurde Herrschaft gerechtfertigt. Die Idee hat keine wissenschaftliche Grundlage.",
+                en: "This is how rule was justified. The idea has no scientific basis.",
+              }
+          - text:
+              {
+                de: "Sie war das Ergebnis von Forschung, die Politiker nur weitergaben",
+                en: "It was the result of research that politicians merely passed on",
+              }
+            correct: false
+            info:
+              {
+                de: "Rassismus ist keine Wissenschaft. Er wurde auch von Politikern benutzt.",
+                en: "Racism is not science. Politicians used it as well.",
+              }
+          - text:
+              {
+                de: "Sie sollte die Menschen in den Kolonien vor Ausbeutung schützen",
+                en: "It was meant to protect the people in the colonies from exploitation",
+              }
+            correct: false
+            info:
+              {
+                de: "Im Gegenteil: Sie sollte die Ausbeutung erlauben.",
+                en: "On the contrary: it was meant to allow exploitation.",
+              }
         explanation:
-          de: "Rassismus hat keine wissenschaftliche Grundlage. Er diente damals dazu, Herrschaft zu rechtfertigen."
-          en: "Racism has no scientific basis. At the time it served to justify rule."
+          de: "Rassismus diente dazu, Herrschaft zu rechtfertigen."
+          en: "Racism served to justify rule."

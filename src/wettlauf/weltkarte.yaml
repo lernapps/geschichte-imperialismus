@@ -29,30 +29,38 @@ blocks:
           de: "Schätze: Wie viel von Afrika wurde um 1880 von europäischen Staaten regiert?"
           en: "Estimate: How much of Africa was ruled by European states about 1880?"
         options:
-          - text: { de: "Etwa ein Zehntel, vor allem Küstenstreifen", en: "About a tenth, mostly strips of coast" }
+          - text: { de: "Etwa ein Zehntel, vor allem an den Küsten", en: "About a tenth, mostly on the coasts" }
             correct: true
             info:
               {
-                de: "Richtig geschätzt. Das Innere Afrikas wurde von afrikanischen Reichen und Gemeinschaften regiert.",
-                en: "Well estimated. The inland of Africa was ruled by African kingdoms and communities.",
+                de: "Richtig geschätzt. Das Innere regierten afrikanische Reiche und Gemeinschaften.",
+                en: "Well estimated. The inland was ruled by African kingdoms and communities.",
               }
-          - text: { de: "Etwa die Hälfte, vor allem im Norden", en: "About half, mostly in the north" }
+          - text:
+              {
+                de: "Etwa ein Drittel, vor allem im Norden und Süden",
+                en: "About a third, mostly in the north and south",
+              }
             correct: false
             info:
               {
-                de: "So viel war es noch nicht. Die Karte unten zeigt, wie wenig es um 1880 war.",
-                en: "It was not that much yet. The map below shows how little it was about 1880.",
+                de: "Das wäre zu viel. Die Karte unten zeigt den Stand um 1880.",
+                en: "That would be too much. The map below shows the state about 1880.",
               }
-          - text: { de: "Fast ganz Afrika", en: "Nearly all of Africa" }
+          - text:
+              {
+                de: "Etwa zwei Drittel, vor allem im Osten und Westen",
+                en: "About two thirds, mostly in the east and west",
+              }
             correct: false
             info:
               {
-                de: "Das ist der Stand um 1914. Um 1880 war es nur ein Bruchteil.",
-                en: "That is the state about 1914. About 1880 it was only a fraction.",
+                de: "So viel wurde erst später aufgeteilt. Vergleiche die Stände der Karte.",
+                en: "That much was divided only later. Compare the stages of the map.",
               }
         explanation:
-          de: "Um 1880 gehörte nur ein kleiner Teil Afrikas zu europäischen Staaten. Bis 1914 änderte sich das stark."
-          en: "About 1880 only a small part of Africa belonged to European states. By 1914 this had changed greatly."
+          de: "Um 1880 gehörte nur ein kleiner Teil Afrikas zu europäischen Staaten."
+          en: "About 1880 only a small part of Africa belonged to European states."
   - type: section
     id: karte
     title:
@@ -236,15 +244,48 @@ blocks:
         explanation:
           de: "Staaten, die erst spät dabei waren, drängten nach 1880 besonders. So wuchs die Rivalität."
           en: "States that joined late pushed especially hard after 1880. That raised the rivalry."
-      - type: true-false
+      - type: single-choice
         id: kolonie-frei
         text:
-          de: "Eine Kolonie war ein selbstständiger Staat, der sich frei mit einem europäischen Land verbündete."
-          en: "A colony was an independent state that freely allied itself with a European country."
-        answer: false
+          de: "Was unterscheidet eine Kolonie von einem Land, das sich mit einem europäischen Staat verbündet?"
+          en: "What distinguishes a colony from a country allied with a European state?"
+        options:
+          - text:
+              {
+                de: "Ein fremder Staat bestimmte die Regierung, die Menschen wurden nicht gefragt",
+                en: "A foreign state decided the government, the people were not asked",
+              }
+            correct: true
+            info:
+              {
+                de: "So ist Kolonie definiert: Herrschaft von außen.",
+                en: "That is how colony is defined: rule from outside.",
+              }
+          - text:
+              {
+                de: "Die Menschen stellten sich freiwillig unter den Schutz Europas und wählten ihre Regierung",
+                en: "The people put themselves under Europe's protection and chose their government",
+              }
+            correct: false
+            info:
+              {
+                de: "Das beschreibt ein Bündnis. Eine Kolonie wurde beherrscht, oft gegen den Willen.",
+                en: "That describes an alliance. A colony was ruled, often against the people's will.",
+              }
+          - text:
+              {
+                de: "Die Menschen regierten sich selbst, durften aber nur mit Europa Handel treiben",
+                en: "The people governed themselves but could trade only with Europe",
+              }
+            correct: false
+            info:
+              {
+                de: "Auch dann wäre die Regierung selbstständig. In einer Kolonie war sie es nicht.",
+                en: "Even then the government would be independent. In a colony it was not.",
+              }
         explanation:
-          de: "Eine Kolonie wurde von einem fremden Staat beherrscht. Die Menschen dort entschieden nicht selbst über ihre Regierung."
-          en: "A colony was ruled by a foreign state. The people there did not decide on their government themselves."
+          de: "Entscheidend ist, wer regiert: In der Kolonie ein fremder Staat."
+          en: "What matters is who governs: in a colony a foreign state."
       - type: ordering
         id: reihenfolge
         text:

@@ -73,33 +73,33 @@ blocks:
         options:
           - text:
               {
-                de: "Damit die Männer schneller die verlangte Menge Kautschuk brachten",
-                en: "So that the men brought the demanded amount of rubber faster",
+                de: "Männer sollten aus Sorge um ihre Frauen schneller Kautschuk liefern",
+                en: "Men should deliver rubber faster out of worry for their wives",
               }
             correct: true
             info:
               {
-                de: "Er sagt das ausdrücklich: Die Männer wollten ihre Frauen zurück.",
+                de: "Er sagt es ausdrücklich: Die Männer wollten ihre Frauen zurück.",
                 en: "He says so plainly: the men wanted their wives back.",
               }
           - text:
               {
-                de: "Weil die Frauen sich geweigert hatten, Kautschuk zu sammeln",
-                en: "Because the women had refused to collect rubber",
+                de: "Frauen sollten den Kautschuk selbst sammeln, weil Männer fehlten",
+                en: "Women should collect the rubber themselves because men were missing",
               }
             correct: false
             info:
               { de: "Er sagt, Kautschuk sammeln sei Männerarbeit.", en: "He says collecting rubber was men's work." }
           - text:
               {
-                de: "Um sie vor Kämpfen zwischen Dörfern zu schützen",
-                en: "To protect them from fights between villages",
+                de: "Die Firma wollte die Frauen als Arbeiterinnen für die Station gewinnen",
+                en: "The company wanted to win the women as workers for the station",
               }
             correct: false
             info: { de: "Davon sagt er in diesem Wortwechsel nichts.", en: "He says nothing of this in this exchange." }
         explanation:
-          de: "Das Festhalten von Angehörigen war ein Mittel, um Menschen zur Arbeit zu zwingen."
-          en: "Holding relatives was a means of forcing people to work."
+          de: "Das Festhalten von Angehörigen zwang Menschen zur Arbeit."
+          en: "Holding relatives forced people to work."
   - type: section
     id: erklaerung
     title: { de: "Was das für die Menschen hieß", en: "What it meant for the people" }

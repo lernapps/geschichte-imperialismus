@@ -161,35 +161,71 @@ blocks:
         options:
           - text:
               {
-                de: "Ein Werturteil, das ich mit Quellen begründen kann",
-                en: "A value judgement that I can back with sources",
+                de: "Ein Werturteil, das ich mit Quellen begründen muss",
+                en: "A value judgement that I have to back with sources",
               }
             correct: true
             info:
               {
-                de: "Es sagt, was richtig oder falsch war, und stützt sich auf Belege.",
-                en: "It says what was right or wrong and relies on evidence.",
+                de: "Es sagt, was richtig oder falsch war, und braucht Belege.",
+                en: "It says what was right or wrong and needs evidence.",
               }
           - text:
-              { de: "Eine Tatsache, die jede Quelle gleich belegt", en: "A fact that every source proves the same way" }
+              {
+                de: "Eine Tatsache, die man in jeder Quelle gleich nachlesen kann",
+                en: "A fact that can be read the same way in every source",
+              }
+            correct: false
+            info: { de: "„Unrecht“ ist ein Urteil, keine Messung.", en: "“Unjust” is a judgement, not a measurement." }
+          - text:
+              {
+                de: "Eine Meinung, die jede Seite gleich gut belegen kann",
+                en: "An opinion that every side can back equally well",
+              }
             correct: false
             info:
               {
-                de: "„Unrecht“ ist ein Urteil und keine Messung.",
-                en: "“Unjust” is a judgement and not a measurement.",
+                de: "Ein Urteil gewichtet Belege und nennt die Sicht.",
+                en: "A judgement weighs evidence and names the view.",
               }
-          - text: { de: "Eine Meinung, die man nicht begründen muss", en: "An opinion that need not be justified" }
-            correct: false
-            info: { de: "Ein Urteil in Geschichte braucht Belege.", en: "A judgement in history needs evidence." }
         explanation:
-          de: "In Geschichte begründest du dein Urteil mit Quellen und nennst, aus welcher Sicht du urteilst."
-          en: "In history you justify your judgement with sources and say from whose view you judge."
-      - type: true-false
+          de: "In Geschichte begründest du dein Urteil mit Quellen."
+          en: "In history you justify your judgement with sources."
+      - type: single-choice
         id: heute-folgen
         text:
-          de: "Die Kolonialzeit hat heute keine Folgen mehr, weil die Kolonien inzwischen unabhängig sind."
-          en: "Colonial times have no effects today because the colonies are independent now."
-        answer: false
+          de: "Welche Aussage über die Folgen der Kolonialzeit heute ist am besten begründet?"
+          en: "Which statement about the effects of colonial times today is best supported?"
+        options:
+          - text:
+              {
+                de: "Grenzen, Museumsobjekte und Straßennamen gehen auf Entscheidungen der Kolonialzeit zurück",
+                en: "Borders, museum objects and street names go back to decisions of colonial times",
+              }
+            correct: true
+            info: { de: "Alle drei Spuren führen zur Kolonialzeit.", en: "All three traces lead to colonial times." }
+          - text:
+              {
+                de: "Folgen gibt es nur in Afrika, in Europa sind keine geblieben",
+                en: "There are effects only in Africa, none remained in Europe",
+              }
+            correct: false
+            info:
+              {
+                de: "Auch Museen und Straßennamen in Europa zeigen Folgen.",
+                en: "Museums and street names in Europe show effects too.",
+              }
+          - text:
+              {
+                de: "Die Folgen sind verschwunden, seit die Kolonien unabhängig sind",
+                en: "The effects disappeared once the colonies became independent",
+              }
+            correct: false
+            info:
+              {
+                de: "Grenzen und Streit um Rückgabe wirken weiter.",
+                en: "Borders and disputes over returns still have an effect.",
+              }
         explanation:
-          de: "Grenzen, Museumsobjekte und Straßennamen zeigen, dass die Folgen bis heute wirken."
-          en: "Borders, museum objects and street names show that the effects still have an effect today."
+          de: "Die Folgen reichen bis heute."
+          en: "The effects reach to today."
