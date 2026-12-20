@@ -20,7 +20,7 @@ blocks:
 
             **Straßennamen.** In vielen deutschen Städten tragen Straßen die Namen von Männern, die Kolonien eroberten. Menschen streiten darüber, ob das so bleiben soll.
 
-            **Museumsobjekte.** 1897 plünderten britische Soldaten die Stadt Benin im heutigen Nigeria. Tausende Kunstwerke aus Messing (einem Metall), die **Benin-Bronzen**, kamen nach Europa, auch in deutsche Museen. 2022 gab Deutschland das Eigentum an diesen Stücken an Nigeria zurück, und erste Stücke wurden zurückgegeben.
+            **Museumsobjekte.** 1897 plünderten britische Soldaten die Stadt Benin im heutigen Nigeria (nicht der heutige Staat Benin). Tausende Kunstwerke aus Messing (einem Metall), die **Benin-Bronzen**, kamen nach Europa, auch in deutsche Museen. 2022 gab Deutschland das Eigentum an diesen Stücken an Nigeria zurück, und erste Stücke wurden zurückgegeben.
           en: |
             After this page you can name effects of colonial times today and answer the key question of the chapter. The page before was about everyday life in the Congo. Now you ask: what do we still feel today?
 
@@ -28,7 +28,7 @@ blocks:
 
             **Street names.** In many German cities streets bear the names of men who conquered colonies. People argue about whether this should stay.
 
-            **Museum objects.** In 1897 British soldiers looted the city of Benin in today's Nigeria. Thousands of brass works of art, the **Benin Bronzes**, came to Europe, also to German museums. In 2022 Germany returned the ownership to Nigeria, and the first pieces were handed back.
+            **Museum objects.** In 1897 British soldiers looted the city of Benin in today's Nigeria (not today's state of Benin). Thousands of brass works of art, the **Benin Bronzes**, came to Europe, also to German museums. In 2022 Germany returned the ownership to Nigeria, and the first pieces were handed back.
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:

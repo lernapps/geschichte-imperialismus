@@ -52,18 +52,18 @@ blocks:
           en: "**Warning:** The first quotation contains racist sentences. They are false. We show them because they show how Ferry thought."
       - type: quote
         text:
-          de: "Die Kolonialpolitik ist die Tochter der Industriepolitik. Für die reichen Länder ist die Kolonie eine der besten Geldanlagen. Die höheren Rassen haben ein Recht gegenüber den niederen Rassen. Sie haben die Pflicht, die niederen Rassen zu zivilisieren."
-          en: "Colonial policy is the daughter of industrial policy. For rich countries a colony is one of the best ways to invest money. The superior races have a right over the inferior races. They have the duty to civilise the inferior races."
+          de: "Die Kolonialpolitik ist die Tochter der Industriepolitik. […] Für die reichen Länder ist die Kolonie eine der besten Geldanlagen. […] Die sogenannten höheren Rassen haben ein Recht gegenüber den sogenannten niederen Rassen. Sie haben die Pflicht, diese zu zivilisieren."
+          en: "Colonial policy is the daughter of industrial policy. […] For rich countries a colony is one of the best ways to invest money. […] The so-called superior races have a right over the so-called inferior races. They have the duty to civilise them."
         origin:
           author: Jules Ferry
           work: { de: "Rede in der französischen Abgeordnetenkammer", en: "Speech in the French Chamber of Deputies" }
           year: 1885
         source:
           {
-            de: "eigene Übersetzung (gekürzt) aus dem Französischen; Original gemeinfrei",
-            en: "own translation (shortened) from the French; original in the public domain",
+            de: "Rede vom 28. Juli 1885, drei Stellen gekürzt zusammengefügt; eigene Übersetzung aus dem Französischen; Original gemeinfrei",
+            en: "Speech of 28 July 1885, three passages joined and shortened; own translation from the French; original in the public domain",
           }
-        licence: CC0-1.0
+        licence: gemeinfrei
       - type: quote
         text:
           de: "Ich war gestern im Londoner East End und besuchte eine Versammlung von Arbeitslosen und hörte die Rufe „Brot, Brot!“ Das Reich ist eine Brotfrage. Wenn ihr einen Bürgerkrieg vermeiden wollt, müsst ihr Imperialisten werden und neue Länder gewinnen, um die Menschen, für die es zu Hause keine Arbeit gab, anzusiedeln und neue Märkte für die Waren aus Fabriken und Bergwerken zu schaffen."
@@ -74,10 +74,10 @@ blocks:
           year: 1895
         source:
           {
-            de: "eigene Übersetzung nach der englischen Überlieferung; gekürzt; Original gemeinfrei",
-            en: "own translation of the English tradition, shortened; original in the public domain",
+            de: "Überlieferung über mehrere Zitate (unter anderem Lenin 1916); Wortlaut ungeprüft; eigene Übersetzung, gekürzt",
+            en: "Passed down through several quotations (among them Lenin 1916); wording unchecked; own translation, shortened",
           }
-        licence: CC0-1.0
+        licence: gemeinfrei
       - type: quote
         text:
           de: "Wir wollen niemand in den Schatten stellen, aber wir verlangen auch unseren Platz an der Sonne."
@@ -88,10 +88,10 @@ blocks:
           year: 1897
         source:
           {
-            de: "Reichstagsrede, 6. Dezember 1897; Übersetzung eigen; Original gemeinfrei",
-            en: "Reichstag speech, 6 December 1897; own translation; original in the public domain",
+            de: "Reichstagsrede zur Besetzung von Kiautschou, 6. Dezember 1897; Wortlaut des Originals; gemeinfrei",
+            en: "Reichstag speech on the occupation of Kiautschou, 6 December 1897; own translation; original in the public domain",
           }
-        licence: CC0-1.0
+        licence: gemeinfrei
       - type: table
         caption: { de: "Quellenkärtchen zu den drei Reden", en: "Source card for the three speeches" }
         header:
@@ -111,8 +111,8 @@ blocks:
               }
           - - { de: "Bülow", en: "Bülow" }
             - {
-                de: "Deutscher Staatssekretär, 1897, für den Reichstag. Er wollte Zustimmung für Flotte und Kolonien.",
-                en: "German secretary of state, 1897, for the Reichstag. He wanted support for a fleet and colonies.",
+                de: "Deutscher Staatssekretär, 1897, für den Reichstag. Er verteidigte die Besetzung von Kiautschou und warb für Flotte und Kolonien.",
+                en: "German secretary of state, 1897, for the Reichstag. He defended the occupation of Kiautschou and promoted a fleet and colonies.",
               }
   - type: section
     id: motive
@@ -121,9 +121,9 @@ blocks:
       - type: text
         text:
           de: |
-            Aus solchen Stimmen lesen Historikerinnen und Historiker vier Motive heraus. **Wirtschaft:** Fabriken brauchten Rohstoffe wie Kautschuk und Märkte, auf denen sie verkaufen konnten. **Macht und Prestige:** Ein starker Staat besaß Kolonien. **Überlegenheitsdenken:** Viele Europäer behaupteten, sie seien anderen Menschen überlegen und müssten sie „zivilisieren“. Wir nennen so etwas **Rassismus**. Er hat keine wissenschaftliche Grundlage. Er diente dazu, Herrschaft zu rechtfertigen. **Siedlung und Mission:** Menschen wollten Land gewinnen oder Menschen zum Christentum bekehren.
+            Aus solchen Stimmen lesen Historikerinnen und Historiker vier Motive heraus. **Wirtschaft:** Fabriken brauchten Rohstoffe wie Kautschuk und Märkte, auf denen sie verkaufen konnten. **Macht und Prestige:** Ein starker Staat besaß Kolonien. **Überlegenheitsdenken:** Viele Europäer behaupteten, sie seien anderen Menschen überlegen und müssten sie „zivilisieren“. Es gibt keine „Rassen“ unter Menschen, das ist eine falsche Idee. Wir nennen so etwas **Rassismus**. Er hat keine wissenschaftliche Grundlage. Er diente dazu, Herrschaft zu rechtfertigen. **Siedlung und Mission:** Menschen wollten Land gewinnen oder Menschen zum Christentum bekehren.
           en: |
-            From such voices historians read four motives. **Economy:** factories needed raw materials such as rubber, and markets on which to sell. **Power and prestige:** a strong state owned colonies. **Belief in superiority:** many Europeans claimed they were better than other people and had to “civilise” them. We call this **racism**. It has no scientific basis. It served to justify rule. **Settlement and mission:** people wanted to gain land, or to convert people to Christianity.
+            From such voices historians read four motives. **Economy:** factories needed raw materials such as rubber, and markets on which to sell. **Power and prestige:** a strong state owned colonies. **Belief in superiority:** many Europeans claimed they were better than other people and had to “civilise” them. There are no “races” among humans; that is a false idea. We call this **racism**. It has no scientific basis. It served to justify rule. **Settlement and mission:** people wanted to gain land, or to convert people to Christianity.
       - type: definition
         term: { de: Rassismus, en: Racism }
         explanation:
@@ -159,14 +159,14 @@ blocks:
             right: { de: "Macht und Prestige", en: "Power and prestige" }
           - left:
               {
-                de: "„Die sogenannten höheren Rassen haben die Pflicht, die sogenannten niederen zu zivilisieren.“ (Ferry 1885)",
-                en: "“The so-called superior races have the duty to civilise the so-called inferior.” (Ferry 1885)",
+                de: "Ferry 1885: Die sogenannten höheren Rassen hätten die Pflicht, die sogenannten niederen zu zivilisieren.",
+                en: "Ferry 1885: the so-called superior races had the duty to civilise the so-called inferior.",
               }
             right: { de: Überlegenheitsdenken, en: "Belief in superiority" }
         distractors:
           - { de: "Schutz vor einem Angriff", en: "Protection from an attack" }
         explanation:
-          de: "Ferry nennt Geld und Rassenlehre in einer Rede. Eine Quelle kann mehrere Motive enthalten."
+          de: "Ferry nennt Geld und falsche Ideen über „Rassen“ in einer Rede. Eine Quelle kann mehrere Motive enthalten."
           en: "Ferry names money and racist ideas in one speech. One source can hold several motives."
       - type: single-choice
         id: rhodes-bote

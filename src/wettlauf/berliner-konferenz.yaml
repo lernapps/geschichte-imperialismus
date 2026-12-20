@@ -16,11 +16,11 @@ blocks:
           de: |
             Nach dieser Seite kannst du erklären, wie Europa Afrika aufteilte, und auch sagen, wer dabei fehlte. Die Seite davor hat gezeigt, was die Staaten wollten. Jetzt geht es um ein Treffen im Winter 1884/85.
 
-            Der deutsche Reichskanzler Otto von Bismarck lud 14 Staaten nach Berlin ein: europäische Staaten, das Osmanische Reich und die USA. Die Berliner Konferenz tagte vom 15. November 1884 bis zum 26. Februar 1885. Das Bild ist eine eigene Zeichnung zur Sitzordnung, keine Nachzeichnung eines historischen Bildes.
+            Der deutsche Reichskanzler Otto von Bismarck leitete in Berlin eine Konferenz, zu der Deutschland und Frankreich 14 Staaten einluden: europäische Staaten, das Osmanische Reich und die USA. Die Berliner Konferenz tagte vom 15. November 1884 bis zum 26. Februar 1885. Das Bild ist eine eigene Zeichnung zur Sitzordnung, keine Nachzeichnung eines historischen Bildes.
           en: |
             After this page you can explain how Europe divided Africa, and also say who was missing. The page before showed what the states wanted. Now it is about a meeting in the winter of 1884/85.
 
-            The German chancellor Otto von Bismarck invited 14 states to Berlin: European states, the Ottoman Empire and the USA. The Berlin Conference met from 15 November 1884 to 26 February 1885. The picture is our own drawing of the seating, not a copy of a historical picture.
+            The German chancellor Otto von Bismarck led a conference in Berlin to which Germany and France invited 14 states: European states, the Ottoman Empire and the USA. The Berlin Conference met from 15 November 1884 to 26 February 1885. The picture is our own drawing of the seating, not a copy of a historical picture.
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
@@ -59,7 +59,7 @@ blocks:
           de: "Schematische Sitzordnung der Konferenz, eigene Zeichnung."
           en: "Schematic seating of the conference, own drawing."
         source: { de: "eigene Zeichnung", en: "own drawing" }
-        licence: CC0-1.0
+        licence: gemeinfrei
         labels:
           - {
               marker: A,
@@ -136,9 +136,9 @@ blocks:
       - type: text
         text:
           de: |
-            Die Konferenz teilte Afrika **nicht** auf einer Karte auf. Sie legte Spielregeln fest. Der Handel auf den Flüssen Kongo und Niger sollte frei sein. Und: Ein Staat durfte Küstengebiet nur beanspruchen, wenn er es **wirklich besetzte** („effektive Besetzung“). Danach rannten die Staaten los, um ins Landesinnere zu kommen und Land zu sichern. Der Wettlauf um Afrika begann.
+            Die Konferenz teilte Afrika **nicht** auf einer Karte auf. Sie legte Spielregeln fest. Der Handel auf den Flüssen Kongo und Niger sollte frei sein. Und: Ein Staat durfte Küstengebiet nur beanspruchen, wenn er es **wirklich besetzte** („effektive Besetzung“). Danach rannten die Staaten los, um ins Landesinnere zu kommen und Land zu sichern. Außerdem erkannte sie den Kongo als Besitz des belgischen Königs Leopold II. an. Der Wettlauf um Afrika begann.
           en: |
-            The conference did **not** divide Africa up on a map. It laid down rules. Trade on the rivers Congo and Niger should be free. And: a state could claim coastal land only if it **really occupied** it (“effective occupation”). After that the states rushed inland to secure land. The race for Africa began.
+            The conference did **not** divide Africa up on a map. It laid down rules. Trade on the rivers Congo and Niger should be free. And: a state could claim coastal land only if it **really occupied** it (“effective occupation”). After that the states rushed inland to secure land. It also recognised the Congo as the property of the Belgian king Leopold II. The race for Africa began.
       - type: multiple-choice
         id: beschluesse
         text:
@@ -199,18 +199,18 @@ blocks:
             de: "eigene Übersetzung nach der englischen Überlieferung; Wortlaut nicht am Original geprüft",
             en: "own translation of the English tradition; wording not checked against the original",
           }
-        licence: CC0-1.0
+        licence: gemeinfrei
       - type: text
         text:
           de: |
-            Menelik hielt Wort. 1896 besiegte sein Heer bei Adwa die Truppen Italiens, das Äthiopien beherrschen wollte. Äthiopien blieb unabhängig, bis Italien es 1936 angriff. Liberia, gegründet von befreiten versklavten Menschen aus Amerika, war das andere Land, das nicht Kolonie wurde.
+            Menelik hielt Wort. 1896 besiegte sein Heer bei Adwa die Truppen Italiens, das Äthiopien beherrschen wollte. Äthiopien blieb unabhängig, bis Italien es 1935 angriff und 1936 besetzte. Menelik eroberte allerdings selbst Gebiete von Nachbarvölkern. Liberia, gegründet von befreiten versklavten Menschen aus Amerika und lange von deren Nachkommen regiert, war das andere Land, das nicht Kolonie wurde.
           en: |
-            Menelik kept his word. In 1896 his army defeated the troops of Italy at Adwa; Italy had wanted to rule Ethiopia. Ethiopia stayed independent until Italy attacked it in 1936. Liberia, founded by formerly enslaved people from America, was the other country that did not become a colony.
+            Menelik kept his word. In 1896 his army defeated the troops of Italy at Adwa; Italy had wanted to rule Ethiopia. Ethiopia stayed independent until Italy attacked it in 1935 and occupied it in 1936. Menelik, however, conquered areas of neighbouring peoples himself. Liberia, founded by formerly enslaved people from America and long ruled by their descendants, was the other country that did not become a colony.
       - type: true-false
         id: aethiopien
         text:
-          de: "Äthiopien blieb unabhängig, weil sein Heer 1896 bei Adwa die italienischen Truppen besiegte."
-          en: "Ethiopia stayed independent because its army defeated the Italian troops at Adwa in 1896."
+          de: "Äthiopien blieb unabhängig, auch weil sein Heer 1896 bei Adwa die italienischen Truppen besiegte."
+          en: "Ethiopia stayed independent partly because its army defeated the Italian troops at Adwa in 1896."
         answer: true
         explanation:
           de: "Menelik II. verteidigte sein Land. Das zeigt, dass Afrikaner Widerstand leisteten und nicht nur zuschauten."

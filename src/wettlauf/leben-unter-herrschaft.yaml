@@ -16,11 +16,11 @@ blocks:
           de: |
             Nach dieser Seite kannst du an einem Beispiel beschreiben, was Kolonialherrschaft für die Menschen bedeutete. **Kolonisierte** nennen wir die Menschen, die in einer Kolonie unter fremder Herrschaft lebten.
 
-            Der Kongo wurde 1885 zum „Kongo-Freistaat“. Der Name klingt frei, doch das Land gehörte dem belgischen König Leopold II. persönlich. 1904 legte Casement seinen Bericht vor, 1908 übernahm der belgische Staat das Land. Das Land lieferte Kautschuk für Reifen. 1903 reiste der britische Konsul (ein Vertreter seines Staates im Ausland) Roger Casement durch das Land. Dies ist ein Wortwechsel mit einem Wachposten einer Kautschukfirma. Der Wachposten war selbst ein Kongolese:
+            Der Kongo wurde 1885 zum „Kongo-Freistaat“. Der Name klingt frei, doch das Land gehörte dem belgischen König Leopold II. persönlich. 1904 legte Casement seinen Bericht vor, 1908 übernahm der belgische Staat das Land. Das Land lieferte Kautschuk für Reifen. 1903 reiste der britische Konsul (ein Vertreter seines Staates im Ausland) Roger Casement durch das Land. Dies ist ein Wortwechsel mit einem Wachposten einer Kautschukfirma. Der Wachposten war selbst ein Kongolese und arbeitete im Auftrag der Firma. Seine Antwort kennen wir nur über Casement:
           en: |
             After this page you can describe with one example what colonial rule meant for the people. **The colonised** is the name for the people who lived in a colony under foreign rule.
 
-            The Congo became the “Congo Free State” in 1885. The name sounds free, but the land belonged personally to the Belgian king Leopold II. Casement presented his report in 1904, and in 1908 the Belgian state took the land over. The land supplied rubber for tyres. In 1903 the British consul Roger Casement travelled through the country. This is an exchange with a guard of a rubber company. The guard was himself a Congolese:
+            The Congo became the “Congo Free State” in 1885. The name sounds free, but the land belonged personally to the Belgian king Leopold II. Casement presented his report in 1904, and in 1908 the Belgian state took the land over. The land supplied rubber for tyres. In 1903 the British consul Roger Casement travelled through the country. This is an exchange with a guard of a rubber company. The guard was himself a Congolese and worked for the company. We know his answer only through Casement:
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
@@ -64,7 +64,7 @@ blocks:
             de: "Report of Roger Casement, Project Gutenberg 50573; Übersetzung eigen, leicht gekürzt",
             en: "Report of Roger Casement, Project Gutenberg 50573; original English, slightly shortened",
           }
-        licence: CC0-1.0
+        licence: gemeinfrei
       - type: single-choice
         id: geiseln
         text:
@@ -107,11 +107,11 @@ blocks:
       - type: text
         text:
           de: |
-            Die Firmen und Beamten verlangten von jedem Dorf eine Menge Kautschuk. Wer sie nicht lieferte, wurde bestraft oder verlor Angehörige als **Geiseln**. **Vorsicht, brutal:** Casement berichtet auch von Menschen, denen Soldaten die Hand abgehauen hatten. Ein Junge erzählte ihm, er habe sich totgestellt, um nicht getötet zu werden. Heute sind sich Historikerinnen und Historiker einig: Es gab sehr viel Gewalt. Wie viele Menschen starben, ist unter ihnen **strittig**; die Schätzungen gehen von etwa einer bis zu über zehn Millionen Toten. Fest steht nur: Es waren sehr viele.
+            Die Firmen und Beamten verlangten von jedem Dorf eine Menge Kautschuk. Wer sie nicht lieferte, wurde bestraft oder verlor Angehörige als **Geiseln**. **Vorsicht, brutal:** Casement berichtet auch von Menschen, denen Soldaten die Hand abgehauen hatten. Ein Junge erzählte ihm, er habe aus Angst, getötet zu werden, ganz still gelegen. Heute sind sich Historikerinnen und Historiker einig: Es gab sehr viel Gewalt. Wie viele Menschen starben, ist unter ihnen **strittig**; die Schätzungen gehen von etwa einer bis zu über zehn Millionen Toten. Fest steht nur: Es waren sehr viele.
 
             Auch in anderen Kolonien litten die Menschen unter **Zwangsarbeit** und Steuern. Der britische Kolonialminister Joseph Chamberlain sagte 1901, man müsse die Menschen in Afrika zur Arbeit erziehen. Im englischen Original steht „natives“, ein Wort der Kolonialherren, das heute abwertend klingt:
           en: |
-            The companies and officials demanded a quantity of rubber from each village. Whoever did not deliver was punished or lost relatives as **hostages**. **Warning, brutal:** Casement also reports on people whose hands had been cut off by soldiers. A boy told him he had lain still, pretending to be dead, so as not to be killed. Today historians agree: there was a great deal of violence. How many people died is **disputed** among them; the estimates run from about one to over ten million dead. Only this is certain: it was very many.
+            The companies and officials demanded a quantity of rubber from each village. Whoever did not deliver was punished or lost relatives as **hostages**. **Warning, brutal:** Casement also reports on people whose hands had been cut off by soldiers. A boy told him he had lain quite still, afraid of being killed. Today historians agree: there was a great deal of violence. How many people died is **disputed** among them; the estimates run from about one to over ten million dead. Only this is certain: it was very many.
 
             In other colonies too people suffered from **forced labour** and taxes. The British colonial secretary Joseph Chamberlain said in 1901 that people in Africa must be taught to work:
       - type: definition
@@ -132,13 +132,13 @@ blocks:
             de: "zitiert im Casement-Bericht (Antwort der Kongo-Regierung); eigene Übersetzung; Original gemeinfrei",
             en: "quoted in the Casement report (reply of the Congo government); original in the public domain",
           }
-        licence: CC0-1.0
+        licence: gemeinfrei
       - type: text
         text:
           de: |
-            Chamberlain sagt, die Menschen müssten arbeiten lernen. Dabei arbeiteten sie schon. Mit einer Steuer, die man nur in Geld bezahlen konnte, wurden sie gezwungen, für Firmen zu arbeiten. Doch die Menschen leisteten Widerstand: Äthiopien besiegte Italien. In Deutsch-Ostafrika erhoben sich viele zwischen 1905 und 1907 im Maji-Maji-Aufstand.
+            Mit einer Steuer, die man nur in Geld bezahlen konnte, wurden sie gezwungen, für Firmen zu arbeiten. Doch die Menschen leisteten Widerstand: Äthiopien besiegte Italien. In Deutsch-Ostafrika erhoben sich viele zwischen 1905 und 1907 im Maji-Maji-Aufstand.
           en: |
-            Chamberlain says people had to learn to work. Yet they were already working. With a tax that could only be paid in money, they were forced to work for companies. But people resisted: Ethiopia defeated Italy. In German East Africa many rose up between 1905 and 1907 in the Maji Maji uprising.
+            With a tax that could only be paid in money, they were forced to work for companies. But people resisted: Ethiopia defeated Italy. In German East Africa many rose up between 1905 and 1907 in the Maji Maji uprising.
       - type: matching
         id: sicht
         text:
@@ -174,7 +174,10 @@ blocks:
                 en: "An exchange with a guard, written down in the report",
               }
           - - { de: "Wer?", en: "Who?" }
-            - { de: "Roger Casement, britischer Konsul, 1903", en: "Roger Casement, British consul, 1903" }
+            - {
+                de: "Roger Casement, britischer Konsul, Reise 1903, Bericht 1904",
+                en: "Roger Casement, British consul, journey 1903, report 1904",
+              }
           - - { de: "Für wen?", en: "For whom?" }
             - {
                 de: "Für die britische Regierung und die Öffentlichkeit",
@@ -222,7 +225,11 @@ blocks:
               }
             correct: true
             info: { de: "Sein Zweck prägt, was er auswählt.", en: "His purpose shapes what he selects." }
-          - text: { de: "Der belgische Staat bestritt Teile davon.", en: "The Belgian state denied parts of it." }
+          - text:
+              {
+                de: "Die Regierung des Kongo-Freistaats (König Leopold II.) bestritt Teile davon.",
+                en: "The government of the Congo Free State (King Leopold II) denied parts of it.",
+              }
             correct: true
             info: { de: "Man liest beide Seiten und vergleicht.", en: "You read both sides and compare." }
           - text:

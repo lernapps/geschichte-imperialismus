@@ -85,8 +85,8 @@ blocks:
               orte: [aethiopien, liberia]
               gebiete: [gb-alt, gb-neu, fr-alt, fr-neu, de-neu, be-neu, pt-alt, it-neu, nl-alt]
               satz:
-                de: "Um 1914: dazu Deutschland, Belgien und Italien. Großbritannien und Frankreich haben große Teile Afrikas und Südostasiens dazugewonnen."
-                en: "About 1914: Germany, Belgium and Italy have joined. Britain and France have gained large parts of Africa and Southeast Asia."
+                de: "Um 1914: dazu Deutschland, Belgien und Italien. Großbritannien und Frankreich haben große Teile Afrikas dazugewonnen."
+                en: "About 1914: Germany, Belgium and Italy have joined. Britain and France have gained large parts of Africa."
           texte:
             staende: { de: "Stand der Karte", en: "Stage of the map" }
             gebiete: { de: "Gebiete:", en: "Areas:" }
@@ -120,14 +120,18 @@ blocks:
           en: "We have been engaged in drawing lines upon maps where no white man's feet have ever trod. We have been giving away mountains and rivers and lakes to each other, only hindered by the small impediment that we never knew exactly where the mountains and rivers and lakes were."
         origin:
           author: Lord Salisbury
-          work: { de: "Rede in London, überliefert", en: "Speech in London, as passed down" }
+          work:
+            {
+              de: "Rede in London, überliefert; Wortlaut nicht am Original geprüft",
+              en: "Speech in London, as passed down; wording not checked against the original",
+            }
           year: 1890
         source:
           {
             de: "eigene Übersetzung, gekürzt; Original gemeinfrei, Wortlaut nach der englischen Überlieferung",
             en: "own translation, shortened; original in the public domain, wording from the English tradition",
           }
-        licence: CC0-1.0
+        licence: gemeinfrei
       - type: text
         text:
           de: |
