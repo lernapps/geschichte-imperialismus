@@ -18,11 +18,11 @@ blocks:
           de: |
             **Leitfrage des Kapitels: Warum teilten europäische Staaten um 1900 die Welt unter sich auf, und was bedeutete das für die Menschen dort?**
 
-            Du lernst auf dieser Seite, auf einer Karte zu zeigen, wer um 1914 Kolonien hatte, und zu erklären, was **Imperialismus** heißt. Vorher hast du gelernt, wie in Europa Fabriken wuchsen und Nationalstaaten entstanden. Daran knüpft diese Seite an.
+            Du lernst auf dieser Seite, auf einer Karte zu zeigen, wer um 1914 Kolonien hatte (Gebiete, die ein fremder Staat beherrscht), und zu erklären, was **Imperialismus** heißt (der Drang von Staaten, ihre Macht über andere Länder auszudehnen). Vorher hast du gelernt, wie in Europa Fabriken wuchsen und Nationalstaaten entstanden. Daran knüpft diese Seite an.
           en: |
             **Key question of the chapter: Why did European states divide the world up among themselves around 1900, and what did this mean for the people living there?**
 
-            On this page you learn to show on a map who had colonies about 1914, and to explain what **imperialism** means. Before this, you learned how factories grew in Europe and how nation states formed. This page builds on that.
+            On this page you learn to show on a map who had colonies about 1914 (areas ruled by a foreign state), and to explain what **imperialism** means (the drive of states to extend their power over other countries). Before this, you learned how factories grew in Europe and how nation states formed. This page builds on that.
       - type: single-choice
         id: schaetzung
         text:
@@ -148,7 +148,7 @@ blocks:
       - type: text
         text:
           de: |
-            Eine **Kolonie** ist ein Gebiet, das ein fremder Staat beherrscht. **Imperialismus** nennen wir die Zeit, vor allem von etwa 1880 bis 1914, in der Staaten wie Großbritannien, Frankreich und das Deutsche Reich ihre Herrschaft über andere Länder stark ausdehnten. Die Staaten waren auch Rivalen: Jeder wollte nicht hinter den anderen zurückbleiben.
+            Eine **Kolonie** ist ein Gebiet, das ein fremder Staat beherrscht. **Imperialismus** nennen wir die Zeit, vor allem von etwa 1880 bis 1914, in der Staaten wie Großbritannien, Frankreich und das Deutsche Reich ihre Herrschaft über andere Länder stark ausdehnten. Die Staaten waren auch Rivalen (Gegner im Wettstreit): Jeder wollte nicht hinter den anderen zurückbleiben.
 
             Kolonien gab es schon früher, etwa nach 1492 in Amerika. Neu war um 1880 das Tempo und dass ein Kontinent fast ganz aufgeteilt wurde.
           en: |
@@ -202,8 +202,8 @@ blocks:
       - type: multiple-choice
         id: neu-dazu
         text:
-          de: "Welche Staaten hatten um 1880 noch keine Kolonien in Afrika, aber um 1914?"
-          en: "Which states had no colonies in Africa about 1880, but had some about 1914?"
+          de: "Welche Staaten hatten um 1880 noch keine Kolonien in Afrika, aber um 1914? Es können mehrere Antworten richtig sein."
+          en: "Which states had no colonies in Africa about 1880, but had some about 1914? More than one answer can be right."
         options:
           - text: { de: Deutsches Reich, en: German Empire }
             correct: true

@@ -14,13 +14,13 @@ blocks:
       - type: text
         text:
           de: |
-            Nach dieser Seite kannst du an einem Beispiel beschreiben, was Kolonialherrschaft für die Menschen bedeutete. **Kolonisierte** nennen wir die Menschen, die in einer Kolonie unter fremder Herrschaft lebten. Die Seiten davor handelten von den Plänen der Staaten. Jetzt geht es um den Alltag.
+            Nach dieser Seite kannst du an einem Beispiel beschreiben, was Kolonialherrschaft für die Menschen bedeutete. **Kolonisierte** nennen wir die Menschen, die in einer Kolonie unter fremder Herrschaft lebten.
 
-            Der Kongo wurde 1885 zum „Kongo-Freistaat“. Er gehörte dem belgischen König Leopold II. persönlich. Das Land lieferte Kautschuk für Reifen und Schläuche, ein sehr gefragter Rohstoff. 1903 reiste der britische Konsul Roger Casement durch das Land. Er schrieb auf, was er sah und hörte. Dies ist ein Wortwechsel mit einem Wachposten einer Kautschukfirma. Der Wachposten war selbst ein Kongolese:
+            Der Kongo wurde 1885 zum „Kongo-Freistaat“. Der Name klingt frei, doch das Land gehörte dem belgischen König Leopold II. persönlich. 1904 legte Casement seinen Bericht vor, 1908 übernahm der belgische Staat das Land. Das Land lieferte Kautschuk für Reifen. 1903 reiste der britische Konsul (ein Vertreter seines Staates im Ausland) Roger Casement durch das Land. Dies ist ein Wortwechsel mit einem Wachposten einer Kautschukfirma. Der Wachposten war selbst ein Kongolese:
           en: |
-            After this page you can describe with one example what colonial rule meant for the people. **The colonised** is the name for the people who lived in a colony under foreign rule. The pages before were about the plans of the states. Now it is about everyday life.
+            After this page you can describe with one example what colonial rule meant for the people. **The colonised** is the name for the people who lived in a colony under foreign rule.
 
-            The Congo became the “Congo Free State” in 1885. It belonged personally to the Belgian king Leopold II. The land supplied rubber for tyres and tubes, a raw material in great demand. In 1903 the British consul Roger Casement travelled through the country. He wrote down what he saw and heard. This is an exchange with a guard of a rubber company. The guard was himself a Congolese:
+            The Congo became the “Congo Free State” in 1885. The name sounds free, but the land belonged personally to the Belgian king Leopold II. Casement presented his report in 1904, and in 1908 the Belgian state took the land over. The land supplied rubber for tyres. In 1903 the British consul Roger Casement travelled through the country. This is an exchange with a guard of a rubber company. The guard was himself a Congolese:
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
@@ -62,7 +62,7 @@ blocks:
         source:
           {
             de: "Report of Roger Casement, Project Gutenberg 50573; Übersetzung eigen, leicht gekürzt",
-            en: "Report of Roger Casement, Project Gutenberg 50573; own translation of the quoted German, slightly shortened",
+            en: "Report of Roger Casement, Project Gutenberg 50573; original English, slightly shortened",
           }
         licence: CC0-1.0
       - type: single-choice
@@ -96,11 +96,7 @@ blocks:
                 en: "To protect them from fights between villages",
               }
             correct: false
-            info:
-              {
-                de: "Davon redet er nur bei vier anderen Geiseln, nicht bei diesen.",
-                en: "He says this only of four other hostages, not of these.",
-              }
+            info: { de: "Davon sagt er in diesem Wortwechsel nichts.", en: "He says nothing of this in this exchange." }
         explanation:
           de: "Das Festhalten von Angehörigen war ein Mittel, um Menschen zur Arbeit zu zwingen."
           en: "Holding relatives was a means of forcing people to work."
@@ -111,11 +107,11 @@ blocks:
       - type: text
         text:
           de: |
-            Die Firmen und Beamten verlangten von jedem Dorf eine Menge Kautschuk. Wer sie nicht lieferte, wurde bestraft oder verlor Angehörige als **Geiseln**. Casement berichtet auch von Menschen, denen Soldaten die Hand abgehauen hatten. Ein Junge erzählte ihm, er habe sich totgestellt, um nicht getötet zu werden. Der belgische Staat bestritt manches und schrieb eine eigene Antwort. Heute sind sich Historiker einig: Es gab sehr viel Gewalt. Wie viele Menschen starben, ist unter ihnen **strittig**; die Schätzungen reichen von mehreren Millionen.
+            Die Firmen und Beamten verlangten von jedem Dorf eine Menge Kautschuk. Wer sie nicht lieferte, wurde bestraft oder verlor Angehörige als **Geiseln**. **Vorsicht, brutal:** Casement berichtet auch von Menschen, denen Soldaten die Hand abgehauen hatten. Ein Junge erzählte ihm, er habe sich totgestellt, um nicht getötet zu werden. Heute sind sich Historikerinnen und Historiker einig: Es gab sehr viel Gewalt. Wie viele Menschen starben, ist unter ihnen **strittig**; die Schätzungen gehen von etwa einer bis zu über zehn Millionen Toten. Fest steht nur: Es waren sehr viele.
 
-            Auch in anderen Kolonien litten die Menschen unter **Zwangsarbeit** und Steuern. Der britische Kolonialminister Joseph Chamberlain sagte 1901, man müsse die Menschen in Afrika zur Arbeit erziehen:
+            Auch in anderen Kolonien litten die Menschen unter **Zwangsarbeit** und Steuern. Der britische Kolonialminister Joseph Chamberlain sagte 1901, man müsse die Menschen in Afrika zur Arbeit erziehen. Im englischen Original steht „natives“, ein Wort der Kolonialherren, das heute abwertend klingt:
           en: |
-            The companies and officials demanded a quantity of rubber from each village. Whoever did not deliver was punished or lost relatives as **hostages**. Casement also reports on people whose hands had been cut off by soldiers. A boy told him he had lain still, pretending to be dead, so as not to be killed. The Belgian state denied some of it and wrote its own reply. Today historians agree: there was a great deal of violence. How many people died is **disputed** among them; the estimates run to several millions.
+            The companies and officials demanded a quantity of rubber from each village. Whoever did not deliver was punished or lost relatives as **hostages**. **Warning, brutal:** Casement also reports on people whose hands had been cut off by soldiers. A boy told him he had lain still, pretending to be dead, so as not to be killed. Today historians agree: there was a great deal of violence. How many people died is **disputed** among them; the estimates run from about one to over ten million dead. Only this is certain: it was very many.
 
             In other colonies too people suffered from **forced labour** and taxes. The British colonial secretary Joseph Chamberlain said in 1901 that people in Africa must be taught to work:
       - type: definition
@@ -125,7 +121,7 @@ blocks:
           en: "Work that people have to do under threat or violence and cannot freely choose."
       - type: quote
         text:
-          de: "Im Interesse der Eingeborenen in ganz Afrika müssen wir sie lehren zu arbeiten."
+          de: "Im Interesse der Einheimischen in ganz Afrika müssen wir sie lehren zu arbeiten."
           en: "In the interests of the natives all over Africa, we have to teach them to work."
         origin:
           author: Joseph Chamberlain
@@ -155,9 +151,9 @@ blocks:
             right: { de: "Ein Wachposten einer Kautschukfirma", en: "A guard of a rubber company" }
           - left:
               { de: "Er lag still und hoffte, nicht getötet zu werden.", en: "He lay still hoping not to be killed." }
-            right: { de: "Ein Junge, dem die Hand abgehackt wurde", en: "A boy whose hand was cut off" }
+            right: { de: "Ein Junge, der Gewalt überlebte", en: "A boy who survived violence" }
         distractors:
-          - { de: "Ein deutscher Reichskanzler", en: "A German chancellor" }
+          - { de: "Ein belgischer Kolonialbeamter", en: "A Belgian colonial official" }
         explanation:
           de: "Jede Aussage hat einen Sprecher und einen Zweck. Das gehört zum Lesen von Quellen."
           en: "Every statement has a speaker and a purpose. That is part of reading sources."
@@ -186,10 +182,10 @@ blocks:
               }
           - - { de: "Warum?", en: "Why?" }
             - {
-                de: "Er wollte Misstände belegen. Der Bericht half, den Kongo zu verändern.",
+                de: "Er wollte Missstände belegen. Der Bericht half, den Kongo zu verändern.",
                 en: "He wanted to prove abuses. The report helped to change the Congo.",
               }
-          - - { de: "Überrest oder Tradition?", en: "Unintentional or intentional?" }
+          - - { de: "Absichtlich oder zufällig überliefert?", en: "Unintentional or intentional?" }
             - {
                 de: "Tradition: Er schrieb den Bericht, damit er gelesen wird.",
                 en: "Intentional: he wrote the report to be read.",
@@ -216,8 +212,8 @@ blocks:
       - type: multiple-choice
         id: kritik
         text:
-          de: "Was solltest du beachten, wenn du Casements Bericht liest?"
-          en: "What should you keep in mind when you read Casement's report?"
+          de: "Was solltest du beachten, wenn du Casements Bericht liest? Es können mehrere Antworten richtig sein."
+          en: "What should you keep in mind when you read Casement's report? More than one answer can be right."
         options:
           - text:
               {
@@ -226,11 +222,7 @@ blocks:
               }
             correct: true
             info: { de: "Sein Zweck prägt, was er auswählt.", en: "His purpose shapes what he selects." }
-          - text:
-              {
-                de: "Die Regierung des Kongo bestritt Teile davon.",
-                en: "The government of the Congo denied parts of it.",
-              }
+          - text: { de: "Der belgische Staat bestritt Teile davon.", en: "The Belgian state denied parts of it." }
             correct: true
             info: { de: "Man liest beide Seiten und vergleicht.", en: "You read both sides and compare." }
           - text:
@@ -251,10 +243,7 @@ blocks:
               }
             correct: false
             info:
-              {
-                de: "Viele Angaben sind durch andere Quellen und Fotos belegt.",
-                en: "Many details are backed by other sources and photographs.",
-              }
+              { de: "Viele Angaben sind durch andere Quellen belegt.", en: "Many details are backed by other sources." }
         explanation:
           de: "Quellenkritik heißt: Verfasser, Zweck und andere Quellen prüfen, ohne alles zu glauben oder alles abzulehnen."
           en: "Source criticism means checking author, purpose and other sources, without believing everything or rejecting everything."

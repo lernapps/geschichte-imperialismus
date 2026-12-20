@@ -29,11 +29,11 @@ blocks:
           - answer: 0
             message:
               {
-                de: "Zwei Länder wurden keine Kolonien. Schau auf die Karte unten: Äthiopien und Liberia sind frei.",
-                en: "Two countries did not become colonies. Look at the map below: Ethiopia and Liberia are free.",
+                de: "Ein paar Länder blieben frei. Schau auf die Karte unten: Welche Gebiete sind nicht gefärbt?",
+                en: "A few countries stayed free. Look at the map below: which areas are not coloured?",
               }
         explanation:
-          de: "Es waren zwei: Äthiopien und Liberia. Fast alle anderen Gebiete waren aufgeteilt."
+          de: "Es waren zwei: Äthiopien und Liberia. Fast alle anderen Gebiete in Afrika waren aufgeteilt."
           en: "There were two: Ethiopia and Liberia. Almost all other areas were divided up."
       - type: vue-component
         component: ZeitstrahlAnzeige
@@ -107,13 +107,13 @@ blocks:
       - type: text
         text:
           de: |
-            Schalte auf **um 1914**. Großbritannien und Frankreich haben die größten Gebiete, dazu kommen Belgien (Kongo), das Deutsche Reich, Portugal und Italien. Äthiopien und Liberia sind nicht gefärbt: Sie blieben unabhängig.
+            Schalte auf **um 1914**. Großbritannien und Frankreich haben die größten Gebiete, dazu kommen Belgien (Kongo), das Deutsche Reich, Portugal und Italien (zum Beispiel Libyen). Äthiopien und Liberia sind nicht gefärbt: Sie blieben unabhängig.
 
-            Viele Grenzen wurden in Europa am Schreibtisch gezogen, oft **gerade wie mit dem Lineal**. Der britische Premierminister Lord Salisbury sagte 1890 selbst darüber:
+            Viele Grenzen wurden in Europa am Schreibtisch gezogen, oft **gerade wie mit dem Lineal**. Der britische Premierminister Lord Salisbury sagte 1890 selbst darüber. Beachte: Dort lebten viele Menschen, nur kannte er sie und ihr Land nicht.
           en: |
-            Switch to **about 1914**. Britain and France have the largest areas; Belgium (Congo), the German Empire, Portugal and Italy come in as well. Ethiopia and Liberia are not coloured: they stayed independent.
+            Switch to **about 1914**. Britain and France have the largest areas; Belgium (Congo), the German Empire, Portugal and Italy (for example Libya) come in as well. Ethiopia and Liberia are not coloured: they stayed independent.
 
-            Many borders were drawn in Europe at a desk, often **straight as with a ruler**. The British prime minister Lord Salisbury himself said about it in 1890:
+            Many borders were drawn in Europe at a desk, often **straight as with a ruler**. The British prime minister Lord Salisbury himself said about it in 1890. Note: many people lived there, he just did not know them or their land.
       - type: quote
         text:
           de: "Wir haben Linien auf Karten gezogen, in Gegenden, in die noch nie ein weißer Mensch seinen Fuß gesetzt hat. Wir haben einander Berge, Flüsse und Seen geschenkt. Nur wussten wir nicht genau, wo diese Berge, Flüsse und Seen lagen."
@@ -141,9 +141,9 @@ blocks:
       - type: text
         text:
           de: |
-            Heute gibt es in Afrika über 50 Staaten. Viele Grenzen gehen auf die Kolonialzeit zurück. Als die Staaten unabhängig wurden, standen sie vor einer Wahl: Neue Grenzen ziehen, das hätte Streit gebracht. 1964 beschlossen die Staaten Afrikas in der Organisation für Afrikanische Einheit, die Grenzen aus der Kolonialzeit zu behalten. Konflikte heute haben viele Gründe, die Grenzen sind nur einer davon.
+            Heute gibt es in Afrika über 50 Staaten. Viele Grenzen gehen auf die Kolonialzeit zurück. Als die Staaten unabhängig wurden, standen sie vor einer Wahl: Sie konnten neue Grenzen ziehen, das hätte Streit gebracht, oder die alten behalten. 1964 beschlossen die Staaten Afrikas in der Organisation für Afrikanische Einheit, die Grenzen aus der Kolonialzeit zu behalten. Konflikte heute haben viele Gründe, die Grenzen sind nur einer davon.
           en: |
-            Today there are over 50 states in Africa. Many borders go back to colonial times. When the states became independent they faced a choice: drawing new borders would have caused disputes. In 1964 the states of Africa agreed in the Organisation of African Unity to keep the borders from colonial times. Conflicts today have many causes; the borders are only one of them.
+            Today there are over 50 states in Africa. Many borders go back to colonial times. When the states became independent they faced a choice: they could draw new borders, which would have caused disputes, or keep the old ones. In 1964 the states of Africa agreed in the Organisation of African Unity to keep the borders from colonial times. Conflicts today have many causes; the borders are only one of them.
   - type: section
     id: uebung
     title: { de: Übung, en: Practice }
@@ -216,14 +216,14 @@ blocks:
             info: { de: "Afrikanische Herrscher saßen nicht am Tisch.", en: "African rulers were not at the table." }
           - text:
               {
-                de: "Die Flüsse und Berge in Afrika sind besonders gerade.",
-                en: "The rivers and mountains of Africa are especially straight.",
+                de: "Flüsse und Berge bilden dort fast immer die Grenzen.",
+                en: "Rivers and mountains almost always form the borders there.",
               }
             correct: false
             info:
               {
-                de: "Gerade Grenzen gehen oft quer durch Flüsse und Berge.",
-                en: "Straight borders often cut across rivers and mountains.",
+                de: "Viele Grenzen gehen quer durch Flüsse und Berge.",
+                en: "Many borders cut across rivers and mountains.",
               }
         explanation:
           de: "Die Grenzen entstanden aus Verträgen der Kolonialmächte."
@@ -235,5 +235,5 @@ blocks:
           en: "In 1964 the African states agreed to keep the borders from colonial times."
         answer: true
         explanation:
-          de: "Sie wollten Streit um neue Grenzen vermeiden. Das zeigt, dass Afrikaner selbst über die Folgen der Aufteilung entschieden."
-          en: "They wanted to avoid disputes over new borders. It shows that Africans themselves decided about the effects of the division."
+          de: "Sie wollten Streit um neue Grenzen vermeiden. Sie entschieden selbst, wie sie mit diesem Erbe umgehen."
+          en: "They wanted to avoid disputes over new borders. They decided for themselves how to deal with this legacy."

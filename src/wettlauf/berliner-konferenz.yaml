@@ -142,8 +142,8 @@ blocks:
       - type: multiple-choice
         id: beschluesse
         text:
-          de: "Was beschloss die Berliner Konferenz 1884/85?"
-          en: "What did the Berlin Conference of 1884/85 decide?"
+          de: "Was beschloss die Berliner Konferenz 1884/85? Es können mehrere Antworten richtig sein."
+          en: "What did the Berlin Conference of 1884/85 decide? More than one answer can be right."
         options:
           - text:
               {
@@ -203,9 +203,9 @@ blocks:
       - type: text
         text:
           de: |
-            Menelik hielt Wort. 1896 besiegte sein Heer bei Adwa die Truppen Italiens, das Äthiopien beherrschen wollte. Äthiopien blieb unabhängig, bis Italien es 1936 angriff. Liberia, gegründet von befreiten Sklaven aus Amerika, war das andere Land, das nicht Kolonie wurde.
+            Menelik hielt Wort. 1896 besiegte sein Heer bei Adwa die Truppen Italiens, das Äthiopien beherrschen wollte. Äthiopien blieb unabhängig, bis Italien es 1936 angriff. Liberia, gegründet von befreiten versklavten Menschen aus Amerika, war das andere Land, das nicht Kolonie wurde.
           en: |
-            Menelik kept his word. In 1896 his army defeated the troops of Italy at Adwa; Italy had wanted to rule Ethiopia. Ethiopia stayed independent until Italy attacked it in 1936. Liberia, founded by freed slaves from America, was the other country that did not become a colony.
+            Menelik kept his word. In 1896 his army defeated the troops of Italy at Adwa; Italy had wanted to rule Ethiopia. Ethiopia stayed independent until Italy attacked it in 1936. Liberia, founded by formerly enslaved people from America, was the other country that did not become a colony.
       - type: true-false
         id: aethiopien
         text:
@@ -243,7 +243,7 @@ blocks:
                 de: "Sie macht sich über Rhodes' Plan lustig und zeigt ihn zugleich als mächtig.",
                 en: "It pokes fun at Rhodes's plan and shows him as powerful at the same time.",
               }
-          - - { de: "Überrest oder Tradition?", en: "Unintentional or intentional?" }
+          - - { de: "Absichtlich oder zufällig überliefert?", en: "Unintentional or intentional?" }
             - { de: "Tradition: Sie wurde für Leser gemacht.", en: "Intentional: it was made for readers." }
   - type: section
     id: uebung
@@ -252,8 +252,8 @@ blocks:
       - type: single-choice
         id: karikatur-fehlt
         text:
-          de: "Eine britische Zeitschrift druckt 1892 eine Karikatur: Rhodes als Riese über Afrika, ohne einen einzigen Afrikaner. Was sagt das Bild vor allem aus?"
-          en: "A British magazine prints a cartoon in 1892: Rhodes as a giant over Africa, without a single African. What does the picture mainly tell us?"
+          de: "Eine britische Zeitschrift druckt 1892 eine Karikatur: Rhodes als Riese über Afrika. Was sagt das Bild vor allem aus?"
+          en: "A British magazine prints a cartoon in 1892: Rhodes as a giant over Africa. What does the picture mainly tell us?"
         options:
           - text:
               {

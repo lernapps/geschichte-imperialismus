@@ -20,7 +20,7 @@ blocks:
 
             **Straßennamen.** In vielen deutschen Städten tragen Straßen die Namen von Männern, die Kolonien eroberten. Menschen streiten darüber, ob das so bleiben soll.
 
-            **Museumsobjekte.** 1897 plünderten britische Soldaten die Stadt Benin im heutigen Nigeria. Tausende Kunstwerke aus Messing, die **Benin-Bronzen**, kamen nach Europa, auch in deutsche Museen. 2022 gab Deutschland die Besitzrechte an Nigeria zurück, und erste Stücke wurden zurückgegeben.
+            **Museumsobjekte.** 1897 plünderten britische Soldaten die Stadt Benin im heutigen Nigeria. Tausende Kunstwerke aus Messing (einem Metall), die **Benin-Bronzen**, kamen nach Europa, auch in deutsche Museen. 2022 gab Deutschland das Eigentum an diesen Stücken an Nigeria zurück, und erste Stücke wurden zurückgegeben.
           en: |
             After this page you can name effects of colonial times today and answer the key question of the chapter. The page before was about everyday life in the Congo. Now you ask: what do we still feel today?
 
@@ -82,7 +82,7 @@ blocks:
               right: { de: "Ehrung von Kolonialherren", en: "Honouring of colonial rulers" },
             }
         distractors:
-          - { de: "Eine Entscheidung der Vereinten Nationen", en: "A decision of the United Nations" }
+          - { de: "Ein Beschluss afrikanischer Dorfgemeinschaften", en: "A decision of African village communities" }
         explanation:
           de: "Alle drei Spuren führen zu Entscheidungen von Europäern in der Kolonialzeit."
           en: "All three traces lead to decisions of Europeans in colonial times."
@@ -107,7 +107,7 @@ blocks:
       - type: multiple-choice
         id: belege
         text:
-          de: "Welche Belege aus dem Kapitel stützen diese Antwort: Die Aufteilung diente vor allem den Interessen der Kolonialmächte, nicht denen der Menschen vor Ort?"
+          de: "Es können mehrere Antworten richtig sein. Welche Belege aus dem Kapitel stützen diese Antwort: Die Aufteilung diente vor allem den Interessen der Kolonialmächte, nicht denen der Menschen vor Ort?"
           en: "Which evidence from the chapter supports this answer: the division served mainly the interests of the colonial powers, not of the people on the spot?"
         options:
           - text:
@@ -156,8 +156,8 @@ blocks:
       - type: single-choice
         id: urteilsart
         text:
-          de: "Welche Art Urteil ist diese Aussage: „Die Kolonialherrschaft war Unrecht, weil die Menschen nicht mitentscheiden durften.“?"
-          en: "What kind of judgement is this statement: “Colonial rule was unjust because the people were not allowed to take part in the decision.”?"
+          de: "Welche Art Urteil ist diese Aussage: „Die Kolonialherrschaft war Unrecht, weil die Menschen nicht mitentscheiden durften.“"
+          en: "What kind of judgement is this statement: “Colonial rule was unjust because the people were not allowed to take part in the decision.”"
         options:
           - text:
               {
@@ -187,9 +187,9 @@ blocks:
       - type: true-false
         id: heute-folgen
         text:
-          de: "Die Kolonialzeit hat heute keine Folgen mehr, weil sie vor über hundert Jahren endete."
-          en: "Colonial times have no effects today because they ended over a hundred years ago."
+          de: "Die Kolonialzeit hat heute keine Folgen mehr, weil die Kolonien inzwischen unabhängig sind."
+          en: "Colonial times have no effects today because the colonies are independent now."
         answer: false
         explanation:
           de: "Grenzen, Museumsobjekte und Straßennamen zeigen, dass die Folgen bis heute wirken."
-          en: "Borders, museum objects and street names show that the effects still work today."
+          en: "Borders, museum objects and street names show that the effects still have an effect today."

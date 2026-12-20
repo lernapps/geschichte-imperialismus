@@ -10,9 +10,9 @@ blocks:
   - type: text
     text:
       de: |
-        Kannst du das schon? **Industrialisierung in Deutschland:** Ich kann erklären, wie die Industrialisierung in Deutschland ablief und welche Rolle die Eisenbahn und der Zollverein dabei spielten. Fabriken stellten viel mehr Waren her als Handwerker. Dafür brauchten sie Rohstoffe und Käufer.
+        Kannst du das schon? **Industrialisierung in Deutschland:** Ich kann erklären, wie die Industrialisierung in Deutschland ablief und welche Rolle die Eisenbahn und der Zollverein (ein Zusammenschluss deutscher Staaten ohne Zölle untereinander) dabei spielten. Fabriken stellten viel mehr Waren her als Handwerker. Dafür brauchten sie Rohstoffe und Käufer.
 
-        **Liberalismus und Nationalismus:** Ich kann erklären, was Liberale und Nationale im 19. Jahrhundert forderten. Viele Menschen wollten einen eigenen Nationalstaat und waren stolz auf ihre Nation. Das Deutsche Reich entstand 1871.
+        **Liberalismus und Nationalismus:** Ich kann erklären, was Liberale (die Freiheit und Rechte wollten) und Nationale (die einen gemeinsamen Staat wollten) im 19. Jahrhundert forderten. Viele Menschen wollten einen eigenen Nationalstaat und waren stolz auf ihre Nation. Das Deutsche Reich entstand 1871.
       en: |
         Can you do this already? **Industrialisation in Germany:** I can explain how industrialisation went in Germany and what role the railway and the customs union played. Factories made far more goods than craftspeople. They needed raw materials and buyers.
 
@@ -27,11 +27,15 @@ blocks:
         correct: true
         info:
           { de: "Genau, das wird im Imperialismus wichtig.", en: "Exactly, and that becomes important in imperialism." }
-      - text: { de: "Möglichst wenig Maschinen", en: "As few machines as possible" }
+      - text: { de: "Möglichst viele Handwerker und wenige Maschinen", en: "As few machines as possible" }
         correct: false
         info: { de: "Maschinen machten die Fabrik aus.", en: "Machines were what made a factory." }
       - text: { de: "Nur Handwerker, die alles von Hand machen", en: "Only craftspeople who make everything by hand" }
         correct: false
         info: { de: "Fabriken ersetzten viel Handarbeit.", en: "Factories replaced much handwork." }
-    right: { de: "Richtig. Damit fängt die erste Seite an.", en: "Right. The first page starts from this." }
+    right:
+      {
+        de: "Richtig. Rohstoffe und Märkte werden als Nächstes wichtig.",
+        en: "Right. The first page starts from this.",
+      }
     wrong: { de: "Lies die Wiederholung noch einmal.", en: "Read the recap once more." }

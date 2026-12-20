@@ -46,6 +46,10 @@ blocks:
         nojs:
           de: "Zeitstrahl der Neuzeit. Hervorgehoben ist der Imperialismus von 1880 bis 1914. Davor: Industrialisierung um 1850 und Reichsgründung 1871. Im Abschnitt: die Berliner Konferenz 1884."
           en: "Timeline of modern times. Highlighted is imperialism from 1880 to 1914. Before it: industrialisation about 1850 and the German Empire in 1871. Inside: the Berlin Conference in 1884."
+      - type: text
+        text:
+          de: "**Achtung:** Das erste Zitat enthält rassistische Sätze. Sie sind falsch. Wir zeigen sie, weil sie zeigen, wie Ferry dachte."
+          en: "**Warning:** The first quotation contains racist sentences. They are false. We show them because they show how Ferry thought."
       - type: quote
         text:
           de: "Die Kolonialpolitik ist die Tochter der Industriepolitik. Für die reichen Länder ist die Kolonie eine der besten Geldanlagen. Die höheren Rassen haben ein Recht gegenüber den niederen Rassen. Sie haben die Pflicht, die niederen Rassen zu zivilisieren."
@@ -62,7 +66,7 @@ blocks:
         licence: CC0-1.0
       - type: quote
         text:
-          de: "Ich war gestern im Londoner East End und hörte Arbeitslose rufen: Brot, Brot! Das Reich ist eine Brotfrage. Wenn ihr einen Bürgerkrieg vermeiden wollt, müsst ihr Imperialisten werden und neue Länder gewinnen, um die überzähligen Menschen anzusiedeln und neue Märkte für die Waren aus Fabriken und Bergwerken zu schaffen."
+          de: "Ich war gestern im Londoner East End und besuchte eine Versammlung von Arbeitslosen und hörte die Rufe „Brot, Brot!“ Das Reich ist eine Brotfrage. Wenn ihr einen Bürgerkrieg vermeiden wollt, müsst ihr Imperialisten werden und neue Länder gewinnen, um die Menschen, für die es zu Hause keine Arbeit gab, anzusiedeln und neue Märkte für die Waren aus Fabriken und Bergwerken zu schaffen."
           en: "I was in the East End of London yesterday and attended a meeting of the unemployed. I heard the cries of “bread, bread”. The Empire is a bread and butter question. If you want to avoid civil war, you must become imperialists and acquire new lands to settle the surplus population and to provide new markets for the goods from the factories and mines."
         origin:
           author: Cecil Rhodes
@@ -155,8 +159,8 @@ blocks:
             right: { de: "Macht und Prestige", en: "Power and prestige" }
           - left:
               {
-                de: "„Die höheren Rassen haben die Pflicht, die niederen zu zivilisieren.“ (Ferry 1885)",
-                en: "“The superior races have the duty to civilise the inferior.” (Ferry 1885)",
+                de: "„Die sogenannten höheren Rassen haben die Pflicht, die sogenannten niederen zu zivilisieren.“ (Ferry 1885)",
+                en: "“The so-called superior races have the duty to civilise the so-called inferior.” (Ferry 1885)",
               }
             right: { de: Überlegenheitsdenken, en: "Belief in superiority" }
         distractors:
@@ -205,8 +209,8 @@ blocks:
       - type: multiple-choice
         id: sicht-naoroji
         text:
-          de: "Was sagt Naorojis Sicht über die Begründungen von Ferry und Rhodes?"
-          en: "What does Naoroji's view say about the reasons of Ferry and Rhodes?"
+          de: "Was fehlt in den Reden von Ferry und Rhodes, wenn man Naorojis Sicht kennt? Es können mehrere Antworten richtig sein."
+          en: "What is missing in the speeches of Ferry and Rhodes, if you know Naoroji's view? More than one answer can be right."
         options:
           - text:
               {
