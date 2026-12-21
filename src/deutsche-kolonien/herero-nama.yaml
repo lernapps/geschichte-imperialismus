@@ -18,13 +18,13 @@ blocks:
 
             Nach dieser Seite kannst du beschreiben, was die Herero und Nama in Deutsch-Südwestafrika erlebten, und eine Täterquelle einordnen.
 
-            Im Südwesten Afrikas, im heutigen Namibia, lebten unter anderem die **Herero** und die **Nama**. Sie verloren Land und Vieh. 1904 begann der Krieg. Die deutschen Truppen schlugen ihn bis 1908 nieder. Dabei geschah ein **Völkermord** (siehe unten). Die Bundesregierung erkennt ihn seit 2021 an.
+            Im Südwesten Afrikas, im heutigen Namibia, lebten unter anderem die **Herero** und die **Nama**. Sie verloren Land und Vieh. 1904 begann der Krieg. Deutsche Truppen führten bis 1908 Krieg gegen Herero und Nama und verübten dabei einen **Völkermord** (siehe unten). Im August 1904 besiegten sie die Herero am Waterberg und drängten sie in die Wüste. Viele verdursteten dort. Später starben viele Überlebende in Lagern. Die Bundesregierung erkennt ihn seit 2021 an.
           en: |
             **Note:** This page is about war and genocide. There are no pictures of violence.
 
             After this page you can describe what the Herero and Nama experienced in German South West Africa, and place a perpetrator source correctly.
 
-            In the southwest of Africa, in today's Namibia, lived among others the **Herero** and the **Nama**. Under German rule they lost land and cattle. In 1904 the war began. The German troops put it down until 1908. A **genocide** happened (see below). The German government has recognised this since 2021.
+            In the southwest of Africa, in today's Namibia, lived among others the **Herero** and the **Nama**. Under German rule they lost land and cattle. In 1904 the war began. German troops waged war against the Herero and Nama until 1908 and committed a **genocide** in doing so (see below). In August 1904 they defeated the Herero at the Waterberg and drove them into the desert. Many died of thirst there. Later many survivors died in camps. The German government has recognised this since 2021.
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
@@ -35,7 +35,7 @@ blocks:
             - { name: { de: Wettlauf um die Welt, en: Race for the world }, jahr: 1880 }
           ereignisse:
             - { name: { de: Krieg gegen Herero und Nama, en: War against the Herero and Nama }, jahr: 1904 }
-            - { name: { de: Maji-Maji-Aufstand, en: Maji Maji uprising }, jahr: 1905 }
+            - { name: { de: Maji-Maji-Krieg, en: Maji Maji war }, jahr: 1905 }
           texte:
             massstab: { de: "Maßstab: die Neuzeit", en: "Scale: modern times" }
             kaestchen: { de: "Maßstab: Epochen.", en: "Scale: periods." }
@@ -53,13 +53,14 @@ blocks:
             ereignisse: { de: "Eingetragen:", en: "Marked:" }
             davor: { de: "Davor schon eingetragen:", en: "Already marked before:" }
         nojs:
-          de: "Zeitstrahl der Neuzeit. Hervorgehoben sind die deutschen Kolonien von 1884 bis 1919. Davor: Reichsgründung 1871 und Wettlauf um die Welt ab 1880. Im Abschnitt: 1904 Krieg gegen Herero und Nama, 1905 Maji-Maji-Aufstand."
-          en: "Timeline of modern times. Highlighted are the German colonies from 1884 to 1919. Before: the German Empire in 1871 and the race for the world from 1880. Inside: 1904 war against the Herero and Nama, 1905 Maji Maji uprising."
+          de: "Zeitstrahl der Neuzeit. Hervorgehoben sind die deutschen Kolonien von 1884 bis 1919. Davor: Reichsgründung 1871 und Wettlauf um die Welt ab 1880. Im Abschnitt: 1904 Krieg gegen Herero und Nama, 1905 Maji-Maji-Krieg."
+          en: "Timeline of modern times. Highlighted are the German colonies from 1884 to 1919. Before: the German Empire in 1871 and the race for the world from 1880. Inside: 1904 war against the Herero and Nama, 1905 Maji Maji war."
       - type: definition
         term: { de: Völkermord, en: Genocide }
         explanation:
           de: "Der Versuch, ein Volk oder eine Gruppe ganz oder zu großen Teilen zu vernichten. Das Recht der Vereinten Nationen verbietet es seit 1948."
           en: "The attempt to destroy a people or group wholly or in large part. United Nations law has forbidden it since 1948."
+  # reading-text
   - type: section
     id: stimmen
     title: { de: "Was die Herero und Nama selbst sagten", en: "What the Herero and Nama said themselves" }
@@ -82,6 +83,69 @@ blocks:
             en: "6 March 1904; reprint: Germanhistorydocs (GHDI), after Gründer 1999; shortened; English own translation",
           }
         licence: gemeinfrei
+      - type: quote
+        text:
+          de: "Der Krieg ist von ganz kleinen Dingen gekommen, und hätte nicht [zu] kommen brauchen. Einmal waren es die „Stuurmann“ [Kaufleute] mit ihrem schrecklichen Wucher und eigenmächtigem, gewaltsamen Eintreiben. Für 1 sh Schuld wollten sie nach Jahresfrist 5 sh […]"
+          en: "The war came from very small things, and need not have come. First there were the “Stuurmann” [merchants] with their terrible usury and arbitrary, violent collecting. For 1 sh of debt they wanted 5 sh after a year […]"
+        origin:
+          author:
+            {
+              de: "Ein Herero, zum Christentum übergetreten (Name nicht überliefert)",
+              en: "A Herero who had converted to Christianity (name not recorded)",
+            }
+          work:
+            {
+              de: "Aussage, aufgezeichnet vom Missionar Joh. Neitz (Wucher: Kredit mit viel zu hohen Zinsen)",
+              en: "Statement recorded by the missionary Joh. Neitz (usury: credit with far too high interest)",
+            }
+          year: 1907
+        source:
+          {
+            de: "8. November 1907, Archiv der Vereinigten Evangelischen Mission Wuppertal; Abdruck GHDI; gekürzt, der Schluss der Aussage fehlt; englisch eigene Übersetzung. Die Eckigen Klammern stammen von den Herausgebern.",
+            en: "8 November 1907, archive of the United Evangelical Mission Wuppertal; reprint GHDI; shortened, the end of the statement is omitted; English own translation. The square brackets are by the editors.",
+          }
+        licence: gemeinfrei
+      - type: multiple-choice
+        id: ursachen
+        text:
+          de: "Was nennen Maharero und der Herero-Zeuge von 1907 in ihren eigenen Worten als Ursache des Krieges? Es können mehrere Antworten richtig sein."
+          en: "What do Maharero and the Herero witness of 1907 name in their own words as the cause of the war? More than one answer can be right."
+        options:
+          - text:
+              {
+                de: "Kaufleute, die Schulden mit überhöhten Zinsen eintrieben",
+                en: "Merchants who collected debts with excessive interest",
+              }
+            correct: true
+            info: { de: "Beide sprechen von Wucher der Händler.", en: "Both speak of the traders' usury." }
+          - text:
+              {
+                de: "Tötungen von Herero, die für die Täter kaum Folgen hatten",
+                en: "Killings of Herero that had hardly any consequences for the culprits",
+              }
+            correct: true
+            info:
+              {
+                de: "Maharero schreibt, das Blut seiner Leute habe nur wenig Vieh gekostet.",
+                en: "Maharero writes that the blood of his people cost only a little cattle.",
+              }
+          - text:
+              {
+                de: "Eine Dürre und eine Viehseuche, die die Herden vernichteten",
+                en: "A drought and a cattle plague that destroyed the herds",
+              }
+            correct: false
+            info: { de: "Das nennen die beiden Stimmen nicht.", en: "The two voices do not name this." }
+          - text:
+              {
+                de: "Neue Steuern, die die Verwaltung in Windhuk einzog",
+                en: "New taxes collected by the administration in Windhoek",
+              }
+            correct: false
+            info: { de: "Das nennen die beiden Stimmen nicht.", en: "The two voices do not name this." }
+        explanation:
+          de: "Das ist die Sicht der Herero. Die Forschung vergleicht sie mit anderen Quellen."
+          en: "This is the view of the Herero. Research compares it with other sources."
       - type: quote
         text:
           de: "Laß uns lieber zusammen sterben und nicht sterben durch Mißhandlung, Gefängnis oder auf allerlei andere Weise."
@@ -150,6 +214,7 @@ blocks:
           }
         author: "Fotograf unbekannt, 1896"
         licence: gemeinfrei
+  # reading-text
   - type: section
     id: taeter
     title:
@@ -185,96 +250,51 @@ blocks:
       - type: text
         text:
           de: |
-            **Einordnung:** Das war ein Befehl, kein Gesetz. Er richtete sich gegen ein ganzes Volk, auch gegen Frauen und Kinder. Schätzungen der Forschung: Von den etwa 60.000 bis 80.000 Herero lebten 1911 nur noch rund 15.000. Von den etwa 20.000 Nama starb etwa die Hälfte. Reichskanzler Bülow sagte 1906, es gehe um „die Frage, ob wir unsere Kolonie behaupten wollen oder nicht“.
+            **Einordnung:** „Weiber“ war damals ein abwertendes Wort für Frauen. Das war ein Befehl, kein Gesetz. Er richtete sich gegen ein ganzes Volk, auch gegen Frauen und Kinder. Schätzungen der Forschung: Von den etwa 60.000 bis 80.000 Herero lebten 1911 nur noch rund 15.000. Von den etwa 20.000 Nama starb schätzungsweise bis zur Hälfte.
           en: |
-            **Placing it:** This was an order, not a law. It was aimed at a whole people, also at women and children. Estimates of research: of the roughly 60,000 to 80,000 Herero only about 15,000 were still alive in 1911. Of the roughly 20,000 Nama about half died. Chancellor Bülow saw the matter in 1906 like this: it was about “the question whether we want to hold our colony or not”.
+            **Placing it:** “Weiber” was then a demeaning word for women. This was an order, not a law. It was aimed at a whole people, also at women and children. Estimates of research: of the roughly 60,000 to 80,000 Herero only about 15,000 were still alive in 1911. Of the roughly 20,000 Nama, by estimate up to half died. Chancellor Bülow saw the matter in 1906 like this: it was about “the question whether we want to hold our colony or not”.
   - type: section
     id: uebung
     title: { de: Übung, en: Practice }
     blocks:
-      - type: multiple-choice
-        id: ursachen
-        text:
-          de: "Welche Ursachen des Krieges nennen Maharero und ein Herero-Zeuge in ihren eigenen Worten? Es können mehrere Antworten richtig sein."
-          en: "Which causes of the war do Maharero and a Herero witness name in their own words? More than one answer can be right."
-        options:
-          - text:
-              {
-                de: "Händler, die Schulden mit hohen Zinsen eintrieben und Vieh gewaltsam wegnahmen",
-                en: "Traders who collected debts with high interest and took cattle by force",
-              }
-            correct: true
-            info:
-              {
-                de: "Beide beschreiben den Wucher der Händler als Ursache.",
-                en: "Both describe the traders' usury as a cause.",
-              }
-          - text:
-              {
-                de: "Getötete Herero, deren Tod nur mit geringer Strafe für die Täter endete",
-                en: "Herero who were killed, whose death ended in only a light punishment for the culprits",
-              }
-            correct: true
-            info:
-              {
-                de: "Maharero schreibt, dass das Blut seiner Leute nur einige Stück Kleinvieh kostete.",
-                en: "Maharero writes that the blood of his people cost only a few head of small stock.",
-              }
-          - text:
-              {
-                de: "Ein lange geplanter Angriff der Herero auf die deutschen Soldaten",
-                en: "A long-planned attack by the Herero on the German soldiers",
-              }
-            correct: false
-            info:
-              {
-                de: "Maharero sagt, die Weißen hätten den Krieg begonnen.",
-                en: "Maharero says the whites started the war.",
-              }
-          - text:
-              {
-                de: "Der Wunsch der Herero, selbst Kolonien in Afrika zu erobern",
-                en: "The wish of the Herero to conquer colonies in Africa themselves",
-              }
-            correct: false
-            info: { de: "Davon ist in den Stimmen keine Rede.", en: "The voices say nothing of this." }
-        explanation:
-          de: "Die Herero nennen Gewalt und Wucher als Ursachen. Das ist ihre Sicht und sie steht neben der Sicht der Kolonialherren."
-          en: "The Herero name violence and usury as causes. That is their view, and it stands beside the view of the colonial rulers."
       - type: single-choice
         id: trotha
         text:
-          de: "Warum gilt Trothas Aufruf von 1904 als Beleg für einen Völkermord?"
-          en: "Why is Trotha's proclamation of 1904 regarded as evidence of a genocide?"
+          de: "Wen betraf Trothas Aufruf vom Oktober 1904, und warum gilt er als Beleg für einen Völkermord?"
+          en: "Whom did Trotha's proclamation of October 1904 concern, and why is it regarded as evidence of a genocide?"
         options:
           - text:
               {
-                de: "Er richtete sich gegen ein ganzes Volk, auch gegen Frauen und Kinder, die vertrieben oder beschossen werden sollten",
-                en: "It was aimed at a whole people, also women and children, who were to be driven out or shot at",
+                de: "Ein ganzes Volk einschließlich Frauen und Kinder, die vertrieben oder beschossen werden sollten",
+                en: "A whole people including women and children, who were to be driven out or shot at",
               }
             correct: true
             info:
               {
-                de: "Die Absicht galt der Gruppe, nicht einzelnen Kämpfern.",
-                en: "The intent was aimed at the group, not at individual fighters.",
+                de: "Die Absicht galt der Gruppe, nicht nur Kämpfern.",
+                en: "The intent concerned the group, not only fighters.",
               }
           - text:
               {
-                de: "Er befahl, die Anführer der Herero vor ein Gericht zu stellen und zu bestrafen",
-                en: "It ordered the leaders of the Herero to be brought before a court and punished",
-              }
-            correct: false
-            info: { de: "Davon steht nichts im Aufruf.", en: "The proclamation says nothing of this." }
-          - text:
-              {
-                de: "Er erlaubte nur den Kämpfern mit Waffen, das Land zu verlassen",
-                en: "It allowed only fighters with weapons to leave the country",
+                de: "Nur die Anführer des Aufstands, die für ihre Taten erschossen werden sollten",
+                en: "Only the leaders of the uprising, who were to be shot for their deeds",
               }
             correct: false
             info:
               {
-                de: "Er trifft jeden Herero, mit oder ohne Gewehr.",
-                en: "It hits every Herero, with or without a gun.",
+                de: "Der Aufruf nennt jeden Herero, nicht nur Anführer.",
+                en: "The proclamation names every Herero, not only leaders.",
+              }
+          - text:
+              {
+                de: "Nur bewaffnete Kämpfer, die das Land nach einer Niederlage verlassen mussten",
+                en: "Only armed fighters, who had to leave the land after a defeat",
+              }
+            correct: false
+            info:
+              {
+                de: "Er gilt für jeden Herero, mit oder ohne Gewehr.",
+                en: "It applies to every Herero, with or without a gun.",
               }
         explanation:
           de: "Entscheidend ist, dass der Befehl ein ganzes Volk meint."
@@ -282,29 +302,28 @@ blocks:
       - type: matching
         id: sicht
         text:
-          de: "Wessen Sicht gibt jede Aussage wieder?"
-          en: "Whose view does each statement give?"
+          de: "Wer sagt das? Ordne jeder Aussage ihren Sprecher zu."
+          en: "Who says this? Match each statement to its speaker."
         pairs:
           - left:
               {
-                de: "„Der Anfang des Krieges ist begonnen worden von den Weißen.“",
-                en: "“The beginning of the war was started by the whites.”",
+                de: "„Der Anfang des Krieges ist […] begonnen worden von den Weißen.“",
+                en: "“The beginning of the war was […] started by the whites.”",
               }
-            right: { de: "Oberhaupt der Herero, 1904", en: "Chief of the Herero, 1904" }
+            right: { de: "Herero-Oberhaupt, Brief an den Gouverneur", en: "Herero chief, letter to the governor" }
+          - left:
+              { de: "„Der Krieg ist von ganz kleinen Dingen gekommen.“", en: "“The war came from very small things.”" }
+            right:
+              { de: "Herero-Zeuge, aufgezeichnet von einem Missionar", en: "Herero witness, recorded by a missionary" }
           - left:
               {
-                de: "„Das Volk der Herero muß das Land verlassen.“",
+                de: "„Das Volk der Herero muß jedoch das Land verlassen.“",
                 en: "“The people of the Herero must leave the land.”",
               }
-            right: { de: "Deutscher General, Täterquelle", en: "German general, perpetrator source" }
-          - left:
-              {
-                de: "Es geht darum, ob wir unsere Kolonie behaupten wollen.",
-                en: "It is about whether we want to hold our colony.",
-              }
-            right: { de: "Reichskanzler, Reichstag 1906", en: "Chancellor, Reichstag 1906" }
+            right: { de: "General der Schutztruppe, Aufruf", en: "General of the colonial troops, proclamation" }
         distractors:
-          - { de: "Händler in Windhuk, 1904", en: "Trader in Windhoek, 1904" }
+          - { de: "Gouverneur der Kolonie, Brief an Witbooi", en: "Governor of the colony, letter to Witbooi" }
+          - { de: "Kaufmann in Windhuk, Zeitungsbrief", en: "Trader in Windhoek, newspaper letter" }
         explanation:
           de: "Jede Quelle hat Sprecher, Adressaten und Zweck."
           en: "Every source has a speaker, an audience and a purpose."
@@ -316,40 +335,40 @@ blocks:
         options:
           - text:
               {
-                de: "Ich nehme sie ernst und vergleiche sie, weil die britische Regierung den Bericht mit eigener Absicht herausgab",
-                en: "I take it seriously and compare it, because the British government issued the report with its own purpose",
+                de: "Ich nehme sie ernst und lese sie mit anderen Quellen, weil der Bericht auch britische Kriegsziele verfolgte",
+                en: "I take it seriously and read it with other sources, because the report also served British war aims",
               }
             correct: true
             info:
               {
-                de: "Opferstimme ernst nehmen, Quelle trotzdem einordnen.",
-                en: "Take the voice of a victim seriously, yet place the source.",
+                de: "Opferstimme ernst nehmen und die Quelle trotzdem einordnen.",
+                en: "Take a victim's voice seriously and still place the source.",
               }
           - text:
               {
-                de: "Ich verwerfe sie, weil sie auf Englisch gedruckt ist und deshalb keine Herero-Stimme sein kann",
-                en: "I reject it because it is printed in English and so cannot be a Herero voice",
+                de: "Ich verwerfe sie, weil die Briten damit eigene Ziele verfolgten und sie deshalb unwahr sein muss",
+                en: "I reject it because the British pursued their own aims with it and it must therefore be untrue",
               }
             correct: false
             info:
               {
-                de: "Die Sprache des Drucks sagt nichts darüber, wer spricht.",
-                en: "The language of the print says nothing about who speaks.",
+                de: "Ein Zweck der Herausgeber macht eine Aussage nicht von selbst falsch.",
+                en: "A purpose of the editors does not make a statement false by itself.",
               }
           - text:
               {
-                de: "Ich halte jede Zahl darin für genau, weil ein Opfer nicht übertreibt",
-                en: "I regard every figure in it as exact, because a victim does not exaggerate",
+                de: "Ich nehme sie als vollständigen Beweis aller Ereignisse, weil sie von einem Betroffenen stammt",
+                en: "I take it as complete proof of all events, because it comes from a person affected",
               }
             correct: false
             info:
               {
-                de: "Auch Opferaussagen brauchen den Vergleich mit anderen Quellen.",
-                en: "Statements of victims too need comparing with other sources.",
+                de: "Eine Aussage zeigt eine Sicht und braucht den Vergleich mit weiteren Quellen.",
+                en: "A statement shows one view and needs comparing with further sources.",
               }
         explanation:
-          de: "Quellenkritik und Respekt vor den Opfern gehören zusammen."
-          en: "Source criticism and respect for the victims go together."
+          de: "Quellenkritik heißt prüfen, nicht verwerfen."
+          en: "Source criticism means checking, not rejecting."
       - type: ordering
         id: krieg-reihenfolge
         text:
@@ -357,15 +376,15 @@ blocks:
           en: "Put the events in the right order, the earliest first."
         items:
           - { de: "Maharero schreibt an Gouverneur Leutwein", en: "Maharero writes to Governor Leutwein" }
-          - { de: "Trotha erlässt den Aufruf an die Herero", en: "Trotha issues the proclamation to the Herero" }
           - {
-              de: "Der Reichstag wird wegen der Kolonialfrage aufgelöst",
-              en: "The Reichstag is dissolved over the colonial question",
+              de: "Deutsche Truppen besiegen die Herero am Waterberg",
+              en: "German troops defeat the Herero at the Waterberg",
             }
+          - { de: "Trotha erlässt den Aufruf an die Herero", en: "Trotha issues the proclamation to the Herero" }
           - {
               de: "Die Bundesregierung erkennt den Völkermord an",
               en: "The federal government recognises the genocide",
             }
         explanation:
-          de: "März 1904, Oktober 1904, Dezember 1906, 2021."
-          en: "March 1904, October 1904, December 1906, 2021."
+          de: "März 1904, August 1904, Oktober 1904, 2021."
+          en: "March 1904, August 1904, October 1904, 2021."

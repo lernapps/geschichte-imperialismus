@@ -35,7 +35,7 @@ blocks:
             - { name: { de: Wettlauf um die Welt, en: Race for the world }, jahr: 1880 }
           ereignisse:
             - { name: { de: Krieg gegen Herero und Nama, en: War against the Herero and Nama }, jahr: 1904 }
-            - { name: { de: Maji-Maji-Aufstand, en: Maji Maji uprising }, jahr: 1905 }
+            - { name: { de: Maji-Maji-Krieg, en: Maji Maji war }, jahr: 1905 }
           texte:
             massstab: { de: "Maßstab: die Neuzeit", en: "Scale: modern times" }
             kaestchen: { de: "Maßstab: Epochen.", en: "Scale: periods." }
@@ -53,16 +53,16 @@ blocks:
             ereignisse: { de: "Eingetragen:", en: "Marked:" }
             davor: { de: "Davor schon eingetragen:", en: "Already marked before:" }
         nojs:
-          de: "Zeitstrahl der Neuzeit. Hervorgehoben sind die deutschen Kolonien von 1884 bis 1919. Davor: Reichsgründung 1871 und Wettlauf um die Welt ab 1880. Im Abschnitt: 1904 Krieg gegen Herero und Nama, 1905 Maji-Maji-Aufstand."
-          en: "Timeline of modern times. Highlighted are the German colonies from 1884 to 1919. Before: the German Empire in 1871 and the race for the world from 1880. Inside: 1904 war against the Herero and Nama, 1905 Maji Maji uprising."
+          de: "Zeitstrahl der Neuzeit. Hervorgehoben sind die deutschen Kolonien von 1884 bis 1919. Davor: Reichsgründung 1871 und Wettlauf um die Welt ab 1880. Im Abschnitt: 1904 Krieg gegen Herero und Nama, 1905 Maji-Maji-Krieg."
+          en: "Timeline of modern times. Highlighted are the German colonies from 1884 to 1919. Before: the German Empire in 1871 and the race for the world from 1880. Inside: 1904 war against the Herero and Nama, 1905 Maji Maji war."
       - type: figure
         image: images/witbooi-portrait-leutwein-1908.jpg
         alt:
           de: "Schwarz-weißes Foto eines älteren Mannes mit hellem Hut und dunkler Jacke, der im Freien steht und sich auf ein Gewehr stützt."
           en: "Black-and-white photo of an older man in a light hat and dark jacket standing outdoors, resting his hand on a rifle."
         caption:
-          de: "Hendrik Witbooi (1829–1905), Kaptein der Witbooi-Nama, der sich lange gegen die deutsche Herrschaft wehrte. Das Foto stammt aus Leutweins Buch von 1908, einem Buch der Kolonialherren."
-          en: "Hendrik Witbooi (1829–1905), captain of the Witbooi Nama, who resisted German rule for many years. The photo comes from Leutwein's book of 1908, a book of the colonial rulers."
+          de: "Hendrik Witbooi (um 1830–1905), Kaptein der Witbooi-Nama, der sich lange gegen die deutsche Herrschaft wehrte. Das Foto stammt aus Leutweins Buch von 1908, einem Buch der Kolonialherren."
+          en: "Hendrik Witbooi (um 1830–1905), captain of the Witbooi Nama, who resisted German rule for many years. The photo comes from Leutwein's book of 1908, a book of the colonial rulers."
         source:
           {
             de: "Theodor Leutwein, Elf Jahre Gouverneur in Deutsch-Südwestafrika, 1908, Bildtafel (archive.org)",
@@ -91,9 +91,9 @@ blocks:
       - type: text
         text:
           de: |
-            Witbooi sagt: Wer unter dem Schutz eines anderen steht, ist nur dessen Untertan. Er lehnte 1892 ab. „Rote Häuptlinge“ nennt Witbooi hier die Häuptlinge der Afrikaner. Gouverneur Leutwein bekämpfte Witbooi 1893 und 1894, bis dieser sich unterwarf. Im Oktober 1904 schrieb Witbooi Leutwein, er habe zehn Jahre unter deutschem Gesetz gestanden. Dann griff er selbst zu den Waffen. Er starb 1905.
+            Witbooi sagt: Wer unter dem Schutz eines anderen steht, ist nur dessen Untertan. Er lehnte 1892 ab. „Rote Häuptlinge“ nennt Witbooi hier die Häuptlinge der Afrikaner. Die Schutztruppe bekämpfte Witbooi 1893 und 1894, zuerst unter von François, dann unter Leutwein, bis er sich 1894 unterwarf. Im Oktober 1904 schrieb Witbooi Leutwein, er habe zehn Jahre unter deutschem Gesetz gestanden. Dann griff er selbst zu den Waffen. Er starb 1905.
           en: |
-            Witbooi says: whoever stands under the protection of another is only that person's subject. In 1892 he refused. “Red chiefs” is what Witbooi calls the chiefs of the Africans here. Governor Leutwein fought Witbooi in 1893 and 1894 until he submitted. In October 1904 Witbooi wrote to Leutwein that he had stood ten years under German law. Then he himself took up arms. He died in 1905.
+            Witbooi says: whoever stands under the protection of another is only that person's subject. In 1892 he refused. “Red chiefs” is what Witbooi calls the chiefs of the Africans here. The colonial troops fought Witbooi in 1893 and 1894, first under von François, then under Leutwein, until he submitted in 1894. In October 1904 Witbooi wrote to Leutwein that he had stood ten years under German law. Then he himself took up arms. He died in 1905.
   - type: section
     id: maji
     title: { de: "Der Maji-Maji-Krieg in Deutsch-Ostafrika", en: "The Maji Maji war in German East Africa" }
@@ -101,11 +101,11 @@ blocks:
       - type: text
         text:
           de: |
-            In Deutsch-Ostafrika, im heutigen Tansania, wehrten sich von 1905 bis 1907 viele Gemeinschaften im **Maji-Maji-Krieg**. „Maji“ heißt in Kiswahili „Wasser“. Viele glaubten, geweihtes Wasser mache sie gegen Kugeln unverwundbar. Die Menschen mussten Steuern zahlen und auf Feldern für Baumwolle arbeiten, die die Kolonialverwaltung anordnete. Die deutschen Truppen schlugen den Krieg nieder. Eine Hungersnot folgte. Die Forschung schätzt die Toten auf mindestens 100.000, nach höheren Schätzungen bis zu 300.000.
+            In Deutsch-Ostafrika, im heutigen Tansania, wehrten sich von 1905 bis 1907 viele Gemeinschaften im **Maji-Maji-Krieg**. „Maji“ heißt in Kiswahili „Wasser“. Viele glaubten, geweihtes Wasser schütze sie vor Kugeln. Dieser Glaube verband viele Gemeinschaften im Widerstand. Die Menschen mussten Steuern zahlen und auf Feldern für Baumwolle arbeiten, die die Kolonialverwaltung anordnete. Deutsche Truppen führten den Krieg auch gegen Felder und Vorräte. Daraus folgte eine Hungersnot. Die Forschung schätzt die Toten auf mindestens 75.000, nach höheren Schätzungen bis zu 300.000.
 
             Von Beteiligten gibt es Aussagen in Archiven und Büchern. Wir konnten keinen Wortlaut prüfen und zeigen darum keinen. Das ist eine Lücke dieser Seite. Im Jahr 2023 besuchte der Bundespräsident das Maji-Maji-Museum in Songea. Davon handelt die letzte Seite.
           en: |
-            In German East Africa, in today's Tanzania, many communities resisted from 1905 to 1907 in the **Maji Maji war**. “Maji” means “water” in Kiswahili. Many believed that blessed water made them invulnerable to bullets. The people had to pay taxes and to work on cotton fields ordered by the colonial administration. The German troops put the war down. A famine followed. Research estimates the dead at at least 100,000, higher estimates up to 300,000.
+            In German East Africa, in today's Tanzania, many communities resisted from 1905 to 1907 in the **Maji Maji war**. “Maji” means “water” in Kiswahili. Many believed that blessed water protected them from bullets. This belief united many communities in resistance. The people had to pay taxes and to work on cotton fields ordered by the colonial administration. German troops also waged the war against fields and stores. A famine followed from it. Research estimates the dead at at least 75,000, higher estimates up to 300,000.
 
             There are statements of participants in archives and books. We could not check any wording and therefore show none. That is a gap of this page. In 2023 the federal president visited the Maji Maji museum in Songea. The last page is about that.
   - type: section
@@ -120,33 +120,26 @@ blocks:
         options:
           - text:
               {
-                de: "Wer unter dem Schutz eines anderen steht, ist nur dessen Untertan und nicht mehr selbstständig",
-                en: "Whoever stands under the protection of another is only that person's subject and no longer independent",
+                de: "Wer unter dem Schutz eines anderen steht, ist nur dessen Untertan",
+                en: "Whoever stands under the protection of another is only that person's subject",
               }
             correct: true
             info: { de: "So sagt er es im Auszug.", en: "That is what he says in the excerpt." }
           - text:
               {
-                de: "Er hielt die deutschen Truppen für zu schwach, um ihn zu schützen",
-                en: "He thought the German troops too weak to protect him",
+                de: "Wer sich schützen lässt, verliert früher oder später sein Vieh an den Beschützer",
+                en: "Whoever lets himself be protected sooner or later loses his cattle to the protector",
               }
             correct: false
-            info:
-              {
-                de: "Davon sagt er nichts, es geht ihm um seine Selbstständigkeit.",
-                en: "He says nothing of this, he is concerned with his independence.",
-              }
+            info: { de: "Das steht nicht im Auszug.", en: "That is not in the excerpt." }
           - text:
               {
-                de: "Er wollte den Schutz nur, wenn die Deutschen dafür Vieh zahlten",
-                en: "He wanted the protection only if the Germans paid cattle for it",
+                de: "Ein Häuptling braucht den Schutz eines Stärkeren, um selbstständig zu bleiben",
+                en: "A chief needs the protection of a stronger one in order to stay independent",
               }
             correct: false
             info:
-              {
-                de: "Es geht nicht um Bezahlung, sondern um Herrschaft.",
-                en: "It is not about payment but about rule.",
-              }
+              { de: "Das sagt er nicht, er meint das Gegenteil.", en: "He does not say that; he means the opposite." }
         explanation:
           de: "„Schutz“ bedeutete für Witbooi, Herrschaft anzuerkennen."
           en: "“Protection” meant for Witbooi accepting rule."
@@ -166,28 +159,16 @@ blocks:
           - text: { de: "Pflichtarbeit auf Feldern für Baumwolle", en: "Compulsory work on cotton fields" }
             correct: true
             info: { de: "Die Verwaltung ordnete sie an.", en: "The administration ordered it." }
+          - text: { de: "Der Verlust von Weideland an deutsche Siedler", en: "The loss of pasture to German settlers" }
+            correct: false
+            info: { de: "Das nennt die Seite nicht als Grund.", en: "The page does not name this as a reason." }
           - text:
               {
-                de: "Ein Streit um Land mit den Herero im Südwesten",
-                en: "A dispute over land with the Herero in the southwest",
+                de: "Eine Dürre, die mehrere Ernten hintereinander vernichtete",
+                en: "A drought that destroyed several harvests in a row",
               }
             correct: false
-            info:
-              {
-                de: "Das war ein anderer Krieg in einer anderen Kolonie.",
-                en: "That was a different war in a different colony.",
-              }
-          - text:
-              {
-                de: "Der Wunsch, die Kolonialverwaltung zu übernehmen und selbst Steuern einzuziehen",
-                en: "The wish to take over the colonial administration and collect taxes themselves",
-              }
-            correct: false
-            info:
-              {
-                de: "Die Seite nennt Steuer und Zwang als Gründe, nicht diesen Wunsch.",
-                en: "The page names tax and compulsion as reasons, not this wish.",
-              }
+            info: { de: "Das nennt die Seite nicht als Grund.", en: "The page does not name this as a reason." }
         explanation:
           de: "Steuer und Zwang trafen den Alltag der Menschen. Die Folgen des Krieges waren Hunger und viele Tote."
           en: "Tax and compulsion hit people's everyday lives. The consequences of the war were hunger and many deaths."
@@ -199,19 +180,19 @@ blocks:
         options:
           - text:
               {
-                de: "Es fehlt die Sicht der Beteiligten, du solltest nach ihren Zeugnissen suchen",
-                en: "The view of the participants is missing, you should look for their testimonies",
+                de: "Die Sicht der Beteiligten fehlt, ich suche weitere Zeugnisse von ihnen",
+                en: "The view of the participants is missing, I look for further testimonies from them",
               }
             correct: true
             info:
               {
-                de: "Eine Lücke in der Quellenlage zu nennen gehört dazu.",
-                en: "Naming a gap in the sources is part of it.",
+                de: "Eine Lücke zu nennen gehört zur Quellenarbeit.",
+                en: "Naming a gap is part of working with sources.",
               }
           - text:
               {
-                de: "Die Beteiligten hatten nichts zu sagen, deshalb gibt es keine Zeugnisse",
-                en: "The participants had nothing to say, so there are no testimonies",
+                de: "Beteiligte haben nichts aufgeschrieben, darum gibt es keine Sicht von ihnen",
+                en: "Participants wrote nothing down, so there is no view from them",
               }
             correct: false
             info:
@@ -221,18 +202,18 @@ blocks:
               }
           - text:
               {
-                de: "Die deutschen Berichte reichen aus, weil sie alle Sichten enthalten",
-                en: "The German reports are enough because they contain all views",
+                de: "Berichte der Verwaltung geben die Sicht der Beteiligten zuverlässig wieder",
+                en: "Reports of the administration reliably give the view of the participants",
               }
             correct: false
             info:
               {
-                de: "Berichte der Verwaltung zeigen deren Sicht.",
-                en: "Reports of the administration show their view.",
+                de: "Berichte der Verwaltung zeigen deren eigene Sicht.",
+                en: "Reports of the administration show their own view.",
               }
         explanation:
-          de: "Wer nur die Berichte der Herrschenden liest, sieht nur eine Seite."
-          en: "Whoever reads only the reports of the rulers sees only one side."
+          de: "Wer nur Berichte der Herrschenden liest, sieht nur eine Seite."
+          en: "Whoever reads only reports of the rulers sees only one side."
       - type: ordering
         id: widerstand-reihenfolge
         text:
@@ -244,13 +225,10 @@ blocks:
               en: "Witbooi refuses the offer of German “protection”",
             }
           - {
-              de: "Leutwein kämpft gegen Witbooi, bis dieser sich unterwirft",
-              en: "Leutwein fights Witbooi until he submits",
+              de: "Die Schutztruppe kämpft gegen Witbooi, bis dieser sich unterwirft",
+              en: "The colonial troops fight Witbooi until he submits",
             }
-          - {
-              de: "Die Herero und Nama kämpfen gegen deutsche Truppen",
-              en: "The Herero and Nama fight against German troops",
-            }
+          - { de: "Der Krieg gegen Herero und Nama beginnt", en: "The war against the Herero and Nama begins" }
           - {
               de: "Im Süden Ostafrikas beginnt der Maji-Maji-Krieg",
               en: "In the south of East Africa the Maji Maji war begins",

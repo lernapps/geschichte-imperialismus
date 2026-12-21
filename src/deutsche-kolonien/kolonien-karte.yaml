@@ -18,7 +18,7 @@ blocks:
 
             Nach dieser Seite kannst du zeigen, welche Kolonien das Deutsche Reich hatte, und beschreiben, wie es sie erwarb. Du kennst schon aus dem Kapitel davor, dass Staaten Afrika und andere Gebiete aufteilten. Jetzt geht es um das Deutsche Reich.
 
-            Die Staaten nannten die Kolonien des Reichs „**Schutzgebiete**“. Das Wort ist Sprache der Kolonialherren. Es sollte die Herrschaft wie Schutz aussehen lassen. Wir benutzen es nur in Anführungszeichen.
+            Das Reich nannte seine Kolonien „**Schutzgebiete**“. Das Wort ist Sprache der Kolonialherren. Es sollte die Herrschaft wie Schutz aussehen lassen. Wir benutzen es nur in Anführungszeichen.
 
             **Hinweis:** Dieses Kapitel behandelt Gewalt, Krieg und einen Völkermord. Die Menschen, die davon betroffen waren, kommen zuerst zu Wort.
           en: |
@@ -39,7 +39,7 @@ blocks:
             - { name: { de: Wettlauf um die Welt, en: Race for the world }, jahr: 1880 }
           ereignisse:
             - { name: { de: Krieg gegen Herero und Nama, en: War against the Herero and Nama }, jahr: 1904 }
-            - { name: { de: Maji-Maji-Aufstand, en: Maji Maji uprising }, jahr: 1905 }
+            - { name: { de: Maji-Maji-Krieg, en: Maji Maji war }, jahr: 1905 }
           texte:
             massstab: { de: "Maßstab: die Neuzeit", en: "Scale: modern times" }
             kaestchen: { de: "Maßstab: Epochen.", en: "Scale: periods." }
@@ -57,8 +57,8 @@ blocks:
             ereignisse: { de: "Eingetragen:", en: "Marked:" }
             davor: { de: "Davor schon eingetragen:", en: "Already marked before:" }
         nojs:
-          de: "Zeitstrahl der Neuzeit. Hervorgehoben sind die deutschen Kolonien von 1884 bis 1919. Davor: Reichsgründung 1871 und Wettlauf um die Welt ab 1880. Im Abschnitt: 1904 Krieg gegen Herero und Nama, 1905 Maji-Maji-Aufstand."
-          en: "Timeline of modern times. Highlighted are the German colonies from 1884 to 1919. Before: the German Empire in 1871 and the race for the world from 1880. Inside: 1904 war against the Herero and Nama, 1905 Maji Maji uprising."
+          de: "Zeitstrahl der Neuzeit. Hervorgehoben sind die deutschen Kolonien von 1884 bis 1919. Davor: Reichsgründung 1871 und Wettlauf um die Welt ab 1880. Im Abschnitt: 1904 Krieg gegen Herero und Nama, 1905 Maji-Maji-Krieg."
+          en: "Timeline of modern times. Highlighted are the German colonies from 1884 to 1919. Before: the German Empire in 1871 and the race for the world from 1880. Inside: 1904 war against the Herero and Nama, 1905 Maji Maji war."
       - type: vue-component
         component: KarteAnzeige
         props:
@@ -104,11 +104,11 @@ blocks:
           de: |
             Reichskanzler Bismarck wollte zuerst keine Kolonien. Kaufleute drängten ihn. Der Bremer Kaufmann Adolf Lüderitz kaufte 1883 Land an der Küste im Südwesten Afrikas. 1884 stellte das Reich sein Gebiet unter seine Herrschaft. Dann folgten Togo und Kamerun (1884) sowie Deutsch-Ostafrika (1885), dort durch die Gesellschaft von Carl Peters. 1898 pachtete das Reich Kiautschou in China, 1899 kamen Inseln im Pazifik dazu. 1919 verlor das Reich alle Kolonien im Frieden von Versailles.
 
-            Verträge mit afrikanischen Anführern waren oft unklar. Viele verstanden nicht, dass sie Land für immer abgaben. Die Menschen wurden bei der Aufteilung nicht gefragt.
+            Verträge mit afrikanischen Anführern waren oft unklar. Die Menschen vor Ort wurden bei der Aufteilung nicht gefragt. Deutsch-Südwestafrika liegt im heutigen Namibia, Deutsch-Ostafrika im heutigen Tansania, Ruanda und Burundi. Die Gebiete auf der Karte sind ungefähr gezeichnet, Kiautschou größer als in Wirklichkeit.
           en: |
             Chancellor Bismarck first did not want colonies. Merchants pressed him. The Bremen merchant Adolf Lüderitz bought land on the coast in the southwest of Africa in 1883. In 1884 the empire put his area under its rule. Then followed Togo and Cameroon (1884) and German East Africa (1885), there through the society of Carl Peters. In 1898 the empire leased Kiautschou in China, and in 1899 islands in the Pacific were added. In 1919 the empire lost all its colonies in the Treaty of Versailles.
 
-            Treaties with African leaders were often unclear. Many did not understand that they were giving up land for ever. The people were not asked when the areas were divided up.
+            Treaties with African leaders were often unclear. The people on the spot were not asked when the areas were divided up. German South West Africa lies in today's Namibia, German East Africa in today's Tanzania, Rwanda and Burundi. The areas on the map are drawn roughly, Kiautschou larger than in reality.
       - type: quote
         text:
           de: "Und das bejahe ich, allerdings mit weniger Sicherheit vom Standpunkte der Zweckmäßigkeit – ich kann nicht voraussehen, was daraus wird – aber mit unbedingter Sicherheit vom Standpunkte der staatlichen Pflicht."
@@ -123,14 +123,14 @@ blocks:
           year: 1884
         source:
           {
-            de: "Reichstag, 26. Juni 1884; Abdruck: Germanhistorydocs (GHDI), nach Bismarck, Werke in Auswahl, Bd. 7; Satzmitte gekürzt; englisch eigene Übersetzung",
-            en: "Reichstag, 26 June 1884; reprint: Germanhistorydocs (GHDI), after Bismarck, Werke in Auswahl, vol. 7; middle of sentence shortened; English own translation",
+            de: "Reichstag, 26. Juni 1884; Abdruck: Germanhistorydocs (GHDI), nach Bismarck, Werke in Auswahl, Bd. 7; Satzanfang gekürzt; englisch eigene Übersetzung",
+            en: "Reichstag, 26 June 1884; reprint: Germanhistorydocs (GHDI), after Bismarck, Werke in Auswahl, vol. 7; beginning of sentence shortened; English own translation",
           }
         licence: gemeinfrei
       - type: quote
         text:
-          de: "Wir haben diese Oberhoheit angenommen und die betr. Gebiete […] unter Unseren Kaiserlichen Schutz gestellt."
-          en: "We have accepted this sovereignty and have placed the areas concerned […] under Our Imperial protection."
+          de: "Nachdem die […] Vorsitzenden der Gesellschaft für deutsche Kolonisation […] Unsern Schutz für die Gebietserwerbungen der Gesellschaft in Ostafrika […] nachgesucht […] haben, so bestätigen Wir hiermit, daß Wir diese Oberhoheit angenommen und die betr. Gebiete […] unter Unseren Kaiserlichen Schutz gestellt haben."
+          en: "After the […] chairmen of the Society for German Colonisation […] have sought Our protection for the territorial acquisitions of the society in East Africa […], We hereby confirm that We have accepted this sovereignty (“Oberhoheit”) and have placed the areas concerned […] under Our Imperial protection."
         origin:
           author: Wilhelm I.
           work:
@@ -141,7 +141,7 @@ blocks:
           year: 1885
         source:
           {
-            de: "27. Februar 1885, gegengezeichnet von Bismarck; Abdruck: GHDI; Satz gekürzt; englisch eigene Übersetzung",
+            de: "27. Februar 1885, gegengezeichnet von Bismarck; Abdruck: GHDI; Satz mehrfach gekürzt (Namen und Verträge fehlen); Oberhoheit = Herrschaft; englisch eigene Übersetzung",
             en: "27 February 1885, countersigned by Bismarck; reprint: GHDI; sentence shortened; English own translation",
           }
         licence: gemeinfrei
@@ -200,8 +200,8 @@ blocks:
         options:
           - text:
               {
-                de: "Kaufleute erwarben Land und Verträge, das Reich stellte die Gebiete unter seine Herrschaft",
-                en: "Merchants acquired land and treaties, and the empire put the areas under its rule",
+                de: "Kaufleute erwarben Land und Verträge, danach stellte das Reich die Gebiete unter seinen Schutz",
+                en: "Merchants acquired land and treaties, then the empire placed the areas under its protection",
               }
             correct: true
             info:
@@ -211,25 +211,21 @@ blocks:
               }
           - text:
               {
-                de: "Das Reich gewann sie in einem Krieg gegen Frankreich und Großbritannien",
-                en: "The empire won them in a war against France and Britain",
+                de: "Das Reich schickte Truppen, die Gebiete besetzten, und schloss danach Verträge mit den Herrschern",
+                en: "The empire sent troops who occupied areas, and then made treaties with the rulers",
               }
             correct: false
-            info:
-              {
-                de: "Die ersten Kolonien kamen ohne Krieg gegen andere Mächte.",
-                en: "The first colonies came without a war against other powers.",
-              }
+            info: { de: "Am Anfang standen Händler, nicht das Heer.", en: "Traders came first, not the army." }
           - text:
               {
-                de: "Afrikanische Herrscher traten sie auf der Berliner Konferenz freiwillig ab",
-                en: "African rulers handed them over freely at the Berlin Conference",
+                de: "Afrikanische Herrscher baten das Reich um Schutz vor anderen Kolonialmächten",
+                en: "African rulers asked the empire for protection from other colonial powers",
               }
             correct: false
             info:
               {
-                de: "Kein afrikanischer Herrscher nahm an der Konferenz teil.",
-                en: "No African ruler took part in the conference.",
+                de: "Die Bitte kam von Kaufleuten und Gesellschaften.",
+                en: "The request came from merchants and societies.",
               }
         explanation:
           de: "Die Aufteilung geschah über Verträge von Händlern und Beschlüsse in Berlin, ohne die Menschen vor Ort."
@@ -237,41 +233,38 @@ blocks:
       - type: single-choice
         id: schutzgebiet
         text:
-          de: "Das Reich nannte seine Kolonien „Schutzgebiete“. Was sagt dieses Wort über seine Quelle aus?"
-          en: "The empire called its colonies “protectorates”. What does this word tell us about its source?"
+          de: "Bismarck sagt 1884, das Reich solle seinen Kaufleuten in Übersee „Reichsschutz“ gewähren. Wer wird in diesem Satz geschützt?"
+          en: "Bismarck says in 1884 that the empire should grant its merchants overseas the “protection of the empire”. Who is protected in this sentence?"
         options:
           - text:
               {
-                de: "Es ist Sprache der Kolonialherren und lässt Herrschaft wie Schutz aussehen",
-                en: "It is the language of the colonial rulers and makes rule look like protection",
+                de: "Die Kaufleute des Reichs und ihre Geschäfte, nicht die Menschen vor Ort",
+                en: "The merchants of the empire and their business, not the people on the spot",
               }
             correct: true
             info:
-              {
-                de: "Wer es benutzt, übernimmt ihre Sicht, deshalb Anführungszeichen.",
-                en: "Whoever uses it takes over their view, hence the quotation marks.",
-              }
+              { de: "Das Wort „Schutz“ meint hier die Händler.", en: "The word “protection” means the traders here." }
           - text:
               {
-                de: "Es beschreibt wörtlich, dass das Reich die Menschen vor Gewalt schützte",
-                en: "It literally describes that the empire protected the people from violence",
+                de: "Die Menschen vor Ort vor Übergriffen durch andere europäische Mächte",
+                en: "The people on the spot from attacks by other European powers",
+              }
+            correct: false
+            info: { de: "Von ihnen ist in der Rede keine Rede.", en: "They are not mentioned in the speech." }
+          - text:
+              {
+                de: "Händler und Menschen vor Ort, weil Handel allen nützt",
+                en: "Traders and people on the spot, because trade benefits everyone",
               }
             correct: false
             info:
               {
-                de: "Die Herrschaft brachte selbst Gewalt, wie die nächste Seite zeigt.",
-                en: "The rule itself brought violence, as the next page shows.",
+                de: "Die Rede nennt nur die Untertanen des Reichs.",
+                en: "The speech names only the subjects of the empire.",
               }
-          - text:
-              {
-                de: "Es geht auf eine Bitte der Menschen vor Ort um Schutz zurück",
-                en: "It goes back to a request of the people on the spot for protection",
-              }
-            correct: false
-            info: { de: "Sie wurden nicht gefragt.", en: "They were not asked." }
         explanation:
-          de: "Wörter einer Quelle zeigen deren Absicht. Hier: Herrschaft rechtfertigen."
-          en: "The words of a source show its purpose. Here: justifying rule."
+          de: "Wörter einer Quelle zeigen deren Absicht. Hier: Herrschaft als Schutz bezeichnen."
+          en: "The words of a source show its purpose. Here: calling rule protection."
       - type: matching
         id: kolonie-staat
         text:
@@ -298,54 +291,53 @@ blocks:
           en: "Put the events in the right order, the earliest first."
         items:
           - {
+              de: "Lüderitz kauft Land an der Küste Südwestafrikas",
+              en: "Lüderitz buys land on the coast of South West Africa",
+            }
+          - {
               de: "Togo und Kamerun werden unter die Herrschaft des Reichs gestellt",
               en: "Togo and Cameroon are put under the rule of the empire",
             }
           - { de: "Deutsch-Ostafrika entsteht", en: "German East Africa comes into being" }
           - { de: "Das Reich pachtet Kiautschou in China", en: "The empire leases Kiautschou in China" }
-          - { de: "Das Reich verliert alle Kolonien", en: "The empire loses all its colonies" }
         explanation:
-          de: "1884, 1885, 1898 und 1919."
-          en: "1884, 1885, 1898 and 1919."
+          de: "1883, 1884, 1885 und 1898."
+          en: "1883, 1884, 1885 and 1898."
       - type: single-choice
         id: schutzbrief
         text:
-          de: "Was zeigt der Schutzbrief von 1885 über das Verfahren, mit dem Ostafrika zur Kolonie wurde?"
-          en: "What does the letter of protection of 1885 show about the way East Africa became a colony?"
+          de: "Wer bat laut dem Schutzbrief von 1885 den Kaiser um Schutz für Gebiete in Ostafrika?"
+          en: "According to the letter of protection of 1885, who asked the emperor for protection for areas in East Africa?"
         options:
           - text:
               {
-                de: "Eine Handelsgesellschaft schloss Verträge, danach stellte der Kaiser die Gebiete unter seine Herrschaft",
-                en: "A trading company made treaties, then the emperor placed the areas under his rule",
+                de: "Die Vorsitzenden der Gesellschaft für deutsche Kolonisation",
+                en: "The chairmen of the Society for German Colonisation",
               }
             correct: true
             info:
               {
-                de: "Die Gesellschaft handelte zuerst, der Staat folgte.",
-                en: "The company acted first, the state followed.",
+                de: "Die Gesellschaft bat, nicht die Herrscher vor Ort.",
+                en: "The society asked, not the rulers on the spot.",
               }
           - text:
               {
-                de: "Das Heer besetzte das Land, danach schloss der Kaiser Verträge mit den Herrschern",
-                en: "The army occupied the land, then the emperor made treaties with the rulers",
+                de: "Die Herrscher der Gebiete in Ostafrika selbst",
+                en: "The rulers of the areas in East Africa themselves",
               }
             correct: false
             info:
               {
-                de: "Hier standen Verträge einer Gesellschaft am Anfang.",
-                en: "Here treaties of a company came first.",
+                de: "Der Text nennt die Gesellschaft als Bittsteller.",
+                en: "The text names the society as petitioner.",
               }
-          - text:
-              {
-                de: "Die Herrscher baten den Kaiser in Berlin um Schutz vor anderen Mächten",
-                en: "The rulers asked the emperor in Berlin for protection from other powers",
-              }
+          - text: { de: "Der Sultan von Sansibar für sein Reich", en: "The sultan of Zanzibar for his realm" }
             correct: false
             info:
               {
-                de: "Im Text bittet die Gesellschaft, nicht die Herrscher.",
-                en: "In the text the company asks, not the rulers.",
+                de: "Der Text grenzt die Gebiete vom Reich des Sultans ab.",
+                en: "The text sets the areas apart from the realm of the sultan.",
               }
         explanation:
-          de: "Die Quelle zeigt die Sicht der Gesellschaft und des Kaisers. Die Herrscher in Ostafrika sprechen in ihr nicht selbst."
-          en: "The source shows the view of the company and of the emperor. The rulers in East Africa do not speak for themselves in it."
+          de: "Die Quelle zeigt die Sicht der Gesellschaft und des Kaisers."
+          en: "The source shows the view of the society and of the emperor."
