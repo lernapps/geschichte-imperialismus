@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Deutsche Kolonien
+  en: German colonies
+summary:
+  de: "Was bedeutete die deutsche Kolonialherrschaft für die Menschen dort, und wie gehen wir heute damit um?"
+  en: "What did German colonial rule mean for the people there, and how do we deal with it today?"
+pages: [recap, kolonien-karte]

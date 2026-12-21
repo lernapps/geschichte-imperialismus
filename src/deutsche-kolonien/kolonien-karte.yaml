@@ -1,0 +1,226 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: "Welche Kolonien hatte das Deutsche Reich?"
+  en: "Which colonies did the German Empire have?"
+description:
+  de: "Die Kolonien des Deutschen Reichs auf einer Karte zeigen und erklären, wie das Reich sie erwarb."
+  en: "Show the colonies of the German Empire on a map and explain how the empire acquired them."
+competencies: [deutsche-kolonien]
+blocks:
+  - type: section
+    id: einstieg
+    title: { de: "Eine Karte zum Anfang", en: "A map to start" }
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage des Kapitels: Was bedeutete die deutsche Kolonialherrschaft für die Menschen dort, und wie gehen wir heute damit um?**
+
+            Nach dieser Seite kannst du zeigen, welche Kolonien das Deutsche Reich hatte, und beschreiben, wie es sie erwarb. Du kennst schon aus dem Kapitel davor, dass Staaten Afrika und andere Gebiete aufteilten. Jetzt geht es um das Deutsche Reich.
+
+            Die Staaten nannten die Kolonien des Reichs „**Schutzgebiete**“. Das Wort ist Sprache der Kolonialherren. Es sollte die Herrschaft wie Schutz aussehen lassen. Wir benutzen es nur in Anführungszeichen.
+          en: |
+            **Key question of the chapter: What did German colonial rule mean for the people there, and how do we deal with it today?**
+
+            After this page you can show which colonies the German Empire had, and describe how it acquired them. From the chapter before you know that states divided up Africa and other areas. Now it is about the German Empire.
+
+            The empire called its colonies “**protectorates**” (“Schutzgebiete”). The word is the language of the colonial rulers. It was meant to make rule look like protection. We use it only in quotation marks.
+      - type: vue-component
+        component: ZeitstrahlAnzeige
+        props:
+          massstab: gross
+          abschnitt: { von: 1884, bis: 1919, name: { de: Kolonien, en: Colonies } }
+          frueher:
+            - { name: { de: Reichsgründung, en: German Empire }, jahr: 1871 }
+            - { name: { de: Wettlauf um die Welt, en: Race for the world }, jahr: 1880 }
+          ereignisse:
+            - { name: { de: Krieg gegen Herero und Nama, en: War against the Herero and Nama }, jahr: 1904 }
+            - { name: { de: Maji-Maji-Aufstand, en: Maji Maji uprising }, jahr: 1905 }
+          texte:
+            massstab: { de: "Maßstab: die Neuzeit", en: "Scale: modern times" }
+            kaestchen: { de: "Maßstab: Epochen.", en: "Scale: periods." }
+            satz:
+              de: "Zeitstrahl der Neuzeit. Hervorgehoben sind die deutschen Kolonien von 1884 bis 1919. Davor liegen die Reichsgründung 1871 und der Wettlauf um die Welt."
+              en: "Timeline of modern times. Highlighted are the German colonies from 1884 to 1919. Before them come the founding of the German Empire in 1871 and the race for the world."
+            ur: { de: "Ur­ge­schich­te", en: "Pre­his­tory" }
+            antike: { de: "Antike", en: "Ancient times" }
+            mittelalter: { de: "Mittel­alter", en: "Middle Ages" }
+            neuzeit: { de: "Neuzeit", en: "Modern times" }
+            schrift: { de: "ca. 3000 v. Chr.", en: "about 3000 BC" }
+            christi: { de: "Christi Geburt", en: "Birth of Christ" }
+            heute: { de: "heute", en: "today" }
+            vChr: { de: "v. Chr.", en: "BC" }
+            ereignisse: { de: "Eingetragen:", en: "Marked:" }
+            davor: { de: "Davor schon eingetragen:", en: "Already marked before:" }
+        nojs:
+          de: "Zeitstrahl der Neuzeit. Hervorgehoben sind die deutschen Kolonien von 1884 bis 1919. Davor: Reichsgründung 1871 und Wettlauf um die Welt ab 1880. Im Abschnitt: 1904 Krieg gegen Herero und Nama, 1905 Maji-Maji-Aufstand."
+          en: "Timeline of modern times. Highlighted are the German colonies from 1884 to 1919. Before: the German Empire in 1871 and the race for the world from 1880. Inside: 1904 war against the Herero and Nama, 1905 Maji Maji uprising."
+      - type: vue-component
+        component: KarteAnzeige
+        props:
+          grundkarte: { data: welt-grundkarte }
+          gebiete: { data: dk-gebiete }
+          orte: { data: dk-orte }
+          start: s1885
+          staende:
+            - id: s1885
+              name: { de: "Bis 1885", en: "By 1885" }
+              ausschnitt: { west: -25, ost: 160, sued: -45, nord: 45 }
+              gebiete: [togo, kamerun, dswa, doa, neuguinea]
+              satz:
+                de: "Bis 1885: Das Deutsche Reich erklärt Togo, Kamerun, Deutsch-Südwestafrika, Deutsch-Ostafrika und Teile Neuguineas zu Kolonien."
+                en: "By 1885: The German Empire declares Togo, Cameroon, German South West Africa, German East Africa and parts of New Guinea to be colonies."
+            - id: s1914
+              name: { de: "Um 1914", en: "About 1914" }
+              ausschnitt: { west: -25, ost: 160, sued: -45, nord: 45 }
+              orte: [mikronesien]
+              gebiete: [togo, kamerun, dswa, doa, neuguinea, kiautschou]
+              satz:
+                de: "Um 1914: dazu Kiautschou in China (seit 1898) und Inseln im Pazifik. Samoa liegt außerhalb des Kartenausschnitts."
+                en: "About 1914: Kiautschou in China (since 1898) and islands in the Pacific have been added. Samoa lies outside the map section."
+          texte:
+            staende: { de: "Stand der Karte", en: "Stage of the map" }
+            gebiete: { de: "Gebiete:", en: "Areas:" }
+            orte: { de: "Orte:", en: "Places:" }
+            neu: { de: "neu", en: "new" }
+            neuLegende: { de: "Neu:", en: "New:" }
+            schmal:
+              de: "Die Kürzel stehen in der Karte, die Namen in der Liste."
+              en: "The letters are in the map, the names in the list."
+            karte: { de: "Karte der Kolonialreiche.", en: "Map of the colonial empires." }
+        nojs:
+          de: "Karte von Afrika, Asien und dem Pazifik mit den deutschen Kolonien. Bis 1885: Togo, Kamerun, Deutsch-Südwestafrika, Deutsch-Ostafrika und Teile Neuguineas. Um 1914 dazu Kiautschou in China und Inseln im Pazifik."
+          en: "Map of Africa, Asia and the Pacific with the German colonies. By 1885: Togo, Cameroon, German South West Africa, German East Africa and parts of New Guinea. About 1914 also Kiautschou in China and islands in the Pacific."
+  - type: section
+    id: erklaerung
+    title: { de: "Wie das Reich zu Kolonien kam", en: "How the empire came by colonies" }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Reichskanzler Bismarck wollte zuerst keine Kolonien. Kaufleute drängten ihn. Der Bremer Kaufmann Adolf Lüderitz kaufte 1883 Land an der Küste im Südwesten Afrikas. 1884 stellte das Reich sein Gebiet unter seine Herrschaft. Dann folgten Togo und Kamerun (1884) sowie Deutsch-Ostafrika (1885), dort durch die Gesellschaft von Carl Peters. 1898 pachtete das Reich Kiautschou in China, 1899 kamen Inseln im Pazifik dazu. 1919 verlor das Reich alle Kolonien im Frieden von Versailles.
+
+            Verträge mit afrikanischen Anführern waren oft unklar. Viele verstanden nicht, dass sie Land für immer abgaben. Die Menschen wurden bei der Aufteilung nicht gefragt.
+          en: |
+            Chancellor Bismarck first did not want colonies. Merchants pressed him. The Bremen merchant Adolf Lüderitz bought land on the coast in the southwest of Africa in 1883. In 1884 the empire put his area under its rule. Then followed Togo and Cameroon (1884) and German East Africa (1885), there through the society of Carl Peters. In 1898 the empire leased Kiautschou in China, and in 1899 islands in the Pacific were added. In 1919 the empire lost all its colonies in the Treaty of Versailles.
+
+            Treaties with African leaders were often unclear. Many did not understand that they were giving up land for ever. The people were not asked when the areas were divided up.
+  - type: section
+    id: uebung
+    title: { de: Übung, en: Practice }
+    blocks:
+      - type: single-choice
+        id: erwerb
+        text:
+          de: "Wie kam das Deutsche Reich 1884 zu seinen ersten Kolonien?"
+          en: "How did the German Empire come by its first colonies in 1884?"
+        options:
+          - text:
+              {
+                de: "Kaufleute erwarben Land und Verträge, das Reich stellte die Gebiete unter seine Herrschaft",
+                en: "Merchants acquired land and treaties, and the empire put the areas under its rule",
+              }
+            correct: true
+            info:
+              {
+                de: "So begann es in Südwestafrika mit Lüderitz.",
+                en: "That is how it began in the southwest with Lüderitz.",
+              }
+          - text:
+              {
+                de: "Das Reich gewann sie in einem Krieg gegen Frankreich und Großbritannien",
+                en: "The empire won them in a war against France and Britain",
+              }
+            correct: false
+            info:
+              {
+                de: "Die ersten Kolonien kamen ohne Krieg gegen andere Mächte.",
+                en: "The first colonies came without a war against other powers.",
+              }
+          - text:
+              {
+                de: "Afrikanische Herrscher traten sie auf der Berliner Konferenz freiwillig ab",
+                en: "African rulers handed them over freely at the Berlin Conference",
+              }
+            correct: false
+            info:
+              {
+                de: "Kein afrikanischer Herrscher nahm an der Konferenz teil.",
+                en: "No African ruler took part in the conference.",
+              }
+        explanation:
+          de: "Die Aufteilung geschah über Verträge von Händlern und Beschlüsse in Berlin, ohne die Menschen vor Ort."
+          en: "The division came through traders' treaties and decisions in Berlin, without the people on the spot."
+      - type: single-choice
+        id: schutzgebiet
+        text:
+          de: "Das Reich nannte seine Kolonien „Schutzgebiete“. Was sagt dieses Wort über seine Quelle aus?"
+          en: "The empire called its colonies “protectorates”. What does this word tell us about its source?"
+        options:
+          - text:
+              {
+                de: "Es ist Sprache der Kolonialherren und lässt Herrschaft wie Schutz aussehen",
+                en: "It is the language of the colonial rulers and makes rule look like protection",
+              }
+            correct: true
+            info:
+              {
+                de: "Wer es benutzt, übernimmt ihre Sicht, deshalb Anführungszeichen.",
+                en: "Whoever uses it takes over their view, hence the quotation marks.",
+              }
+          - text:
+              {
+                de: "Es beschreibt wörtlich, dass das Reich die Menschen vor Gewalt schützte",
+                en: "It literally describes that the empire protected the people from violence",
+              }
+            correct: false
+            info:
+              {
+                de: "Die Herrschaft brachte selbst Gewalt, wie die nächste Seite zeigt.",
+                en: "The rule itself brought violence, as the next page shows.",
+              }
+          - text:
+              {
+                de: "Es geht auf eine Bitte der Menschen vor Ort um Schutz zurück",
+                en: "It goes back to a request of the people on the spot for protection",
+              }
+            correct: false
+            info: { de: "Sie wurden nicht gefragt.", en: "They were not asked." }
+        explanation:
+          de: "Wörter einer Quelle zeigen deren Absicht. Hier: Herrschaft rechtfertigen."
+          en: "The words of a source show its purpose. Here: justifying rule."
+      - type: matching
+        id: kolonie-staat
+        text:
+          de: "Welche Kolonie des Reichs liegt im Gebiet welches heutigen Staates?"
+          en: "Which colony of the empire lies in the area of which present-day state?"
+        pairs:
+          - { left: { de: Deutsch-Südwestafrika, en: German South West Africa }, right: { de: Namibia, en: Namibia } }
+          - {
+              left: { de: Deutsch-Ostafrika (Hauptteil), en: German East Africa (main part) },
+              right: { de: Tansania, en: Tanzania },
+            }
+          - { left: { de: Kamerun, en: Cameroon }, right: { de: Kamerun, en: Cameroon } }
+          - { left: { de: Kiautschou, en: Kiautschou }, right: { de: China, en: China } }
+        distractors:
+          - { de: Südafrika, en: South Africa }
+          - { de: Kenia, en: Kenya }
+        explanation:
+          de: "Südafrika und Kenia grenzten an die deutschen Kolonien, standen aber unter britischer Herrschaft."
+          en: "South Africa and Kenya bordered the German colonies, but were under British rule."
+      - type: ordering
+        id: erwerb-reihenfolge
+        text:
+          de: "Bringe die Ereignisse in die richtige Reihenfolge, das früheste zuerst."
+          en: "Put the events in the right order, the earliest first."
+        items:
+          - {
+              de: "Togo und Kamerun werden unter die Herrschaft des Reichs gestellt",
+              en: "Togo and Cameroon are put under the rule of the empire",
+            }
+          - { de: "Deutsch-Ostafrika entsteht", en: "German East Africa comes into being" }
+          - { de: "Das Reich pachtet Kiautschou in China", en: "The empire leases Kiautschou in China" }
+          - { de: "Das Reich verliert alle Kolonien", en: "The empire loses all its colonies" }
+        explanation:
+          de: "1884, 1885, 1898 und 1919."
+          en: "1884, 1885, 1898 and 1919."

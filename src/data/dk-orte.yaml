@@ -1,0 +1,5 @@
+# Orte der Karte der deutschen Kolonien (Längen- und Breitengrade, Projektion der Grundkarte Welt)
+- id: mikronesien
+  name: { de: "Karolinen, Marianen, Marshall-Inseln", en: "Caroline, Mariana and Marshall Islands" }
+  x: 916.7
+  y: 167.2
