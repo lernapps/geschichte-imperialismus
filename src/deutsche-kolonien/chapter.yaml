@@ -5,4 +5,20 @@ title:
 summary:
   de: "Was bedeutete die deutsche Kolonialherrschaft für die Menschen dort, und wie gehen wir heute damit um?"
   en: "What did German colonial rule mean for the people there, and how do we deal with it today?"
-pages: [recap, kolonien-karte]
+pages: [recap, kolonien-karte, herero-nama, widerstand, erinnerung]
+selfAssessment:
+  pages:
+    - exercises:
+        - /deutsche-kolonien/kolonien-karte/#schutzbrief
+        - /deutsche-kolonien/kolonien-karte/#kolonie-staat
+        - /deutsche-kolonien/kolonien-karte/#erwerb-reihenfolge
+    - exercises:
+        - /deutsche-kolonien/herero-nama/#trotha
+        - /deutsche-kolonien/herero-nama/#sicht
+        - /deutsche-kolonien/herero-nama/#krieg-reihenfolge
+    - exercises:
+        - /deutsche-kolonien/widerstand/#witbooi-schutz
+        - /deutsche-kolonien/widerstand/#widerstand-reihenfolge
+    - exercises:
+        - /deutsche-kolonien/erinnerung/#belege
+        - /deutsche-kolonien/erinnerung/#kritik-erklaerung

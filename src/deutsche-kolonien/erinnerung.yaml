@@ -1,0 +1,264 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: "Erinnern heute: Entschuldigung, Streit und Urteil"
+  en: "Remembering today: apology, dispute and judgement"
+description:
+  de: "Beschreiben, wie heute an die deutsche Kolonialzeit erinnert wird, und die Leitfrage des Kapitels begründet beantworten."
+  en: "Describe how German colonial times are remembered today, and answer the key question of the chapter with reasons."
+competencies: [deutsche-kolonien]
+blocks:
+  - type: section
+    id: einstieg
+    title: { de: "Spuren und Worte von heute", en: "Traces and words of today" }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Nach dieser Seite kannst du beschreiben, wie heute an die deutsche Kolonialzeit erinnert wird, und die Leitfrage des Kapitels beantworten. Auf den Seiten davor hast du Kolonien, Krieg und Widerstand kennengelernt.
+
+            **Gedenken:** 2023 besuchte der Bundespräsident das Maji-Maji-Museum in Songea in Tansania. Er sagte dort:
+          en: |
+            After this page you can describe how German colonial times are remembered today, and answer the key question of the chapter. On the pages before you got to know colonies, war and resistance.
+
+            **Remembrance:** In 2023 the federal president visited the Maji Maji museum in Songea in Tanzania. He said there:
+      - type: vue-component
+        component: ZeitstrahlAnzeige
+        props:
+          massstab: gross
+          abschnitt: { von: 1884, bis: 1919, name: { de: Kolonien, en: Colonies } }
+          frueher:
+            - { name: { de: Reichsgründung, en: German Empire }, jahr: 1871 }
+            - { name: { de: Wettlauf um die Welt, en: Race for the world }, jahr: 1880 }
+          ereignisse:
+            - { name: { de: Krieg gegen Herero und Nama, en: War against the Herero and Nama }, jahr: 1904 }
+            - { name: { de: Maji-Maji-Aufstand, en: Maji Maji uprising }, jahr: 1905 }
+          texte:
+            massstab: { de: "Maßstab: die Neuzeit", en: "Scale: modern times" }
+            kaestchen: { de: "Maßstab: Epochen.", en: "Scale: periods." }
+            satz:
+              de: "Zeitstrahl der Neuzeit. Hervorgehoben sind die deutschen Kolonien von 1884 bis 1919. Davor liegen die Reichsgründung 1871 und der Wettlauf um die Welt."
+              en: "Timeline of modern times. Highlighted are the German colonies from 1884 to 1919. Before them come the founding of the German Empire in 1871 and the race for the world."
+            ur: { de: "Ur­ge­schich­te", en: "Pre­his­tory" }
+            antike: { de: "Antike", en: "Ancient times" }
+            mittelalter: { de: "Mittel­alter", en: "Middle Ages" }
+            neuzeit: { de: "Neuzeit", en: "Modern times" }
+            schrift: { de: "ca. 3000 v. Chr.", en: "about 3000 BC" }
+            christi: { de: "Christi Geburt", en: "Birth of Christ" }
+            heute: { de: "heute", en: "today" }
+            vChr: { de: "v. Chr.", en: "BC" }
+            ereignisse: { de: "Eingetragen:", en: "Marked:" }
+            davor: { de: "Davor schon eingetragen:", en: "Already marked before:" }
+        nojs:
+          de: "Zeitstrahl der Neuzeit. Hervorgehoben sind die deutschen Kolonien von 1884 bis 1919. Davor: Reichsgründung 1871 und Wettlauf um die Welt ab 1880. Im Abschnitt: 1904 Krieg gegen Herero und Nama, 1905 Maji-Maji-Aufstand."
+          en: "Timeline of modern times. Highlighted are the German colonies from 1884 to 1919. Before: the German Empire in 1871 and the race for the world from 1880. Inside: 1904 war against the Herero and Nama, 1905 Maji Maji uprising."
+      - type: quote
+        text:
+          de: "Ich verneige mich vor den Opfern der deutschen Kolonialherrschaft. Und als deutscher Bundespräsident möchte ich um Verzeihung bitten für das, was Deutsche hier Ihren Vorfahren angetan haben."
+          en: "I bow to the victims of German colonial rule. And as German federal president I would like to ask for forgiveness for what Germans did here to your ancestors."
+        origin:
+          author: Frank-Walter Steinmeier
+          work:
+            {
+              de: "Ansprache im Maji-Maji-Museum, Songea (Tansania)",
+              en: "Address at the Maji Maji museum, Songea (Tanzania)",
+            }
+          year: 2023
+        source:
+          {
+            de: "1. November 2023, bundespraesident.de; Auszug; englisch eigene Übersetzung",
+            en: "1 November 2023, bundespraesident.de; excerpt; English own translation",
+          }
+        licence: gemeinfrei
+      - type: quote
+        text:
+          de: "Versöhnung bedeutet nicht, die Vergangenheit hinter sich zu lassen, sondern Verantwortung für die eigene Vergangenheit zu übernehmen. […] Ich bin davon überzeugt, dass es an der Zeit ist, das namibische Volk um Entschuldigung zu bitten."
+          en: "Reconciliation does not mean leaving the past behind, but taking responsibility for one's own past. […] I am convinced that it is time to ask the Namibian people for forgiveness."
+        origin:
+          author: Frank-Walter Steinmeier
+          work:
+            {
+              de: "Rede bei der Trauerfeier für Präsident Geingob, Windhuk",
+              en: "Speech at the funeral of President Geingob, Windhoek",
+            }
+          year: 2024
+        source:
+          {
+            de: "24. Februar 2024, bundespraesident.de; zwei Stellen aus einem Absatz; englisch eigene Übersetzung",
+            en: "24 February 2024, bundespraesident.de; two passages from one paragraph; English own translation",
+          }
+        licence: gemeinfrei
+  - type: section
+    id: streit
+    title: { de: "Was umstritten ist", en: "What is disputed" }
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Die Gemeinsame Erklärung:** 2021 handelten die Bundesregierung und die Regierung Namibias eine Erklärung aus. Deutschland erkennt den Völkermord an und will Projekte in Namibia fördern. Sie ist bis heute nicht ratifiziert. Vertreter der Herero und Nama kritisieren, dass sie bei den Verhandlungen nicht ausreichend beteiligt waren. Den Wortlaut konnten wir nicht prüfen und zitieren ihn darum nicht.
+
+            **Spuren in deiner Stadt:** Straßen, Denkmäler und Museen erinnern an die Kolonialzeit. Menschen streiten darüber, ob Straßen nach Kolonialherren heißen sollen und ob Museen Dinge, die in Kolonien genommen wurden, zurückgeben müssen. Das haben die Benin-Bronzen im Kapitel davor gezeigt. **Dein Auftrag:** Suche in deiner Stadt nach einer solchen Spur und frage, wer dort geehrt wird und wer fehlt.
+          en: |
+            **The Joint Declaration:** In 2021 the federal government and the government of Namibia negotiated a declaration. Germany recognises the genocide and wants to support projects in Namibia. It has not been ratified to this day. Representatives of the Herero and Nama criticise that they were not sufficiently involved in the negotiations. We could not check the wording and therefore do not quote it.
+
+            **Traces in your town:** Streets, monuments and museums recall colonial times. People argue about whether streets should bear the names of colonial rulers and whether museums must give back things taken in colonies. The Benin Bronzes in the chapter before showed this. **Your task:** look in your town for such a trace and ask who is honoured there and who is missing.
+  - type: section
+    id: urteil
+    title: { de: "Mein Urteil zur Leitfrage", en: "My judgement on the key question" }
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Was bedeutete die deutsche Kolonialherrschaft für die Menschen dort, und wie gehen wir heute damit um?**
+          en: |
+            **Key question: What did German colonial rule mean for the people there, and how do we deal with it today?**
+  - type: section
+    id: uebung
+    title: { de: Übung, en: Practice }
+    blocks:
+      - type: multiple-choice
+        id: belege
+        text:
+          de: "Welche Belege aus dem Kapitel stützen diese Antwort: Die Kolonialherrschaft bedeutete für viele Menschen Gewalt und Verlust. Es können mehrere Antworten richtig sein."
+          en: "Which evidence from the chapter supports this answer: colonial rule meant violence and loss for many people. More than one answer can be right."
+        options:
+          - text:
+              {
+                de: "Maharero nennt Gewalt und Wucher von Händlern als Ursache des Krieges",
+                en: "Maharero names violence and usury by traders as the cause of the war",
+              }
+            correct: true
+            info:
+              {
+                de: "Ein Betroffener beschreibt den Alltag der Herrschaft.",
+                en: "A person affected describes the everyday life of rule.",
+              }
+          - text:
+              {
+                de: "Trotha befahl, das Volk der Herero aus dem Land zu treiben oder zu erschießen",
+                en: "Trotha ordered the people of the Herero to be driven out of the land or shot",
+              }
+            correct: true
+            info:
+              {
+                de: "Eine Täterquelle belegt die Gewalt selbst.",
+                en: "A perpetrator source itself proves the violence.",
+              }
+          - text:
+              {
+                de: "Der Bundespräsident bat 2023 in Songea um Verzeihung für Taten der Deutschen",
+                en: "In 2023 the federal president asked for forgiveness in Songea for deeds of the Germans",
+              }
+            correct: true
+            info:
+              {
+                de: "Das heutige Staatsoberhaupt erkennt die Taten an.",
+                en: "Today's head of state acknowledges the deeds.",
+              }
+          - text:
+              {
+                de: "Die Kolonien brachten dem Reich so hohe Gewinne, dass der Reichstag jede Ausgabe bewilligte",
+                en: "The colonies brought the empire such high profits that the Reichstag approved every expense",
+              }
+            correct: false
+            info:
+              {
+                de: "Der Reichstag lehnte 1906 zusätzliche Mittel ab, Bülow löste ihn auf.",
+                en: "In 1906 the Reichstag refused additional funds, and Bülow dissolved it.",
+              }
+        explanation:
+          de: "Gute Belege zeigen Stimmen der Betroffenen und Quellen der Täter."
+          en: "Good evidence shows voices of those affected and sources of the perpetrators."
+      - type: single-choice
+        id: kritik-erklaerung
+        text:
+          de: "Warum wird die Gemeinsame Erklärung von 2021 von Vertretern der Herero und Nama kritisiert?"
+          en: "Why is the Joint Declaration of 2021 criticised by representatives of the Herero and Nama?"
+        options:
+          - text:
+              {
+                de: "Sie sehen sich bei den Verhandlungen nicht ausreichend beteiligt",
+                en: "They see themselves as not sufficiently involved in the negotiations",
+              }
+            correct: true
+            info: { de: "Verhandelt haben die beiden Regierungen.", en: "The two governments negotiated." }
+          - text:
+              {
+                de: "Deutschland bestreitet darin, dass ein Völkermord geschah",
+                en: "Germany denies in it that a genocide took place",
+              }
+            correct: false
+            info:
+              {
+                de: "Deutschland erkennt den Völkermord seit 2021 an.",
+                en: "Germany has recognised the genocide since 2021.",
+              }
+          - text:
+              {
+                de: "Die Erklärung wurde von Namibia einseitig ohne Deutschland verfasst",
+                en: "The declaration was written by Namibia alone without Germany",
+              }
+            correct: false
+            info: { de: "Beide Regierungen handelten sie aus.", en: "Both governments negotiated it." }
+        explanation:
+          de: "Es geht darum, wer mitentscheidet: eine Frage, die schon in Berlin 1884 gestellt wurde."
+          en: "It is about who takes part in the decision: a question that was already asked in Berlin in 1884."
+      - type: ordering
+        id: erinnern-reihenfolge
+        text:
+          de: "Bringe die Ereignisse in die richtige Reihenfolge, das früheste zuerst."
+          en: "Put the events in the right order, the earliest first."
+        items:
+          - { de: "Das Reich verliert seine Kolonien", en: "The empire loses its colonies" }
+          - {
+              de: "Die Bundesregierung erkennt den Völkermord an",
+              en: "The federal government recognises the genocide",
+            }
+          - {
+              de: "Der Bundespräsident bittet in Songea um Verzeihung",
+              en: "The federal president asks for forgiveness in Songea",
+            }
+          - {
+              de: "Der Bundespräsident spricht in Windhuk von einer Entschuldigung an das namibische Volk",
+              en: "The federal president speaks in Windhoek of an apology to the Namibian people",
+            }
+        explanation:
+          de: "1919, 2021, 2023 und 2024."
+          en: "1919, 2021, 2023 and 2024."
+      - type: single-choice
+        id: urteilsart
+        text:
+          de: "Welche Art Aussage ist: „Die deutsche Kolonialherrschaft war Unrecht, weil die Menschen nicht mitentscheiden durften.“"
+          en: "What kind of statement is: “German colonial rule was unjust because the people were not allowed to take part in the decision.”"
+        options:
+          - text:
+              {
+                de: "Ein Werturteil, das ich mit Quellen begründen muss",
+                en: "A value judgement that I have to back with sources",
+              }
+            correct: true
+            info:
+              {
+                de: "Es sagt, was richtig oder falsch war, und braucht Belege.",
+                en: "It says what was right or wrong and needs evidence.",
+              }
+          - text:
+              {
+                de: "Eine Tatsache, die man in jeder Quelle gleich nachlesen kann",
+                en: "A fact that can be read the same way in every source",
+              }
+            correct: false
+            info: { de: "„Unrecht“ ist ein Urteil, keine Messung.", en: "“Unjust” is a judgement, not a measurement." }
+          - text:
+              {
+                de: "Eine Meinung, die jede Seite gleich gut belegen kann",
+                en: "An opinion that every side can back equally well",
+              }
+            correct: false
+            info:
+              {
+                de: "Ein Urteil gewichtet Belege und nennt die Sicht.",
+                en: "A judgement weighs evidence and names the view.",
+              }
+        explanation:
+          de: "In Geschichte begründest du dein Urteil mit Quellen und sagst, aus welcher Sicht."
+          en: "In history you back your judgement with sources and say from whose view."

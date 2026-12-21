@@ -5,7 +5,7 @@ description: Use for any content work in this app - researching, writing, extend
 
 # Content guide of this app
 
-Explainer "Imperialismus: Europa teilt die Welt" (Epic Geschichte lernapps/apps#546, Issue #518). Strand `geschichte/weltkrieg-weimar`. Built so far: Kapitel 1 `wettlauf`. Kapitel 2 „Deutsche Kolonien“ (competency `deutsche-kolonien`) folgt als Inkrement.
+Explainer "Imperialismus: Europa teilt die Welt" (Epic Geschichte lernapps/apps#546, Issue #518). Strand `geschichte/weltkrieg-weimar`. Built: Kapitel 1 `wettlauf` (Branch `work`, PR #1) und Kapitel 2 `deutsche-kolonien` (Branch `increment/9-10`).
 
 ## Curriculum
 
@@ -18,6 +18,8 @@ Kapitel `wettlauf` (`src/wettlauf/`):
 - `aufteilung-afrikas` „Ich kann beschreiben, wie europäische Staaten um 1900 Afrika unter sich aufteilten“: `berliner-konferenz.yaml` (wer-fehlte, beschluesse, aethiopien, karikatur-fehlt, reihenfolge) und `afrika-karte.yaml` (unabhaengig, groesste, land-macht, lineal, grenzen-aendern).
 - `leben-in-den-kolonien` „Ich kann an einem Beispiel beschreiben, was die Kolonialherrschaft bedeutete“: `leben-unter-herrschaft.yaml` (geiseln, sicht, kongo-reihenfolge, kritik) und `heute.yaml` (spur-ursache, belege, urteilsart, heute-folgen).
 - `recap.yaml`: Sammel-Wiederholung für `industrialisierung-deutschland` und `liberalismus-und-nationalismus`.
+
+Kapitel `deutsche-kolonien` (`src/deutsche-kolonien/`, Kompetenz `deutsche-kolonien`, alle fünf Seiten): `recap.yaml` (Reichsgründung 1871), `kolonien-karte.yaml` (Karte `dk-gebiete`/`dk-orte`, Bismarck 1884 und Schutzbrief 1885; schutzbrief, erwerb, schutzgebiet, kolonie-staat, erwerb-reihenfolge), `herero-nama.yaml` (Völkermord: Stimmen zuerst, dann Trotha als Täterquelle; ursachen, trotha, sicht, kariko-kritik, krieg-reihenfolge), `widerstand.yaml` (Witbooi 1892 niederländisch mit eigener Übersetzung, Maji-Maji ohne Beteiligten-Wortlaut; witbooi-schutz, maji-ursachen, luecke, widerstand-reihenfolge), `erinnerung.yaml` (Steinmeier 2023/2024, Gemeinsame Erklärung 2021 ohne Zitat, Urteil; belege, kritik-erklaerung, erinnern-reihenfolge, urteilsart). Regeln des Epics für Völkermord: Opfer zuerst, keine Gewaltbilder, Täter-Sprache in Anführungszeichen und erklärt, Zahlen als Schätzung mit Spanne, kein Rollenspiel, Hinweis am Seitenanfang.
 
 ## Content structure
 
@@ -44,7 +46,7 @@ Du-Form, einfache Sprache. „Kolonisierte“ (Menschen in einer Kolonie), „Ko
 
 ## Sources
 
-Casement-Bericht 1904 (Project Gutenberg 50573, gemeinfrei, im Volltext geprüft: Wortwechsel mit dem Wachposten, Chamberlain-Zitat der Kongo-Regierung). Ferry 1885, Rhodes 1895, Bülow 1897, Salisbury 1890, Menelik II. 1891: Wortlaut aus der Überlieferung, eigene Übersetzung, in `source` benannt; **Menelik und Salisbury sind nicht am Original geprüft**. Naoroji 1901 nur nacherzählt. Fakten: Berliner Konferenz 15.11.1884–26.2.1885, 14 Teilnehmerstaaten; Adwa 1896; Benin 1897, Rückgabe der Besitzrechte 2022. Opferzahlen im Kongo werden nicht genannt, nur „strittig, mehrere Millionen“.
+Casement-Bericht 1904 (Project Gutenberg 50573, gemeinfrei, im Volltext geprüft: Wortwechsel mit dem Wachposten, Chamberlain-Zitat der Kongo-Regierung). Ferry 1885, Rhodes 1895, Bülow 1897, Salisbury 1890, Menelik II. 1891: Wortlaut aus der Überlieferung, eigene Übersetzung, in `source` benannt; **Menelik und Salisbury sind nicht am Original geprüft**. Naoroji 1901 nur nacherzählt. Wortlaute Kapitel 2 aus `texte.yaml` der Bilder-Session (am Volltext geprüft; Kariko-Textfassung nicht am Faksimile). Fakten ohne eigenen Wortlaut (Opferzahlen Herero/Nama, Maji-Maji 100.000–300.000, Gemeinsame Erklärung 2021) aus Fachliteratur, nicht am Volltext geprüft. Fakten: Berliner Konferenz 15.11.1884–26.2.1885, 14 Teilnehmerstaaten; Adwa 1896; Benin 1897, Rückgabe der Besitzrechte 2022. Opferzahlen im Kongo werden nicht genannt, nur „strittig, mehrere Millionen“.
 
 ## Adding a chapter or round
 

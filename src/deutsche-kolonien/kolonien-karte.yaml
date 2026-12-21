@@ -19,12 +19,16 @@ blocks:
             Nach dieser Seite kannst du zeigen, welche Kolonien das Deutsche Reich hatte, und beschreiben, wie es sie erwarb. Du kennst schon aus dem Kapitel davor, dass Staaten Afrika und andere Gebiete aufteilten. Jetzt geht es um das Deutsche Reich.
 
             Die Staaten nannten die Kolonien des Reichs „**Schutzgebiete**“. Das Wort ist Sprache der Kolonialherren. Es sollte die Herrschaft wie Schutz aussehen lassen. Wir benutzen es nur in Anführungszeichen.
+
+            **Hinweis:** Dieses Kapitel behandelt Gewalt, Krieg und einen Völkermord. Die Menschen, die davon betroffen waren, kommen zuerst zu Wort.
           en: |
             **Key question of the chapter: What did German colonial rule mean for the people there, and how do we deal with it today?**
 
             After this page you can show which colonies the German Empire had, and describe how it acquired them. From the chapter before you know that states divided up Africa and other areas. Now it is about the German Empire.
 
             The empire called its colonies “**protectorates**” (“Schutzgebiete”). The word is the language of the colonial rulers. It was meant to make rule look like protection. We use it only in quotation marks.
+
+            **Note:** This chapter deals with violence, war and a genocide. The people affected speak first.
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
@@ -105,6 +109,70 @@ blocks:
             Chancellor Bismarck first did not want colonies. Merchants pressed him. The Bremen merchant Adolf Lüderitz bought land on the coast in the southwest of Africa in 1883. In 1884 the empire put his area under its rule. Then followed Togo and Cameroon (1884) and German East Africa (1885), there through the society of Carl Peters. In 1898 the empire leased Kiautschou in China, and in 1899 islands in the Pacific were added. In 1919 the empire lost all its colonies in the Treaty of Versailles.
 
             Treaties with African leaders were often unclear. Many did not understand that they were giving up land for ever. The people were not asked when the areas were divided up.
+      - type: quote
+        text:
+          de: "Und das bejahe ich, allerdings mit weniger Sicherheit vom Standpunkte der Zweckmäßigkeit – ich kann nicht voraussehen, was daraus wird – aber mit unbedingter Sicherheit vom Standpunkte der staatlichen Pflicht."
+          en: "And I say yes to that, though with less certainty from the point of view of expediency – I cannot foresee what will come of it – but with absolute certainty from the point of view of the duty of the state."
+        origin:
+          author: Otto von Bismarck
+          work:
+            {
+              de: "Rede im Reichstag, auf die Frage, ob das Reich seinen Kaufleuten in Übersee Reichsschutz gewähren soll",
+              en: "Speech in the Reichstag, on whether the empire should grant its merchants overseas the protection of the empire",
+            }
+          year: 1884
+        source:
+          {
+            de: "Reichstag, 26. Juni 1884; Abdruck: Germanhistorydocs (GHDI), nach Bismarck, Werke in Auswahl, Bd. 7; Satzmitte gekürzt; englisch eigene Übersetzung",
+            en: "Reichstag, 26 June 1884; reprint: Germanhistorydocs (GHDI), after Bismarck, Werke in Auswahl, vol. 7; middle of sentence shortened; English own translation",
+          }
+        licence: gemeinfrei
+      - type: quote
+        text:
+          de: "Wir haben diese Oberhoheit angenommen und die betr. Gebiete […] unter Unseren Kaiserlichen Schutz gestellt."
+          en: "We have accepted this sovereignty and have placed the areas concerned […] under Our Imperial protection."
+        origin:
+          author: Wilhelm I.
+          work:
+            {
+              de: "Schutzbrief für die Gesellschaft für deutsche Kolonisation (Carl Peters), Ostafrika",
+              en: "Letter of protection for the Society for German Colonisation (Carl Peters), East Africa",
+            }
+          year: 1885
+        source:
+          {
+            de: "27. Februar 1885, gegengezeichnet von Bismarck; Abdruck: GHDI; Satz gekürzt; englisch eigene Übersetzung",
+            en: "27 February 1885, countersigned by Bismarck; reprint: GHDI; sentence shortened; English own translation",
+          }
+        licence: gemeinfrei
+      - type: table
+        caption:
+          {
+            de: "Quellenkärtchen zu Schutzbrief und Rede",
+            en: "Source card for the letter of protection and the speech",
+          }
+        header:
+          - { de: Frage, en: Question }
+          - { de: Antwort, en: Answer }
+        rowHeaders: true
+        rows:
+          - - { de: "Wer, wann?", en: "Who, when?" }
+            - {
+                de: "Bismarck 1884 (Rede), Kaiser Wilhelm I. 1885 (Urkunde)",
+                en: "Bismarck 1884 (speech), Emperor Wilhelm I 1885 (document)",
+              }
+          - - { de: "Für wen?", en: "For whom?" }
+            - { de: "Für die Abgeordneten und die Handelsgesellschaft", en: "For the deputies and the trading company" }
+          - - { de: "Wer fehlt?", en: "Who is missing?" }
+            - {
+                de: "Die Menschen vor Ort: Ihre Sicht kommt in beiden Texten nicht vor.",
+                en: "The people on the spot: their view appears in neither text.",
+              }
+          - - { de: "Absichtlich oder zufällig überliefert?", en: "Unintentional or intentional?" }
+            - {
+                de: "Absichtlich: Beide Texte sollten Herrschaft begründen.",
+                en: "Intentional: both texts were meant to justify rule.",
+              }
   - type: section
     id: uebung
     title: { de: Übung, en: Practice }
@@ -224,3 +292,45 @@ blocks:
         explanation:
           de: "1884, 1885, 1898 und 1919."
           en: "1884, 1885, 1898 and 1919."
+      - type: single-choice
+        id: schutzbrief
+        text:
+          de: "Was zeigt der Schutzbrief von 1885 über das Verfahren, mit dem Ostafrika zur Kolonie wurde?"
+          en: "What does the letter of protection of 1885 show about the way East Africa became a colony?"
+        options:
+          - text:
+              {
+                de: "Eine Handelsgesellschaft schloss Verträge, danach stellte der Kaiser die Gebiete unter seine Herrschaft",
+                en: "A trading company made treaties, then the emperor placed the areas under his rule",
+              }
+            correct: true
+            info:
+              {
+                de: "Die Gesellschaft handelte zuerst, der Staat folgte.",
+                en: "The company acted first, the state followed.",
+              }
+          - text:
+              {
+                de: "Das Heer besetzte das Land, danach schloss der Kaiser Verträge mit den Herrschern",
+                en: "The army occupied the land, then the emperor made treaties with the rulers",
+              }
+            correct: false
+            info:
+              {
+                de: "Hier standen Verträge einer Gesellschaft am Anfang.",
+                en: "Here treaties of a company came first.",
+              }
+          - text:
+              {
+                de: "Die Herrscher baten den Kaiser in Berlin um Schutz vor anderen Mächten",
+                en: "The rulers asked the emperor in Berlin for protection from other powers",
+              }
+            correct: false
+            info:
+              {
+                de: "Im Text bittet die Gesellschaft, nicht die Herrscher.",
+                en: "In the text the company asks, not the rulers.",
+              }
+        explanation:
+          de: "Die Quelle zeigt die Sicht der Gesellschaft und des Kaisers. Die Herrscher in Ostafrika sprechen in ihr nicht selbst."
+          en: "The source shows the view of the company and of the emperor. The rulers in East Africa do not speak for themselves in it."
