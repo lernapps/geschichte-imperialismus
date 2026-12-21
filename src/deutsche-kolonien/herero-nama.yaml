@@ -135,6 +135,21 @@ blocks:
                 de: "Britische Regierung, im Ersten Weltkrieg, mit eigener Absicht.",
                 en: "British government, in the First World War, with its own purpose.",
               }
+      - type: figure
+        image: images/otjunda-1896-witbooi-leutwein-maharero.jpg
+        alt:
+          de: "Schwarz-weißes Foto von drei stehenden Männern in Hüten vor einem Wagenrad und einem kahlen Baum; der mittlere trägt eine Uniform."
+          en: "Black-and-white photo of three standing men in hats in front of a wagon wheel and a bare tree; the man in the middle wears a uniform."
+        caption:
+          de: "1896: Hendrik Witbooi (links), Gouverneur Leutwein (Mitte) und Samuel Maharero (rechts). Das Foto stammt aus Leutweins Buch von 1908, einem Buch der Kolonialherren. Damals kämpften Witbooi und Maharero noch an der Seite der Deutschen gegen andere Gruppen. Acht Jahre später führten beide Aufstände gegen die deutsche Herrschaft."
+          en: "1896: Hendrik Witbooi (left), Governor Leutwein (centre) and Samuel Maharero (right). The photo comes from Leutwein's book of 1908, a book of the colonial rulers. At that time Witbooi and Maharero still fought on the side of the Germans against other groups. Eight years later both led uprisings against German rule."
+        source:
+          {
+            de: "Theodor Leutwein, Elf Jahre Gouverneur in Deutsch-Südwestafrika, 1908, S. 113 (archive.org)",
+            en: "Theodor Leutwein, Elf Jahre Gouverneur in Deutsch-Südwestafrika, 1908, S. 113 (archive.org)",
+          }
+        author: "Fotograf unbekannt, 1896"
+        licence: gemeinfrei
   - type: section
     id: taeter
     title:

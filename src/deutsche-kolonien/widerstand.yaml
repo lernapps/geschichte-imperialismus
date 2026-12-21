@@ -55,6 +55,21 @@ blocks:
         nojs:
           de: "Zeitstrahl der Neuzeit. Hervorgehoben sind die deutschen Kolonien von 1884 bis 1919. Davor: Reichsgründung 1871 und Wettlauf um die Welt ab 1880. Im Abschnitt: 1904 Krieg gegen Herero und Nama, 1905 Maji-Maji-Aufstand."
           en: "Timeline of modern times. Highlighted are the German colonies from 1884 to 1919. Before: the German Empire in 1871 and the race for the world from 1880. Inside: 1904 war against the Herero and Nama, 1905 Maji Maji uprising."
+      - type: figure
+        image: images/witbooi-portrait-leutwein-1908.jpg
+        alt:
+          de: "Schwarz-weißes Foto eines älteren Mannes mit hellem Hut und dunkler Jacke, der im Freien steht und sich auf ein Gewehr stützt."
+          en: "Black-and-white photo of an older man in a light hat and dark jacket standing outdoors, resting his hand on a rifle."
+        caption:
+          de: "Hendrik Witbooi (1829–1905), Kaptein der Witbooi-Nama, der sich lange gegen die deutsche Herrschaft wehrte. Das Foto stammt aus Leutweins Buch von 1908, einem Buch der Kolonialherren."
+          en: "Hendrik Witbooi (1829–1905), captain of the Witbooi Nama, who resisted German rule for many years. The photo comes from Leutwein's book of 1908, a book of the colonial rulers."
+        source:
+          {
+            de: "Theodor Leutwein, Elf Jahre Gouverneur in Deutsch-Südwestafrika, 1908, Bildtafel (archive.org)",
+            en: "Theodor Leutwein, Elf Jahre Gouverneur in Deutsch-Südwestafrika, 1908, Bildtafel (archive.org)",
+          }
+        author: "Fotograf unbekannt, vor 1905"
+        licence: gemeinfrei
       - type: quote
         text:
           de: "„… want hy staat onder, en al wat onderstaan, is maar een onderdaan, van dien, die hem bescherm […] en deze Afrika is een land van ons rooi hoofden.“ Unsere Übersetzung: „… denn wer darunter steht, ist nur ein Untertan dessen, der ihn beschützt […] und dieses Afrika ist ein Land von uns roten Häuptlingen.“"

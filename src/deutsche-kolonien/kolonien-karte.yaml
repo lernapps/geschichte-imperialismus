@@ -173,6 +173,21 @@ blocks:
                 de: "Absichtlich: Beide Texte sollten Herrschaft begründen.",
                 en: "Intentional: both texts were meant to justify rule.",
               }
+      - type: figure
+        image: images/afrika-karte-1914-friederichsen.jpg
+        alt:
+          de: "Farbige Landkarte von Afrika und Südeuropa mit Staatsgrenzen und roten Schiffslinien; unten links ein Dampfschiff auf stürmischer See."
+          en: "Colour map of Africa and southern Europe with state borders and red shipping lines; at the bottom left a steamship on rough seas."
+        caption:
+          de: "Afrika aus deutscher Sicht, 1914: eine Wandkarte mit Schiffslinien zwischen Hamburg und den Kolonien. Sie ist eine Quelle für die Sicht von Handel und Schifffahrt des Kaiserreichs. Von den Menschen vor Ort ist darauf nichts zu sehen."
+          en: "Africa from a German point of view, 1914: a wall map with shipping lines between Hamburg and the colonies. It is a source for the view of trade and shipping of the empire. The people living there do not appear on it."
+        source:
+          {
+            de: "https://www.loc.gov/item/2021668660/ (Library of Congress, keine bekannten Rechte)",
+            en: "https://www.loc.gov/item/2021668660/ (Library of Congress, keine bekannten Rechte)",
+          }
+        author: "Wagner & Debes, Leipzig, für L. Friederichsen & Co., Hamburg, 1914"
+        licence: gemeinfrei
   - type: section
     id: uebung
     title: { de: Übung, en: Practice }
