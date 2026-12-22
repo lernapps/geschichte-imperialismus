@@ -20,3 +20,35 @@ sources:
     url: "https://www.gutenberg.org/ebooks/50573"
   - title: { de: "Natural Earth: Karten (gemeinfrei)", en: "Natural Earth: maps (public domain)" }
     url: "https://www.naturalearthdata.com/"
+scope:
+  text:
+    de: |
+      Die App handelt vom Imperialismus, vor allem von etwa 1880 bis 1914: was Kolonien und Imperialismus sind, warum
+      europäische Staaten Kolonien wollten, wie sie vor allem Afrika aufteilten, was die Herrschaft für die Menschen
+      dort bedeutete, wie sie sich wehrten und was davon bis heute wirkt. Gewicht liegt darauf, Gründe und Folgen zu
+      erklären, Quellen nach ihrer Sicht zu befragen und ein Urteil zu begründen.
+    en: |
+      The app is about imperialism, above all from about 1880 to 1914: what colonies and imperialism are, why
+      European states wanted colonies, how they divided up above all Africa, what this rule meant for the people
+      there, how they resisted and what still has an effect today. The weight lies on explaining reasons and
+      consequences, asking sources about their point of view and giving reasons for a judgement.
+  out:
+    - {
+        de: "Frühere Kolonisation, etwa die Eroberung Amerikas, außer als kurzer Vergleich",
+        en: "Earlier colonisation, such as the conquest of America, beyond a brief comparison",
+      }
+    - { de: "Der transatlantische Sklavenhandel", en: "The transatlantic slave trade" }
+    - {
+        de: "Die Kolonialherrschaft in Asien im Einzelnen, etwa China mit Opiumkriegen und Boxerkrieg",
+        en: "Colonial rule in Asia in detail, for example China with the Opium Wars and the Boxer War",
+      }
+    - { de: "Der Imperialismus der USA, Japans und Russlands", en: "The imperialism of the USA, Japan and Russia" }
+    - {
+        de: "Krisen und Kriege zwischen den Kolonialmächten, etwa die Faschoda-Krise, die Marokkokrisen oder der Burenkrieg",
+        en: "Crises and wars between the colonial powers, such as the Fashoda crisis, the Moroccan crises or the Boer War",
+      }
+    - { de: "Ursachen und Verlauf des Ersten Weltkriegs", en: "Causes and course of the First World War" }
+    - {
+        de: "Die Unabhängigkeitsbewegungen und die Entkolonialisierung im 20. Jahrhundert, außer dem Beschluss zu den Grenzen von 1964",
+        en: "The independence movements and decolonisation in the 20th century, apart from the 1964 decision on borders",
+      }
