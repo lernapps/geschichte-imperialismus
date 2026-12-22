@@ -14,21 +14,21 @@ blocks:
       - type: text
         text:
           de: |
-            **Was bedeutete die Kolonialherrschaft für die Menschen?** Nach dieser Seite kannst du das an einem Beispiel beschreiben. **Kolonisierte** nennen wir die Menschen, die in einer Kolonie unter fremder Herrschaft lebten.
+            **Was bedeutete die Kolonialherrschaft für die Menschen?** Nach dieser Seite kannst du das am Beispiel Kongo beschreiben. **Kolonisierte** nennen wir die Menschen, die in einer Kolonie unter fremder Herrschaft lebten.
 
-            **Das Beispiel Kongo.** Ab 1885 hieß das Land „Kongo-Freistaat“. Der Name klingt frei, doch das Land gehörte dem belgischen König Leopold II. persönlich. Erst 1908 übernahm es der belgische Staat. Firmen verdienten dort an Kautschuk, aus dem man zum Beispiel Reifen machte.
+            Ab 1885 hieß der Kongo „Kongo-Freistaat“. Der Name klingt frei, doch das Land gehörte dem belgischen König Leopold II. persönlich. Erst 1908 übernahm es der belgische Staat. Firmen verdienten dort an Kautschuk, aus dem man zum Beispiel Reifen machte.
 
-            **Zwang zum Sammeln.** Weil die Firmen am Kautschuk verdienten, verlangten sie und die Beamten von jedem Dorf eine bestimmte Menge. Wer sie nicht lieferte, wurde bestraft oder verlor Angehörige als **Geiseln** (Gefangene, mit denen man Druck macht).
+            **Zwang zum Sammeln.** Deshalb verlangten sie und die Beamten von jedem Dorf eine bestimmte Menge. Wer sie nicht lieferte, wurde bestraft oder verlor Angehörige als **Geiseln** (Gefangene, mit denen man Druck macht).
 
-            1903 reiste der britische Konsul (ein Vertreter seines Staates im Ausland) Roger Casement durch den Kongo. Er sprach mit einem Wachposten einer Kautschukfirma, der selbst Kongolese war. Die Antworten kennen wir nur aus Casements Bericht von 1904:
+            1903 reiste der britische Konsul (ein Vertreter seines Staates im Ausland) Roger Casement durch den Kongo. Er sprach mit einem Wachposten einer Kautschukfirma, der selbst Kongolese war. Seine Antworten kennen wir nur aus Casements Bericht:
           en: |
-            **What did colonial rule mean for the people?** After this page you can describe it with one example. **The colonised** is the name for the people who lived in a colony under foreign rule.
+            **What did colonial rule mean for the people?** After this page you can describe it with the example of the Congo. **The colonised** is the name for the people who lived in a colony under foreign rule.
 
-            **The example of the Congo.** From 1885 the country was called the “Congo Free State”. The name sounds free, but the land belonged personally to the Belgian king Leopold II. Only in 1908 did the Belgian state take it over. Companies there made money from rubber, which was used for tyres, for example.
+            From 1885 the Congo was called the “Congo Free State”. The name sounds free, but the land belonged personally to the Belgian king Leopold II. Only in 1908 did the Belgian state take it over. Companies there made money from rubber, which was used for tyres, for example.
 
-            **Forced to collect.** Because the companies made money from rubber, they and the officials demanded a set quantity from each village. Whoever did not deliver it was punished or lost relatives as **hostages** (prisoners used to apply pressure).
+            **Forced to collect.** So they and the officials demanded a set quantity from each village. Whoever did not deliver it was punished or lost relatives as **hostages** (prisoners used to apply pressure).
 
-            In 1903 the British consul (a representative of his state abroad) Roger Casement travelled through the Congo. He talked to a guard of a rubber company, who was Congolese himself. We know the answers only from Casement's report of 1904:
+            In 1903 the British consul (a representative of his state abroad) Roger Casement travelled through the Congo. He talked to a guard of a rubber company, who was Congolese himself. We know his answers only from Casement's report:
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
@@ -114,15 +114,14 @@ blocks:
     id: erklaerung
     title: { de: "Was das für die Menschen hieß", en: "What it meant for the people" }
     blocks:
-      # reading-text
       - type: text
         text:
           de: |
-            **Vorsicht, brutal:** Casement berichtet auch von Menschen, denen Soldaten die Hand abgehauen hatten. Auch ein Junge, der Gewalt überlebt hatte, erzählte ihm davon: Er habe sich nicht gerührt, weil er Angst hatte, getötet zu werden. Heute sind sich Historikerinnen und Historiker einig, dass es sehr viel Gewalt gab. Wie viele Menschen starben, ist aber **strittig**. Die Schätzungen reichen von etwa einer bis zu über zehn Millionen Toten.
+            **Vorsicht, brutal:** Casement berichtet auch von Menschen, denen Soldaten die Hand abgehauen hatten. Ein Junge, der Gewalt überlebt hatte, erzählte ihm: Er habe sich nicht gerührt, weil er Angst hatte, getötet zu werden. Historikerinnen und Historiker sind sich einig, dass es sehr viel Gewalt gab. Wie viele Menschen starben, ist aber **strittig**. Die Schätzungen reichen von etwa einer bis zu über zehn Millionen Toten.
 
-            **Auch anderswo** litten die Menschen unter **Zwangsarbeit** und Steuern. Die Kolonialmächte wollten, dass die Menschen für sie arbeiteten. Der britische Kolonialminister Joseph Chamberlain begründete das 1901 so, als sei es zum Besten der Menschen. Im englischen Original steht „natives“, ein Wort der Kolonialmächte (der Staaten mit Kolonien), das heute abwertend klingt:
+            **Auch anderswo** litten die Menschen unter **Zwangsarbeit** und Steuern. Die Kolonialmächte wollten, dass die Menschen für sie arbeiteten. Der britische Kolonialminister Joseph Chamberlain begründete das 1901 so, als sei es zum Besten der Menschen. Das Original nennt die Menschen „natives“, ein heute abwertendes Wort:
           en: |
-            **Warning, brutal:** Casement also reports on people whose hands had been cut off by soldiers. A boy who had survived violence also told him about it: he had not moved because he was afraid of being killed. Today historians agree that there was a great deal of violence. But how many people died is **disputed**. The estimates run from about one to over ten million dead.
+            **Warning, brutal:** Casement also reports on people whose hands had been cut off by soldiers. A boy who had survived violence told him: he had not moved because he was afraid of being killed. Historians agree that there was a great deal of violence. But how many people died is **disputed**. The estimates run from about one to over ten million dead.
 
             **Elsewhere too** people suffered from **forced labour** and taxes. The colonial powers wanted the people to work for them. In 1901 the British colonial secretary Joseph Chamberlain justified this as if it were good for the people:
       - type: definition
@@ -150,11 +149,11 @@ blocks:
           de: |
             **Die Steuer als Zwang.** Manche Steuern konnten die Menschen nur mit Geld bezahlen. Um dieses Geld zu bekommen, mussten sie für Firmen arbeiten.
 
-            **Widerstand.** Viele Menschen wollten die fremde Herrschaft nicht hinnehmen. In Deutsch-Ostafrika, einer Kolonie des Deutschen Reichs, kämpften sie zwischen 1905 und 1907 gegen die deutsche Herrschaft: im Maji-Maji-Krieg. Äthiopien hatte schon 1896 die Truppen Italiens besiegt und wurde damals keine Kolonie.
+            **Widerstand.** Viele wollten die fremde Herrschaft nicht hinnehmen. In Deutsch-Ostafrika, einer Kolonie des Deutschen Reichs, kämpften sie zwischen 1905 und 1907 gegen die deutsche Herrschaft: im Maji-Maji-Krieg. Äthiopien hatte schon 1896 die Truppen Italiens besiegt und wurde damals keine Kolonie.
           en: |
             **Tax as a means of force.** People could pay some taxes only in money. To get this money, they had to work for companies.
 
-            **Resistance.** Many people would not accept foreign rule. In German East Africa, a colony of the German Empire, they fought against German rule between 1905 and 1907: in the Maji Maji war. Ethiopia had already defeated Italy's troops in 1896 and did not become a colony then.
+            **Resistance.** Many would not accept foreign rule. In German East Africa, a colony of the German Empire, they fought against German rule between 1905 and 1907: in the Maji Maji war. Ethiopia had already defeated Italy's troops in 1896 and did not become a colony then.
       - type: matching
         id: sicht
         text:
@@ -193,8 +192,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: Die Regierung des Kongo-Freistaats bestritt Teile von Casements Bericht. Viele Angaben sind aber durch andere Quellen belegt. Woher wissen wir, was der Wachposten sagte, und warum wurde es aufgeschrieben? Das zeigt das Quellenkärtchen.
-          en: The government of the Congo Free State denied parts of Casement's report. But many details are backed by other sources. How do we know what the guard said, and why was it written down? The source card shows it.
+          de: Die Regierung des Kongo-Freistaats bestritt Teile von Casements Bericht. Viele Angaben sind aber durch andere Quellen belegt. Woher wissen wir, was der Wachposten sagte, und warum wurde es aufgeschrieben?
+          en: The government of the Congo Free State denied parts of Casement's report. But many details are backed by other sources. How do we know what the guard said, and why was it written down?
       - type: table
         caption:
           {

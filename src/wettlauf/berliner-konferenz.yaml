@@ -17,14 +17,10 @@ blocks:
             Europäische Staaten wollten Kolonien, und sie waren dabei Rivalen. Deshalb brauchten sie Regeln für ihren Wettstreit um Afrika. Darum ging es bei einem Treffen im Winter 1884/85. Nach dieser Seite kannst du erklären, wie Europa Afrika aufteilte und wer dabei nicht gefragt wurde.
 
             Der deutsche Reichskanzler (Chef der Regierung) Otto von Bismarck leitete in Berlin eine Konferenz. Deutschland und Frankreich hatten dazu eingeladen. 14 Staaten nahmen teil: europäische Staaten, das Osmanische Reich (um die heutige Türkei) und die USA. Die Berliner Konferenz tagte vom 15. November 1884 bis zum 26. Februar 1885.
-
-            Wer saß in Berlin am Tisch? Sieh dir dazu den Stich (ein gedrucktes Bild) aus dieser Zeit an.
           en: |
             European states wanted colonies, and they were rivals. So they needed rules for their competition for Africa. A meeting in the winter of 1884/85 dealt with this. After this page you can explain how Europe divided Africa and who was not asked.
 
             The German chancellor (head of government) Otto von Bismarck led a conference in Berlin. Germany and France had issued the invitations. 14 states took part: European states, the Ottoman Empire (around today's Turkey) and the USA. The Berlin Conference met from 15 November 1884 to 26 February 1885.
-
-            Who sat at the table in Berlin? Look at the engraving (a printed picture) from that time.
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
@@ -191,7 +187,6 @@ blocks:
             en: "own translation of the English tradition; wording not checked against the original",
           }
         licence: gemeinfrei
-      # reading-text
       - type: text
         text:
           de: |

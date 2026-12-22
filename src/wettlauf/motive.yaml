@@ -14,7 +14,7 @@ blocks:
       - type: text
         text:
           de: |
-            Du weißt jetzt, wer welche Kolonien hatte. Aber **warum** wollten Staaten Kolonien? Nach dieser Seite kannst du Motive (Beweggründe) für den **Imperialismus** nennen und an Quellen belegen. Imperialismus ist das Streben eines Staates, seine Macht über andere Länder auszudehnen.
+            Doch **warum** wollten Staaten Kolonien? Nach dieser Seite kannst du Motive (Beweggründe) für den **Imperialismus** nennen und an Quellen belegen. Imperialismus ist das Streben eines Staates, seine Macht über andere Länder auszudehnen.
 
             Drei Politiker begründeten selbst, warum ihr Land Kolonien brauche. Weil sie andere überzeugen wollten, sind ihre Worte eine Quelle für ihre Sicht, nicht für die Wahrheit.
 
@@ -22,7 +22,7 @@ blocks:
 
             **Worte aus den Zitaten:** Ferry nennt die Kolonialpolitik „Tochter der Industriepolitik“. Er meint: Sie folgt aus der Politik für die Fabriken. Der Brite Cecil Rhodes meint mit dem „Reich“ das britische Empire, das Weltreich seines Landes. „Brotfrage“ heißt: Es geht darum, ob die Menschen genug zum Leben haben. Der Deutsche Bernhard von Bülow verlangt einen „Platz an der Sonne“, also auch Kolonien. Dabei will er niemanden „in den Schatten stellen“, das heißt verdrängen.
           en: |
-            Now you know who had which colonies. But **why** did states want colonies? After this page you can name motives (reasons for acting) for **imperialism** and back them with sources. Imperialism is a state's drive to extend its power over other countries.
+            But **why** did states want colonies? After this page you can name motives (reasons for acting) for **imperialism** and back them with sources. Imperialism is a state's drive to extend its power over other countries.
 
             Three politicians said themselves why their country needed colonies. They wanted to convince others. So their words are a source for their view, not for the truth.
 
@@ -106,8 +106,8 @@ blocks:
         licence: gemeinfrei
       - type: text
         text:
-          de: Wer sprach wann zu wem, und was wollte er erreichen? Das zeigt das Quellenkärtchen.
-          en: Who spoke when to whom, and what did he want to achieve? The source card shows it.
+          de: Wer sprach wann zu wem, und was wollte er erreichen?
+          en: Who spoke when to whom, and what did he want to achieve?
       - type: table
         caption: { de: "Quellenkärtchen zu den drei Zitaten", en: "Source card for the three quotations" }
         header:
@@ -139,7 +139,7 @@ blocks:
           de: |
             Historikerinnen und Historiker lesen aus solchen und anderen Stimmen vier Motive heraus.
 
-            **Wirtschaft:** Fabriken brauchten Rohstoffe wie Kautschuk. Außerdem brauchten sie Märkte, auf denen sie ihre Waren verkaufen konnten. Rhodes hoffte, so auch Arbeitslosigkeit und Bürgerkrieg zu verhindern.
+            **Wirtschaft:** Fabriken brauchten Rohstoffe wie Kautschuk. Außerdem brauchten sie Märkte für ihre Waren. Rhodes hoffte, so auch Arbeitslosigkeit und Bürgerkrieg zu verhindern.
 
             **Macht und Prestige (Ansehen):** Wer Kolonien besaß, galt als starker Staat. Deshalb wollte kein Rivale zurückstehen.
 
@@ -149,7 +149,7 @@ blocks:
           en: |
             Historians read four motives from these and other voices.
 
-            **Economy:** factories needed raw materials such as rubber. They also needed markets where they could sell their goods. Rhodes hoped that this would also prevent unemployment and civil war.
+            **Economy:** factories needed raw materials such as rubber. They also needed markets for their goods. Rhodes hoped that this would also prevent unemployment and civil war.
 
             **Power and prestige (standing):** a state with colonies was seen as strong. So no rival wanted to fall behind.
 
@@ -161,7 +161,6 @@ blocks:
         explanation:
           de: "Die falsche Ansicht, Menschen seien wegen ihrer Herkunft oder ihres Aussehens mehr oder weniger wert. Sie hat keine wissenschaftliche Grundlage."
           en: "The false view that people are worth more or less because of their origin or looks. It has no scientific basis."
-      # reading-text
       - type: text
         text:
           de: |
