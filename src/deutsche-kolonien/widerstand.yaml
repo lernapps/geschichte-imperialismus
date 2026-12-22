@@ -152,18 +152,18 @@ blocks:
         options:
           - text:
               {
-                de: "Wer unter dem Schutz eines anderen steht, ist nur dessen Untertan",
-                en: "Whoever stands under the protection of another is only that person's subject",
-              }
-            correct: true
-            info: { de: "So sagt Witbooi es im Auszug.", en: "That is what Witbooi says in the excerpt." }
-          - text:
-              {
                 de: "Wer sich schützen lässt, verliert früher oder später sein Vieh an den Beschützer",
                 en: "Whoever lets himself be protected sooner or later loses his cattle to the protector",
               }
             correct: false
             info: { de: "Das steht nicht im Auszug.", en: "That is not in the excerpt." }
+          - text:
+              {
+                de: "Wer unter dem Schutz eines anderen steht, ist nur dessen Untertan",
+                en: "Whoever stands under the protection of another is only that person's subject",
+              }
+            correct: true
+            info: { de: "So sagt Witbooi es im Auszug.", en: "That is what Witbooi says in the excerpt." }
           - text:
               {
                 de: "Ein Oberhaupt braucht den Schutz eines Stärkeren, um selbstständig zu bleiben",
@@ -188,13 +188,13 @@ blocks:
               }
             correct: true
             info: { de: "Die Menschen mussten sie zahlen.", en: "The people had to pay them." }
+          - text: { de: "Der Verlust von Weideland an deutsche Siedler", en: "The loss of pasture to German settlers" }
+            correct: false
+            info: { de: "Das nennt die Seite nicht als Grund.", en: "The page does not name this as a reason." }
           - text: { de: "Befohlene Arbeit auf Feldern für Baumwolle", en: "Forced work on cotton fields" }
             correct: true
             info:
               { de: "Die deutsche Verwaltung befahl diese Arbeit.", en: "The German administration ordered this work." }
-          - text: { de: "Der Verlust von Weideland an deutsche Siedler", en: "The loss of pasture to German settlers" }
-            correct: false
-            info: { de: "Das nennt die Seite nicht als Grund.", en: "The page does not name this as a reason." }
           - text:
               {
                 de: "Eine Dürre, die mehrere Ernten hintereinander vernichtete",
@@ -211,17 +211,6 @@ blocks:
           de: "Du willst wissen, was die Kämpfer im Maji-Maji-Krieg selbst wollten. Welcher Fund hilft dir dabei am meisten?"
           en: "You want to know what the fighters in the Maji Maji war wanted themselves. Which find helps you most?"
         options:
-          - text:
-              {
-                de: "Die Erzählung eines früheren Kämpfers, Jahre später aufgeschrieben, die ich mit anderen vergleiche",
-                en: "The account of a former fighter, written down years later, which I compare with others",
-              }
-            correct: true
-            info:
-              {
-                de: "Hier spricht ein Beteiligter selbst. Weil Zeit vergangen ist, vergleichst du seine Worte.",
-                en: "A participant speaks here. Because time has passed, you compare the words.",
-              }
           - text:
               {
                 de: "Ein Bericht der deutschen Verwaltung aus dem Krieg, der nah am Geschehen geschrieben wurde",
@@ -243,6 +232,17 @@ blocks:
               {
                 de: "Die Rede zeigt, wie man heute erinnert. Der Redner war nicht dabei.",
                 en: "The speech shows how people remember today. The speaker was not there.",
+              }
+          - text:
+              {
+                de: "Die Erzählung eines früheren Kämpfers, Jahre später aufgeschrieben, die ich mit anderen vergleiche",
+                en: "The account of a former fighter, written down years later, which I compare with others",
+              }
+            correct: true
+            info:
+              {
+                de: "Hier spricht ein Beteiligter selbst. Weil Zeit vergangen ist, vergleichst du seine Worte.",
+                en: "A participant speaks here. Because time has passed, you compare the words.",
               }
         explanation:
           de: "Was Menschen wollten, erfährst du am besten von ihnen selbst. Liest du nur Berichte der Herrschenden, erfährst du nur deren Sicht."

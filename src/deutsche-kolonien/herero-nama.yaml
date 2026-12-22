@@ -138,28 +138,6 @@ blocks:
         options:
           - text:
               {
-                de: "Kaufleute, die Schulden mit überhöhten Zinsen eintrieben",
-                en: "Merchants who collected debts with excessive interest",
-              }
-            correct: true
-            info:
-              {
-                de: "Der Zeuge nennt den Wucher: Händler liehen Geld und forderten viel zu hohe Zinsen.",
-                en: "The witness names usury: traders lent money and demanded far too high interest.",
-              }
-          - text:
-              {
-                de: "Tötungen von Herero durch Weiße, besonders durch Händler",
-                en: "Killings of Herero by white people, especially by traders",
-              }
-            correct: true
-            info:
-              {
-                de: "Maharero schreibt, dass Weiße viele Herero getötet haben.",
-                en: "Maharero writes that white people killed many Herero.",
-              }
-          - text:
-              {
                 de: "Eine Dürre und eine Viehseuche, die die Herden vernichteten",
                 en: "A drought and a cattle plague that destroyed the herds",
               }
@@ -171,6 +149,17 @@ blocks:
               }
           - text:
               {
+                de: "Kaufleute, die Schulden mit überhöhten Zinsen eintrieben",
+                en: "Merchants who collected debts with excessive interest",
+              }
+            correct: true
+            info:
+              {
+                de: "Der Zeuge nennt den Wucher: Händler liehen Geld und forderten viel zu hohe Zinsen.",
+                en: "The witness names usury: traders lent money and demanded far too high interest.",
+              }
+          - text:
+              {
                 de: "Neue Steuern, die die Verwaltung in Windhuk einzog",
                 en: "New taxes collected by the administration in Windhoek",
               }
@@ -179,6 +168,17 @@ blocks:
               {
                 de: "Davon sprechen Maharero und der Zeuge nicht.",
                 en: "Maharero and the witness do not speak of this.",
+              }
+          - text:
+              {
+                de: "Tötungen von Herero durch Weiße, besonders durch Händler",
+                en: "Killings of Herero by white people, especially by traders",
+              }
+            correct: true
+            info:
+              {
+                de: "Maharero schreibt, dass Weiße viele Herero getötet haben.",
+                en: "Maharero writes that white people killed many Herero.",
               }
         explanation:
           de: "So erklären Herero selbst den Krieg. Die Forschung vergleicht ihre Worte mit anderen Quellen."
@@ -328,17 +328,6 @@ blocks:
         options:
           - text:
               {
-                de: "Er droht allen Herero mit Vertreibung oder Tod, auch den Frauen und Kindern",
-                en: "It threatens all Herero with expulsion or death, women and children too",
-              }
-            correct: true
-            info:
-              {
-                de: "Ein Völkermord richtet sich gegen ein ganzes Volk oder große Teile davon.",
-                en: "A genocide is aimed at a whole people or large parts of it.",
-              }
-          - text:
-              {
                 de: "Er ist der Befehl eines Generals, der die deutschen Truppen in einem Krieg führt",
                 en: "It is the order of a general who leads the German troops in a war",
               }
@@ -358,6 +347,17 @@ blocks:
               {
                 de: "Verachtung allein ist noch kein Völkermord. Entscheidend ist, was mit den Menschen geschehen soll.",
                 en: "Contempt alone is not yet genocide. What matters is what is to happen to the people.",
+              }
+          - text:
+              {
+                de: "Er droht allen Herero mit Vertreibung oder Tod, auch den Frauen und Kindern",
+                en: "It threatens all Herero with expulsion or death, women and children too",
+              }
+            correct: true
+            info:
+              {
+                de: "Ein Völkermord richtet sich gegen ein ganzes Volk oder große Teile davon.",
+                en: "A genocide is aimed at a whole people or large parts of it.",
               }
         explanation:
           de: "Ein Völkermord will ein Volk ganz oder zu großen Teilen vernichten. Trothas Befehl meinte ein ganzes Volk."

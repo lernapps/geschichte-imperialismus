@@ -130,6 +130,13 @@ blocks:
         options:
           - text:
               {
+                de: "Sie lehnen jede Entschuldigung Deutschlands grundsätzlich ab",
+                en: "They reject any apology by Germany on principle",
+              }
+            correct: false
+            info: { de: "Das steht nicht auf der Seite.", en: "That is not on the page." }
+          - text:
+              {
                 de: "Sie sehen sich bei den Verhandlungen nicht ausreichend beteiligt",
                 en: "They see themselves as not sufficiently involved in the negotiations",
               }
@@ -139,13 +146,6 @@ blocks:
                 de: "Verhandelt haben die Regierungen Deutschlands und Namibias.",
                 en: "The governments of Germany and Namibia negotiated.",
               }
-          - text:
-              {
-                de: "Sie lehnen jede Entschuldigung Deutschlands grundsätzlich ab",
-                en: "They reject any apology by Germany on principle",
-              }
-            correct: false
-            info: { de: "Das steht nicht auf der Seite.", en: "That is not on the page." }
           - text:
               {
                 de: "Sie verlangen, dass nur Namibia die Erklärung unterschreibt",
@@ -185,6 +185,14 @@ blocks:
           en: "Which evidence from the chapter supports this answer: colonial rule meant violence and loss for many people? More than one answer can be right."
         options:
           - text:
+              { de: "Das Reich pachtete 1898 Kiautschou in China", en: "The empire leased Kiautschou in China in 1898" }
+            correct: false
+            info:
+              {
+                de: "Das ist wahr, aber es sagt nichts über Gewalt gegen Menschen.",
+                en: "That is true, but it says nothing about violence against people.",
+              }
+          - text:
               {
                 de: "Maharero nennt Tötungen von Herero durch Weiße als Ursache des Krieges",
                 en: "Maharero names killings of Herero by white people as a cause of the war",
@@ -194,6 +202,13 @@ blocks:
               {
                 de: "Ein Betroffener beschreibt, wie Menschen unter der Herrschaft Gewalt erlebten.",
                 en: "A person affected describes how people met violence under the rule.",
+              }
+          - text: { de: "Das Reich verlor 1919 alle seine Kolonien", en: "The empire lost all its colonies in 1919" }
+            correct: false
+            info:
+              {
+                de: "Das ist wahr, aber es belegt weder Gewalt noch Verlust der Menschen vor Ort.",
+                en: "That is true, but it proves neither violence nor loss for the people on the spot.",
               }
           - text:
               {
@@ -213,21 +228,6 @@ blocks:
               {
                 de: "Ein Herero beschreibt, was er erlebte. Vergleiche die Quelle mit anderen.",
                 en: "A Herero describes what he went through. Compare the source with others.",
-              }
-          - text:
-              { de: "Das Reich pachtete 1898 Kiautschou in China", en: "The empire leased Kiautschou in China in 1898" }
-            correct: false
-            info:
-              {
-                de: "Das ist wahr, aber es sagt nichts über Gewalt gegen Menschen.",
-                en: "That is true, but it says nothing about violence against people.",
-              }
-          - text: { de: "Das Reich verlor 1919 alle seine Kolonien", en: "The empire lost all its colonies in 1919" }
-            correct: false
-            info:
-              {
-                de: "Das ist wahr, aber es belegt weder Gewalt noch Verlust der Menschen vor Ort.",
-                en: "That is true, but it proves neither violence nor loss for the people on the spot.",
               }
         explanation:
           de: "Gute Belege kommen von Betroffenen und aus Quellen der Täter, und sie passen zu der Antwort, die du stützt."

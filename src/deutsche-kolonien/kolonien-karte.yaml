@@ -235,17 +235,6 @@ blocks:
         options:
           - text:
               {
-                de: "Kaufleute erwarben Land und Verträge, danach stellte das Reich die Gebiete unter seine Herrschaft",
-                en: "Merchants acquired land and treaties, then the empire put the areas under its rule",
-              }
-            correct: true
-            info:
-              {
-                de: "So begann es im Südwesten Afrikas mit dem Kaufmann Lüderitz.",
-                en: "That is how it began in the southwest of Africa with the merchant Lüderitz.",
-              }
-          - text:
-              {
                 de: "Das Reich schickte Truppen, die Gebiete besetzten, und schloss erst danach Verträge mit Herrschern",
                 en: "The empire sent troops who occupied areas, and then made treaties with the rulers",
               }
@@ -262,6 +251,17 @@ blocks:
                 de: "Um „Schutz“ baten deutsche Kaufleute und ihre Gesellschaften.",
                 en: "German merchants and their societies asked for “protection”.",
               }
+          - text:
+              {
+                de: "Kaufleute erwarben Land und Verträge, danach stellte das Reich die Gebiete unter seine Herrschaft",
+                en: "Merchants acquired land and treaties, then the empire put the areas under its rule",
+              }
+            correct: true
+            info:
+              {
+                de: "So begann es im Südwesten Afrikas mit dem Kaufmann Lüderitz.",
+                en: "That is how it began in the southwest of Africa with the merchant Lüderitz.",
+              }
         explanation:
           de: "Zuerst sicherten sich Kaufleute Land und Verträge. Dann beschloss die Regierung in Berlin, dort zu herrschen. Ob die Menschen vor Ort das wollten, fragte sie nicht."
           en: "First merchants secured land and treaties. Then the government in Berlin decided to rule there. It did not ask whether the people there wanted that."
@@ -273,17 +273,6 @@ blocks:
         options:
           - text:
               {
-                de: "Die deutschen Kaufleute und ihre Geschäfte, nicht die Menschen vor Ort",
-                en: "The German merchants and their business, not the people who lived there",
-              }
-            correct: true
-            info:
-              {
-                de: "Mit „Schutz“ meint Bismarck hier Hilfe für die Kaufleute.",
-                en: "By “protection” Bismarck means help for the merchants here.",
-              }
-          - text:
-              {
                 de: "Die Menschen vor Ort vor Übergriffen durch andere europäische Mächte",
                 en: "The people on the spot from attacks by other European powers",
               }
@@ -292,6 +281,17 @@ blocks:
               {
                 de: "Die Menschen vor Ort erwähnt Bismarck in diesem Satz nicht.",
                 en: "Bismarck does not mention the people there in this sentence.",
+              }
+          - text:
+              {
+                de: "Die deutschen Kaufleute und ihre Geschäfte, nicht die Menschen vor Ort",
+                en: "The German merchants and their business, not the people who lived there",
+              }
+            correct: true
+            info:
+              {
+                de: "Mit „Schutz“ meint Bismarck hier Hilfe für die Kaufleute.",
+                en: "By “protection” Bismarck means help for the merchants here.",
               }
           - text:
               {
