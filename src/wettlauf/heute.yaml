@@ -16,19 +16,23 @@ blocks:
           de: |
             Die Kolonialherrschaft brachte den Menschen Gewalt und Zwang, und sie hinterließ Spuren. Nach dieser Seite kannst du Folgen der Kolonialzeit von heute nennen und die Leitfrage des Kapitels beantworten.
 
-            **Grenzen.** Viele Staatsgrenzen in Afrika gehen auf Linien zurück, die Europäer um 1900 zogen.
+            **Grenzen.** Viele Staatsgrenzen in Afrika gehen auf Linien zurück, die Europäer um 1900 zogen, oft am Schreibtisch und ohne das Land zu kennen. Die Berliner Konferenz selbst hatte Afrika nicht aufgeteilt. Als die Staaten Afrikas unabhängig waren, beschlossen sie 1964, diese Grenzen zu behalten.
 
             **Straßennamen.** In vielen deutschen Städten sind Straßen nach Männern benannt, die Kolonien eroberten. Ein Straßenname ehrt einen Menschen. Beim Erobern gab es aber Gewalt. Deshalb streiten Menschen darüber, ob man diese Männer weiter so ehren soll.
 
             **Kunstwerke in Museen.** 1897 plünderten britische Soldaten die Stadt Benin im heutigen Nigeria (nicht der heutige Staat Benin). So kamen Tausende Kunstwerke aus Messing (einem Metall), die **Benin-Bronzen**, nach Europa, auch in deutsche Museen. Die Stücke waren also geraubt. Deshalb gab Deutschland 2022 das Eigentum an seinen Stücken an Nigeria zurück: Seitdem gehören sie wieder Nigeria. Die ersten wurden schon übergeben.
+
+            Zeitstrahl: Wie lange liegt die Zeit der Kolonien zurück?
           en: |
             Colonial rule brought people violence and force, and it left traces. After this page you can name effects of colonial times that we see today and answer the key question of the chapter.
 
-            **Borders.** Many state borders in Africa go back to lines that Europeans drew around 1900.
+            **Borders.** Many state borders in Africa go back to lines that Europeans drew around 1900, often at desks and without knowing the land. The Berlin Conference itself had not divided Africa. When the African states were independent, they decided in 1964 to keep these borders.
 
             **Street names.** In many German cities streets are named after men who conquered colonies. A street name honours a person. But conquest involved violence. So people argue about whether these men should still be honoured in this way.
 
             **Works of art in museums.** In 1897 British soldiers looted the city of Benin in today's Nigeria (not today's state of Benin). This is how thousands of brass works of art, the **Benin Bronzes**, came to Europe, also to German museums. So the pieces had been stolen. That is why in 2022 Germany returned the ownership of its pieces to Nigeria: since then they belong to Nigeria again. The first ones have already been handed over.
+
+            Timeline: how long ago was the time of the colonies?
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
@@ -40,7 +44,7 @@ blocks:
           ereignisse:
             - { name: { de: Berliner Konferenz, en: Berlin Conference }, jahr: 1884 }
           texte:
-            massstab: { de: "Maßstab: die Neuzeit", en: "Scale: modern times" }
+            massstab: { de: "Maßstab: große Zeitleiste", en: "Scale: large timeline" }
             ausschnitt: { de: "Ausschnitt", en: "Close-up" }
             kaestchen: { de: "Maßstab: Epochen.", en: "Scale: periods." }
             satz:

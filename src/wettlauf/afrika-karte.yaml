@@ -14,9 +14,43 @@ blocks:
       - type: text
         text:
           de: |
-            Auf der Berliner Konferenz 1884/85 vereinbarten die Kolonialmächte (Staaten mit Kolonien) Regeln. Danach begann der Wettlauf um Afrika. Nach dieser Seite kannst du beschreiben, wie Afrika zwischen 1880 und 1914 aufgeteilt wurde.
+            Auf der Berliner Konferenz 1884/85 vereinbarten die Kolonialmächte (Staaten mit Kolonien) Regeln. Sie teilten Afrika dort noch nicht auf, und afrikanische Herrscher waren nicht eingeladen. Eine Regel lautete: Küstenland darf nur beanspruchen, wer es wirklich besetzt. Danach begann der Wettlauf um Afrika. Nach dieser Seite kannst du beschreiben, wie Afrika zwischen 1880 und 1914 aufgeteilt wurde.
+
+            Zeitstrahl: Wie viele Jahre lagen zwischen der Berliner Konferenz und dem Jahr 1914?
           en: |
-            At the Berlin Conference of 1884/85 the colonial powers (states with colonies) agreed rules. Then the race for Africa began. After this page you can describe how Africa was divided up between 1880 and 1914.
+            At the Berlin Conference of 1884/85 the colonial powers (states with colonies) agreed rules. They did not yet divide up Africa there, and African rulers were not invited. One rule said: only a state that really occupies coastal land may claim it. Then the race for Africa began. After this page you can describe how Africa was divided up between 1880 and 1914.
+
+            Timeline: how many years lay between the Berlin Conference and 1914?
+      - type: vue-component
+        component: ZeitstrahlAnzeige
+        props:
+          massstab: gross
+          abschnitt: { von: 1880, bis: 1914, name: { de: Kolonien, en: Colonies } }
+          frueher:
+            - { name: { de: Industrialisierung, en: Industrialisation }, jahr: 1850 }
+            - { name: { de: Reichsgründung, en: German Empire }, jahr: 1871 }
+          ereignisse:
+            - { name: { de: Berliner Konferenz, en: Berlin Conference }, jahr: 1884 }
+          texte:
+            massstab: { de: "Maßstab: große Zeitleiste", en: "Scale: large timeline" }
+            ausschnitt: { de: "Ausschnitt", en: "Close-up" }
+            kaestchen: { de: "Maßstab: Epochen.", en: "Scale: periods." }
+            satz:
+              de: "Zeitstrahl der Neuzeit. Hervorgehoben sind die Kolonien in der Zeit des Imperialismus von 1880 bis 1914. Davor liegen die Industrialisierung und die Gründung des Deutschen Reichs 1871."
+              en: "Timeline of modern times. Highlighted are the colonies in the age of imperialism from 1880 to 1914. Before it come industrialisation and the founding of the German Empire in 1871."
+            ur: { de: "Ur­ge­schich­te", en: "Pre­his­tory" }
+            antike: { de: "Antike", en: "Ancient times" }
+            mittelalter: { de: "Mittel­alter", en: "Middle Ages" }
+            neuzeit: { de: "Neuzeit", en: "Modern times" }
+            schrift: { de: "ca. 3000 v. Chr.", en: "about 3000 BC" }
+            christi: { de: "Christi Geburt", en: "Birth of Christ" }
+            heute: { de: "heute", en: "today" }
+            vChr: { de: "v. Chr.", en: "BC" }
+            ereignisse: { de: "Eingetragen:", en: "Marked:" }
+            davor: { de: "Davor schon eingetragen:", en: "Already marked before:" }
+        nojs:
+          de: "Zeitstrahl der Neuzeit. Hervorgehoben sind die Kolonien in der Zeit des Imperialismus von 1880 bis 1914. Davor: Industrialisierung um 1850 und Reichsgründung 1871. Im Abschnitt: die Berliner Konferenz 1884."
+          en: "Timeline of modern times. Highlighted are the colonies in the age of imperialism from 1880 to 1914. Before it: industrialisation about 1850 and the German Empire in 1871. Inside: the Berlin Conference in 1884."
       - type: single-choice
         id: unabhaengig
         text:
@@ -66,11 +100,11 @@ blocks:
       - type: text
         text:
           de: |
-            **Wer bekam was?** Großbritannien und Frankreich hatten um 1914 die größten Gebiete. Auch Belgien (Kongo), das Deutsche Reich, Portugal und Italien (zum Beispiel Libyen) hatten Kolonien. Nur Äthiopien und Liberia blieben unabhängig.
+            **Wer bekam was?** Großbritannien und Frankreich hatten um 1914 die größten Gebiete. Auch Belgien (Kongo), das Deutsche Reich, Portugal und Italien (zum Beispiel Libyen) hatten Kolonien. Zum Beispiel war Nigeria britisch, Algerien französisch und Togo deutsch. Spanien hatte nur kleine Gebiete. Nur Äthiopien und Liberia blieben unabhängig. Äthiopien hatte 1896 die Truppen Italiens besiegt. Italien eroberte dann 1911/12 Libyen.
 
             **Grenzen vom Schreibtisch.** Viele Grenzen zogen Europäer in Europa am Schreibtisch, oft **gerade wie mit dem Lineal**. Die Kolonialmächte schlossen darüber Verträge miteinander, oft ohne das Land zu kennen. Wer ein Land nicht kennt, zieht auf der Karte leicht einfach eine gerade Linie. Darüber sprach der britische Premierminister (Regierungschef) Lord Salisbury 1890 selbst:
           en: |
-            **Who got what?** About 1914 Britain and France had the largest areas. Belgium (Congo), the German Empire, Portugal and Italy (for example Libya) had colonies too. Only Ethiopia and Liberia stayed independent.
+            **Who got what?** About 1914 Britain and France had the largest areas. Belgium (Congo), the German Empire, Portugal and Italy (for example Libya) had colonies too. For example, Nigeria was British, Algeria French and Togo German. Spain had only small areas. Only Ethiopia and Liberia stayed independent. Ethiopia had defeated Italy's troops in 1896. Italy then conquered Libya in 1911/12.
 
             **Borders from a desk.** Europeans drew many borders at desks in Europe, often **straight as with a ruler**. The colonial powers made treaties about them with each other, often without knowing the land. Someone who does not know a land can easily just draw a straight line on the map. The British prime minister (head of government) Lord Salisbury spoke about this himself in 1890:
       - type: quote

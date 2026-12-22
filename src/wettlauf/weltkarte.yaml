@@ -20,13 +20,17 @@ blocks:
 
             Auf dieser Seite klärst du zuerst, **wer** um 1914 Kolonien hatte. Eine Kolonie ist ein Gebiet, das ein fremder Staat beherrscht. Du lernst auch, was **Imperialismus** heißt: das Streben eines Staates, seine Macht über andere Länder auszudehnen.
 
-            Du weißt schon, dass in Europa Fabriken wuchsen und Nationalstaaten entstanden. Das hat mit Kolonien zu tun: Fabriken brauchten Rohstoffe und Käufer, und viele Menschen waren stolz auf ihre Nation und wollten, dass sie stark ist. Staaten mit Kolonien heißen **Kolonialmächte**. Der Zeitstrahl zeigt, wann das alles geschah.
+            Du weißt schon, dass in Europa Fabriken wuchsen und Nationalstaaten entstanden. Das hat mit Kolonien zu tun: Fabriken brauchten Rohstoffe und Käufer, und viele Menschen waren stolz auf ihre Nation und wollten, dass sie stark ist. Staaten mit Kolonien heißen **Kolonialmächte**.
+
+            **Der Zeitstrahl:** Der Balken „Kolonien“ markiert, um welche Zeit es geht; der „Ausschnitt“ vergrößert sie. Die Zahl im Kreis steht unter „Eingetragen“: die Berliner Konferenz, ein Treffen europäischer Staaten über Afrika. Du liest nur, anklicken kannst du nichts.
           en: |
             **Key question of the chapter: Why did European states divide the world up among themselves around 1900, and what did this mean for the people living there?**
 
             On this page you first find out **who** had colonies about 1914. A colony is an area ruled by a foreign state. You also learn what **imperialism** means: a state's drive to extend its power over other countries.
 
-            You already know that factories grew in Europe and that nation states formed. This has to do with colonies: factories needed raw materials and buyers, and many people were proud of their nation and wanted it to be strong. States with colonies are called **colonial powers**. The timeline shows when all this happened.
+            You already know that factories grew in Europe and that nation states formed. This has to do with colonies: factories needed raw materials and buyers, and many people were proud of their nation and wanted it to be strong. States with colonies are called **colonial powers**.
+
+            **The timeline:** the bar “Colonies” marks the time this is about; the “Close-up” enlarges it. The number in the circle is listed under “Marked”: the Berlin Conference, a meeting of European states about Africa. You only read, there is nothing to click.
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
@@ -38,7 +42,7 @@ blocks:
           ereignisse:
             - { name: { de: Berliner Konferenz, en: Berlin Conference }, jahr: 1884 }
           texte:
-            massstab: { de: "Maßstab: die Neuzeit", en: "Scale: modern times" }
+            massstab: { de: "Maßstab: große Zeitleiste", en: "Scale: large timeline" }
             ausschnitt: { de: "Ausschnitt", en: "Close-up" }
             kaestchen: { de: "Maßstab: Epochen.", en: "Scale: periods." }
             satz:
@@ -104,9 +108,9 @@ blocks:
       - type: text
         text:
           de: |
-            Die Karte beantwortet die Frage: Wer beherrschte welches Gebiet, erst um 1880 und dann um 1914? Schalte zwischen den beiden Ständen um. Dicke Ränder zeigen, was neu dazukam. Die Gebiete sind grob gezeichnet. Die Karte zeigt, wer ein Gebiet **beherrschte**, nicht, wer dort lebte.
+            **Die Karte:** Wer beherrschte welches Gebiet? Jeder Staat hat eine Farbe mit Muster, die Liste darunter nennt ihn. Mit den Knöpfen „Um 1880“ und „Um 1914“ wählst du den Stand. Dicke Ränder und „(neu)“ zeigen, was dazukam. Die Gebiete sind grob gezeichnet. Die Karte zeigt, wer ein Gebiet **beherrschte**, nicht, wer dort lebte.
           en: |
-            The map answers the question: who ruled which area, first about 1880 and then about 1914? Switch between the two stages. Thick borders show what is new. The areas are drawn roughly. The map shows who **ruled** an area, not who lived there.
+            **The map:** who ruled which area? Each state has a colour with a pattern, and the list below names it. With the buttons “About 1880” and “About 1914” you choose the stage. Thick borders and “(new)” show what was added. The areas are drawn roughly. The map shows who **ruled** an area, not who lived there.
       - type: vue-component
         component: KarteAnzeige
         props:
@@ -134,7 +138,7 @@ blocks:
             gebiete: { de: "Gebiete:", en: "Areas:" }
             orte: { de: "Orte:", en: "Places:" }
             neu: { de: "neu", en: "new" }
-            neuLegende: { de: "Neu:", en: "New:" }
+            neuLegende: { de: "neu", en: "new" }
             schmal:
               de: "Die Kürzel stehen in der Karte, die Namen in der Liste."
               en: "The letters are in the map, the names in the list."
@@ -163,15 +167,17 @@ blocks:
           de: |
             **Warum sprechen wir von einer Zeit des Imperialismus?** Vor allem von etwa 1880 bis 1914 dehnten Staaten wie Großbritannien, Frankreich und das Deutsche Reich ihre Herrschaft über andere Länder stark aus. Dabei waren sie Rivalen, also Gegner im Wettstreit. Keiner wollte hinter den anderen zurückbleiben.
 
-            **Was war neu?** Kolonien gab es schon früher, etwa nach 1492 in Amerika. Neu waren um 1880 das Tempo und dass ein Kontinent fast ganz aufgeteilt wurde.
+            **Was war neu?** Kolonien gab es schon früher, etwa nach 1492 in Amerika. Neu waren um 1880 das Tempo und dass ein Kontinent fast ganz aufgeteilt wurde. 1914 begann der Erste Weltkrieg.
 
-            Welche Staaten hatten um 1914 welche Kolonien? Die Tabelle zeigt Beispiele.
+            **Kolonie oder Bündnis?** In einem Bündnis helfen sich zwei Länder, und jedes regiert sich selbst. Eine Kolonie regiert sich nicht selbst.
+
           en: |
             **Why do we speak of a time of imperialism?** Mainly from about 1880 to 1914, states such as Britain, France and the German Empire greatly extended their rule over other countries. They were rivals, competing with each other. None wanted to fall behind the others.
 
-            **What was new?** Colonies existed earlier, for example in America after 1492. What was new about 1880 was the speed, and that a whole continent was almost entirely divided up.
+            **What was new?** Colonies existed earlier, for example in America after 1492. What was new about 1880 was the speed, and that a whole continent was almost entirely divided up. In 1914 the First World War began.
 
-            Which states had which colonies about 1914? The table shows examples.
+            **Colony or alliance?** In an alliance two countries help each other, and each governs itself. A colony does not govern itself.
+
       - type: table
         caption:
           { de: "Einige Kolonialmächte und Kolonien um 1914", en: "Some colonial powers and colonies about 1914" }
