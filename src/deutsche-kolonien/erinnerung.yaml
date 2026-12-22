@@ -1,0 +1,349 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: "Erinnern heute: Entschuldigung, Streit und Urteil"
+  en: "Remembering today: apology, dispute and judgement"
+description:
+  de: "Beschreiben, wie heute an die deutsche Kolonialzeit erinnert wird, und die Leitfrage des Kapitels begründet beantworten."
+  en: "Describe how German colonial times are remembered today, and answer the key question of the chapter with reasons."
+competencies: [deutsche-kolonien]
+blocks:
+  - type: section
+    id: einstieg
+    title: { de: "Spuren und Worte von heute", en: "Traces and words of today" }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Nach dieser Seite kannst du beschreiben, wie heute an die deutsche Kolonialzeit erinnert wird, und die Leitfrage des Kapitels beantworten. Auf den Seiten davor hast du die Kolonien, Krieg und Widerstand kennengelernt.
+
+            Zeitstrahl: Wie lange ist die deutsche Kolonialzeit her?
+          en: |
+            After this page you can describe how German colonial times are remembered today, and answer the key question of the chapter. On the pages before you got to know the colonies, war and resistance.
+
+            Timeline: how long ago were German colonial times?
+      - type: vue-component
+        component: ZeitstrahlAnzeige
+        props:
+          massstab: gross
+          abschnitt: { von: 1884, bis: 1919, name: { de: Kolonien, en: Colonies } }
+          frueher:
+            - { name: { de: Reichsgründung, en: German Empire }, jahr: 1871 }
+            - { name: { de: Wettlauf um die Welt, en: Race for the world }, jahr: 1880 }
+          ereignisse:
+            - { name: { de: Krieg gegen Herero und Nama, en: War against the Herero and Nama }, jahr: 1904 }
+            - { name: { de: Maji-Maji-Krieg, en: Maji Maji war }, jahr: 1905 }
+          texte:
+            massstab: { de: "Maßstab: große Zeitleiste", en: "Scale: large timeline" }
+            ausschnitt: { de: "Ausschnitt", en: "Close-up" }
+            kaestchen: { de: "Maßstab: Epochen.", en: "Scale: periods." }
+            satz:
+              de: "Zeitstrahl der Neuzeit. Hervorgehoben sind die deutschen Kolonien von 1884 bis 1919. Davor liegen die Reichsgründung 1871 und der Wettlauf um die Welt."
+              en: "Timeline of modern times. Highlighted are the German colonies from 1884 to 1919. Before them come the founding of the German Empire in 1871 and the race for the world."
+            ur: { de: "Ur­ge­schich­te", en: "Pre­his­tory" }
+            antike: { de: "Antike", en: "Ancient times" }
+            mittelalter: { de: "Mittel­alter", en: "Middle Ages" }
+            neuzeit: { de: "Neuzeit", en: "Modern times" }
+            schrift: { de: "ca. 3000 v. Chr.", en: "about 3000 BC" }
+            christi: { de: "Christi Geburt", en: "Birth of Christ" }
+            heute: { de: "heute", en: "today" }
+            vChr: { de: "v. Chr.", en: "BC" }
+            ereignisse: { de: "Eingetragen:", en: "Marked:" }
+            davor: { de: "Davor schon eingetragen:", en: "Already marked before:" }
+        nojs:
+          de: "Zeitstrahl der Neuzeit. Hervorgehoben sind die deutschen Kolonien von 1884 bis 1919. Davor: Reichsgründung 1871 und Wettlauf um die Welt ab 1880. Im Abschnitt: 1904 Krieg gegen Herero und Nama, 1905 Maji-Maji-Krieg."
+          en: "Timeline of modern times. Highlighted are the German colonies from 1884 to 1919. Before: the German Empire in 1871 and the race for the world from 1880. Inside: 1904 war against the Herero and Nama, 1905 Maji Maji war."
+      - type: text
+        text:
+          de: |
+            **Um Verzeihung bitten.** Der Bundespräsident ist das Staatsoberhaupt Deutschlands. 2023 sprach er im Maji-Maji-Museum in Songea in Tansania, 2024 in Windhuk, der Hauptstadt Namibias, bei der Trauerfeier für Präsident Geingob. Beide Male ging es um die Verantwortung für die Kolonialzeit:
+          en: |
+            **Asking for forgiveness.** The federal president is Germany's head of state. In 2023 he spoke in the Maji Maji museum in Songea in Tanzania, and in 2024 in Windhoek, the capital of Namibia, at the funeral of President Geingob. Both times it was about responsibility for colonial times:
+      # reading-text
+      - type: quote
+        text:
+          de: "Ich verneige mich vor den Opfern der deutschen Kolonialherrschaft. Und als deutscher Bundespräsident möchte ich um Verzeihung bitten für das, was Deutsche hier Ihren Vorfahren angetan haben."
+          en: "I bow to the victims of German colonial rule. And as German federal president I would like to ask for forgiveness for what Germans did here to your ancestors."
+        origin:
+          author: Frank-Walter Steinmeier
+          work:
+            {
+              de: "Ansprache im Maji-Maji-Museum, Songea (Tansania)",
+              en: "Address at the Maji Maji museum, Songea (Tanzania)",
+            }
+          year: 2023
+        source:
+          {
+            de: "1. November 2023, bundespraesident.de; Auszug; englisch eigene Übersetzung",
+            en: "1 November 2023, bundespraesident.de; excerpt; English own translation",
+          }
+        licence: gemeinfrei
+      # reading-text
+      - type: quote
+        text:
+          de: "Versöhnung bedeutet nicht, die Vergangenheit hinter sich zu lassen, sondern Verantwortung für die eigene Vergangenheit zu übernehmen […] denn ich bin davon überzeugt, dass es an der Zeit ist, das namibische Volk um Entschuldigung zu bitten."
+          en: "Reconciliation does not mean leaving the past behind, but taking responsibility for one's own past […] for I am convinced that it is time to ask the Namibian people for forgiveness."
+        origin:
+          author: Frank-Walter Steinmeier
+          work:
+            {
+              de: "Rede bei der Trauerfeier für Präsident Geingob, Windhuk",
+              en: "Speech at the funeral of President Geingob, Windhoek",
+            }
+          year: 2024
+        source:
+          {
+            de: "24. Februar 2024, bundespraesident.de; zwei Stellen aus einem Absatz; englisch eigene Übersetzung",
+            en: "24 February 2024, bundespraesident.de; two passages from one paragraph; English own translation",
+          }
+        licence: gemeinfrei
+  - type: section
+    id: streit
+    title: { de: "Was umstritten ist", en: "What is disputed" }
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Die Gemeinsame Erklärung.** Um sich zu versöhnen, verhandelten die Regierungen Deutschlands und Namibias über die Kolonialzeit. 2021 einigten sich die Verhandler auf eine Erklärung. Darin erkennt Deutschland den Völkermord an und will Projekte in Namibia fördern.
+
+            **Ihr Stand.** Die Erklärung wurde 2021 nur paraphiert, also mit den Kürzeln der Verhandler versehen, aber nicht unterzeichnet. Ratifiziert, also endgültig bestätigt, ist sie nicht. Den heutigen Stand und den Wortlaut konnten wir nicht prüfen.
+
+            **Die Kritik.** Vertreter der Herero und Nama kritisieren, dass die Regierungen sie nicht genug beteiligt haben. Sie wollen mitentscheiden, weil es um ihre Vorfahren geht.
+
+            **Spuren in deiner Stadt.** Straßen, Denkmäler und Museen erinnern an die Kolonialzeit. Über solche Spuren streiten Menschen: Sollen Straßen nach Kolonialherren heißen? Müssen Museen Dinge zurückgeben, die man aus Kolonien mitnahm? Manches ist schon zurück: 2019 gab das Land Baden-Württemberg die Bibel und die Peitsche Hendrik Witboois an Namibia. Auch die Benin-Bronzen (Kunstwerke, vor allem aus Messing) aus dem Kapitel davor gehören zu diesem Streit. Sie stammen aber nicht aus einer deutschen Kolonie: Britische Soldaten nahmen sie 1897 mit.
+
+            **Dein Auftrag:** Suche in deiner Stadt eine solche Spur. Wer wird dort geehrt, und wer fehlt?
+          en: |
+            **The Joint Declaration.** In order to reconcile, the governments of Germany and Namibia negotiated about colonial times. In 2021 the negotiators agreed on a declaration. In it Germany recognises the genocide and wants to support projects in Namibia.
+
+            **Its status.** In 2021 the declaration was only initialled, that is, marked with the negotiators' initials, but not signed. It is not ratified, that is, finally approved. We could not check the current state or the wording.
+
+            **The criticism.** Representatives of the Herero and Nama criticise that the governments did not involve them enough. They want a say, because it is about their ancestors.
+
+            **Traces in your town.** Streets, monuments and museums recall colonial times. People argue about such traces: should streets bear the names of colonial rulers? Must museums give back things taken from colonies? Some things are already back: in 2019 the state of Baden-Württemberg gave Hendrik Witbooi's Bible and whip back to Namibia. The Benin Bronzes (works of art, mostly of brass) from the chapter before belong to this dispute too. But they do not come from a German colony: British soldiers took them in 1897.
+
+            **Your task:** look for such a trace in your town. Who is honoured there, and who is missing?
+      - type: single-choice
+        id: kritik-erklaerung
+        text:
+          de: "Warum wird die Gemeinsame Erklärung von 2021 von Vertretern der Herero und Nama kritisiert?"
+          en: "Why is the Joint Declaration of 2021 criticised by representatives of the Herero and Nama?"
+        options:
+          - text:
+              {
+                de: "Sie lehnen jede Entschuldigung Deutschlands grundsätzlich ab",
+                en: "They reject any apology by Germany on principle",
+              }
+            correct: false
+            info: { de: "Das steht nicht auf der Seite.", en: "That is not on the page." }
+          - text:
+              {
+                de: "Sie sehen sich bei den Verhandlungen nicht ausreichend beteiligt",
+                en: "They see themselves as not sufficiently involved in the negotiations",
+              }
+            correct: true
+            info:
+              {
+                de: "Verhandelt haben die Regierungen Deutschlands und Namibias.",
+                en: "The governments of Germany and Namibia negotiated.",
+              }
+          - text:
+              {
+                de: "Sie verlangen, dass nur Namibia die Erklärung unterschreibt",
+                en: "They demand that only Namibia sign the declaration",
+              }
+            correct: false
+            info: { de: "Das steht nicht auf der Seite.", en: "That is not on the page." }
+        explanation:
+          de: "Es geht darum, wer mitentscheidet. Schon als das Reich die Herrschaft übernahm, fragte es die Menschen dort nicht."
+          en: "It is about who takes part in the decision. Already when the empire took over, it did not ask the people there."
+  - type: section
+    id: urteil
+    title: { de: "Mein Urteil zur Leitfrage", en: "My judgement on the key question" }
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Was bedeutete die deutsche Kolonialherrschaft für die Menschen dort, und wie gehen wir heute damit um?**
+
+            Notiere für dich eine Antwort in zwei Sätzen. Nenne zwei Belege aus dem Kapitel und sage, aus wessen Sicht sie stammen.
+
+            Unterscheide dabei: Eine **Tatsache** lässt sich mit Quellen belegen. Ein **Werturteil** sagt, ob etwas gerecht oder ungerecht war. Auch ein Werturteil braucht Belege.
+          en: |
+            **Key question: What did German colonial rule mean for the people there, and how do we deal with it today?**
+
+            Note down an answer of two sentences for yourself. Name two pieces of evidence from the chapter and say from whose view they come.
+
+            Tell these apart: a **fact** can be backed with sources. A **value judgement** says whether something was just or unjust. A value judgement needs evidence too.
+  - type: section
+    id: uebung
+    title: { de: Übung, en: Practice }
+    blocks:
+      - type: multiple-choice
+        id: belege
+        text:
+          de: "Welche Belege aus dem Kapitel stützen diese Antwort: Die Kolonialherrschaft bedeutete für viele Menschen Gewalt und Verlust? Es können mehrere Antworten richtig sein."
+          en: "Which evidence from the chapter supports this answer: colonial rule meant violence and loss for many people? More than one answer can be right."
+        options:
+          - text:
+              { de: "Das Reich pachtete 1898 Kiautschou in China", en: "The empire leased Kiautschou in China in 1898" }
+            correct: false
+            info:
+              {
+                de: "Das ist wahr, aber es sagt nichts über Gewalt gegen Menschen.",
+                en: "That is true, but it says nothing about violence against people.",
+              }
+          - text:
+              {
+                de: "Maharero nennt Tötungen von Herero durch Weiße als Ursache des Krieges",
+                en: "Maharero names killings of Herero by white people as a cause of the war",
+              }
+            correct: true
+            info:
+              {
+                de: "Ein Betroffener beschreibt, wie Menschen unter der Herrschaft Gewalt erlebten.",
+                en: "A person affected describes how people met violence under the rule.",
+              }
+          - text: { de: "Das Reich verlor 1919 alle seine Kolonien", en: "The empire lost all its colonies in 1919" }
+            correct: false
+            info:
+              {
+                de: "Das ist wahr, aber es belegt weder Gewalt noch Verlust der Menschen vor Ort.",
+                en: "That is true, but it proves neither violence nor loss for the people on the spot.",
+              }
+          - text:
+              {
+                de: "Trotha befahl, das Volk der Herero aus dem Land zu treiben oder zu erschießen",
+                en: "Trotha ordered the people of the Herero to be driven out of the land or shot",
+              }
+            correct: true
+            info:
+              { de: "Der Befehl eines Täters belegt die Gewalt.", en: "An order by a perpetrator proves the violence." }
+          - text:
+              {
+                de: "Kariko berichtet, dass ihm nach dem Waterberg kein Frieden angeboten wurde",
+                en: "Kariko reports that no peace was offered to him after the Waterberg",
+              }
+            correct: true
+            info:
+              {
+                de: "Ein Herero beschreibt, was er erlebte. Vergleiche die Quelle mit anderen.",
+                en: "A Herero describes what he went through. Compare the source with others.",
+              }
+        explanation:
+          de: "Gute Belege kommen von Betroffenen und aus Quellen der Täter, und sie passen zu der Antwort, die du stützt."
+          en: "Good evidence comes from those affected and from sources of the perpetrators, and it fits the answer you support."
+      - type: multiple-choice
+        id: aussage-art
+        text:
+          de: "Welche Aussagen sind Werturteile und keine Tatsachen? Es können mehrere Antworten richtig sein."
+          en: "Which statements are value judgements and not facts? More than one answer can be right."
+        options:
+          - text:
+              {
+                de: "Die deutsche Herrschaft über die Kolonien war Unrecht.",
+                en: "German rule over the colonies was unjust.",
+              }
+            correct: true
+            info: { de: "„Unrecht“ bewertet die Herrschaft.", en: "“Unjust” rates the rule." }
+          - text:
+              {
+                de: "Trothas Aufruf richtete sich gegen ein ganzes Volk.",
+                en: "Trotha's proclamation was aimed at a whole people.",
+              }
+            correct: false
+            info:
+              {
+                de: "Das lässt sich am Wortlaut des Aufrufs nachprüfen.",
+                en: "You can check this in the wording of the proclamation.",
+              }
+          - text:
+              {
+                de: "Die Regierungen hätten die Herero und Nama stärker beteiligen müssen.",
+                en: "The governments should have involved the Herero and Nama more.",
+              }
+            correct: true
+            info:
+              {
+                de: "„Hätten müssen“ sagt, was richtig gewesen wäre.",
+                en: "“Should have” says what would have been right.",
+              }
+          - text:
+              {
+                de: "Vertreter der Herero und Nama kritisieren die Erklärung.",
+                en: "Representatives of the Herero and Nama criticise the declaration.",
+              }
+            correct: false
+            info:
+              {
+                de: "Dass sie Kritik üben, lässt sich nachprüfen, auch wenn die Kritik selbst wertet.",
+                en: "That they criticise can be checked, even though the criticism itself rates.",
+              }
+        explanation:
+          de: "Eine Tatsache lässt sich in Quellen nachprüfen. Ein Werturteil bewertet und braucht Belege."
+          en: "A fact can be checked in sources. A value judgement rates something and needs evidence."
+      - type: open-task
+        id: widerstand-gruende
+        task:
+          de: "Beschreibe in eigenen Worten, wie die Lage der Menschen in Deutsch-Südwestafrika und Deutsch-Ostafrika war und was die Menschen dazu brachte, sich gegen die deutsche Herrschaft zu wehren."
+          en: "Describe in your own words what the situation of the people in German South West Africa and German East Africa was like, and what led them to resist German rule."
+        points:
+          - text:
+              de: "Lage und Gründe in Südwestafrika: verlorenes Land und Vieh, Wucher und Tötungen; Witbooi wollte kein Untertan sein."
+              en: "Situation and reasons in South West Africa: lost land and cattle, usury and killings; Witbooi did not want to be a subject."
+            source: /deutsche-kolonien/herero-nama/#stimmen
+          - text:
+              de: "Lage und Gründe in Ostafrika: Steuern und befohlene Arbeit auf Feldern für Baumwolle."
+              en: "Situation and reasons in East Africa: taxes and forced work on cotton fields."
+            source: /deutsche-kolonien/widerstand/#maji
+          - text:
+              { de: "Die Gründe mit „weil“ oder „deshalb“ verbinden.", en: "Join the reasons with “because” or “so”." }
+            kind: form
+        solution:
+          de: |
+            In Südwestafrika verloren Herero und Nama unter deutscher Herrschaft Land und Vieh. Händler forderten viel zu hohe Zinsen, und Weiße töteten Herero. Deshalb griffen die Herero 1904 zu den Waffen. Witbooi hatte schon 1892 den „Schutz“ abgelehnt, weil er kein Untertan sein wollte. In Ostafrika mussten die Menschen Steuern zahlen und auf Befehl Baumwolle anbauen. Deshalb wehrten sich viele Gemeinschaften.
+          en: |
+            In South West Africa the Herero and Nama lost land and cattle under German rule. Traders demanded far too high interest, and white people killed Herero. So the Herero took up arms in 1904. Witbooi had already refused “protection” in 1892, because he did not want to be a subject. In East Africa the people had to pay taxes and grow cotton on command. So many communities resisted.
+      - type: open-task
+        id: anders-handeln
+        task:
+          de: "Viele Menschen in den deutschen Kolonien griffen zu den Waffen, um sich zu wehren. Was hätte sich von außen ändern müssen, damit die Menschen anders gehandelt hätten? „Von außen“ meint hier: am Handeln der Deutschen, also der Regierung, der Truppen und der Händler."
+          en: "Many people in the German colonies took up arms to defend themselves. What would have had to change from outside for the people to act differently? “From outside” means here: in what the Germans did, that is, the government, the troops and the traders."
+        points:
+          - text:
+              de: "Ändern mussten sich die Deutschen: kein Raub von Land und Vieh, kein Wucher, keine Gewalt."
+              en: "The Germans had to change: no taking of land and cattle, no usury, no violence."
+            source: /deutsche-kolonien/herero-nama/#stimmen
+          - text:
+              de: "Kein Zwang und keine aufgezwungene Herrschaft: Die Menschen hätten selbst entscheiden müssen."
+              en: "No force and no imposed rule: the people would have had to decide for themselves."
+            source: /deutsche-kolonien/widerstand/#einstieg
+        solution:
+          de: |
+            Die Gründe für den Widerstand kamen von der Kolonialmacht und den Händlern. Deshalb hätten sie sich ändern müssen: den Menschen Land und Vieh lassen, keine Wucherzinsen fordern, Gewalt bestrafen statt ausüben, keine Steuern und keine Arbeit erzwingen. Und sie hätten ein Nein wie das von Witbooi achten müssen. Diese Antwort erklärt den Widerstand, nicht den Völkermord. Den Völkermord entschuldigt nichts: Verantwortlich sind die, die ihn befahlen und ausführten.
+          en: |
+            The reasons for resistance came from the colonial power and the traders. So they would have had to change: leave people their land and cattle, demand no usurious interest, punish violence instead of using it, force no taxes and no work. And they would have had to respect a no like Witbooi's. This answer explains the resistance, not the genocide. Nothing excuses the genocide: those who ordered it and carried it out are responsible.
+scope:
+  de: |
+    Wie heute an die deutsche Kolonialzeit (1884–1919) erinnert wird. Bundespräsident Steinmeier, das Staatsoberhaupt, verneigte sich 2023 im Maji-Maji-Museum in Songea (Tansania) vor den Opfern der deutschen Kolonialherrschaft und wollte um Verzeihung bitten für das, was Deutsche den Vorfahren dort angetan hatten. 2024 sagte er in Windhuk bei der Trauerfeier für Präsident Geingob, Versöhnung heiße nicht, die Vergangenheit hinter sich zu lassen, sondern Verantwortung für sie zu übernehmen, und es sei an der Zeit, das namibische Volk um Entschuldigung zu bitten.
+
+    Gemeinsame Erklärung: Die Regierungen Deutschlands und Namibias verhandelten über die Kolonialzeit, um sich zu versöhnen; 2021 einigten sich die Verhandler. Deutschland erkennt darin den Völkermord an und will Projekte in Namibia fördern. Die Erklärung wurde 2021 nur paraphiert (mit den Kürzeln der Verhandler versehen), nicht unterzeichnet und nicht ratifiziert (endgültig bestätigt); der heutige Stand und der Wortlaut sind nicht geprüft. Vertreter der Herero und Nama kritisieren, dass sie nicht genug beteiligt wurden; sie wollen mitentscheiden, weil es um ihre Vorfahren geht.
+
+    Spuren heute: Straßen, Denkmäler und Museen erinnern an die Kolonialzeit und sind umstritten, etwa ob Straßen nach Kolonialherren heißen sollen und ob Museen Dinge aus Kolonien zurückgeben müssen. 2019 gab Baden-Württemberg die Bibel und die Peitsche Hendrik Witboois an Namibia zurück. Die Benin-Bronzen gehören zum Streit, stammen aber nicht aus einer deutschen Kolonie: Britische Soldaten nahmen sie 1897 mit. Lernende können in ihrer Stadt nach einer solchen Spur suchen und fragen, wer geehrt wird und wer fehlt.
+
+    Urteil zur Leitfrage (Was bedeutete die deutsche Kolonialherrschaft für die Menschen dort, und wie gehen wir heute damit um?): eine Antwort in zwei Sätzen mit zwei Belegen aus dem Kapitel und der Angabe, aus wessen Sicht sie stammen. Eine Tatsache lässt sich mit Quellen belegen, ein Werturteil sagt, ob etwas gerecht oder ungerecht war, und braucht auch Belege. Werturteile sind etwa, die Herrschaft sei Unrecht gewesen oder die Regierungen hätten Herero und Nama stärker beteiligen müssen. Nachprüfbar ist dagegen, dass Trothas Aufruf sich gegen ein ganzes Volk richtete und dass Vertreter der Herero und Nama die Erklärung kritisieren.
+
+    Dass Kolonialherrschaft für viele Gewalt und Verlust bedeutete, stützen Mahareros Aussage über Tötungen durch Weiße, Trothas Befehl (eine Täterquelle), das Volk der Herero zu vertreiben oder zu erschießen, und Karikos Bericht, dass ihnen nach dem Waterberg kein Frieden gewährt wurde. Die Pacht von Kiautschou oder der Verlust der Kolonien 1919 belegen das nicht.
+
+    Gründe für den Widerstand: In Deutsch-Südwestafrika verloren Herero und Nama Land und Vieh, Händler forderten Wucherzinsen, Weiße töteten Herero; Witbooi hatte 1892 den „Schutz“ abgelehnt, weil er kein Untertan sein wollte. In Deutsch-Ostafrika mussten die Menschen Steuern zahlen und auf Befehl Baumwolle anbauen. Damit sie anders gehandelt hätten, hätten sich die Deutschen (Regierung, Truppen, Händler) ändern müssen: Land und Vieh nicht nehmen, keinen Wucher treiben, Gewalt bestrafen statt ausüben, weder Steuern noch Arbeit erzwingen, ein Nein achten und die Menschen selbst entscheiden lassen. Das erklärt den Widerstand, nicht den Völkermord. Den Völkermord entschuldigt nichts; verantwortlich sind die, die ihn befahlen und ausführten.
+  en: |
+    How German colonial times (1884–1919) are remembered today. Federal President Steinmeier, the head of state, bowed to the victims of German colonial rule in 2023 in the Maji Maji museum in Songea (Tanzania) and asked for forgiveness for what Germans had done to the ancestors there. In 2024 in Windhoek, at the funeral of President Geingob, he said reconciliation does not mean leaving the past behind but taking responsibility for it, and that it was time to ask the Namibian people for forgiveness.
+
+    Joint Declaration: the governments of Germany and Namibia negotiated about colonial times in order to reconcile; in 2021 the negotiators agreed. In it Germany recognises the genocide and wants to support projects in Namibia. In 2021 the declaration was only initialled (marked with the negotiators' initials), not signed and not ratified (finally approved); the current state and the wording have not been checked. Representatives of the Herero and Nama criticise that they were not involved enough; they want a say, because it is about their ancestors.
+
+    Traces today: streets, monuments and museums recall colonial times and are disputed, for instance whether streets should bear the names of colonial rulers and whether museums must give back things from colonies. In 2019 Baden-Württemberg gave Hendrik Witbooi's Bible and whip back to Namibia. The Benin Bronzes belong to the dispute but do not come from a German colony: British soldiers took them in 1897. Learners can look for such a trace in their town and ask who is honoured and who is missing.
+
+    Judgement on the key question (what did German colonial rule mean for the people there, and how do we deal with it today?): an answer of two sentences with two pieces of evidence from the chapter, saying from whose view they come. A fact can be backed with sources; a value judgement says whether something was just or unjust and needs evidence too. Value judgements are, for instance, that the rule was unjust or that the governments should have involved the Herero and Nama more. What can be checked, by contrast, is that Trotha's proclamation was aimed at a whole people and that representatives of the Herero and Nama criticise the declaration.
+
+    That colonial rule meant violence and loss for many is supported by Maharero's statement about killings by white people, Trotha's order (a perpetrator source) to drive out or shoot the people of the Herero, and Kariko's report that no peace was granted to them after the Waterberg. The lease of Kiautschou or the loss of the colonies in 1919 do not prove it.
+
+    Reasons for resistance: in German South West Africa the Herero and Nama lost land and cattle, traders demanded usurious interest, white people killed Herero; Witbooi had refused “protection” in 1892 because he did not want to be a subject. In German East Africa the people had to pay taxes and grow cotton on command. For them to have acted differently, the Germans (government, troops, traders) would have had to change: not take land and cattle, not practise usury, punish violence instead of using it, force neither taxes nor work, respect a no and let the people decide for themselves. This explains the resistance, not the genocide. Nothing excuses the genocide; those who ordered it and carried it out are responsible.

@@ -1,0 +1,58 @@
+# yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+format: 2
+strand: geschichte/weltkrieg-weimar
+title:
+  de: "Imperialismus: Europa teilt die Welt"
+  en: "Imperialism: Europe divides the world"
+intro:
+  de: |
+    Um 1900 beherrschten wenige europäische Staaten große Teile von Afrika und Asien. Auch das Deutsche Reich gehörte dazu. Du liest eine Weltkarte und Stimmen aus der Zeit. Dabei fragst du: Wer entschied über Afrika, und wen fragte niemand? Was bedeutete die Herrschaft für die Menschen in den Kolonien? Und was davon wirkt bis heute?
+  en: |
+    About 1900 a few European states ruled large parts of Africa and Asia. The German Empire was one of them. You read a world map and voices from the time. As you do, you ask: who decided about Africa, and who was never asked? What did this rule mean for the people in the colonies? And what still has an effect today?
+languages: [de, en]
+chapters: [wettlauf, deutsche-kolonien]
+sources:
+  - title:
+      {
+        de: "Bericht von Roger Casement über den Kongo-Freistaat, 1904 (Project Gutenberg)",
+        en: "Report of Roger Casement on the Congo Free State, 1904 (Project Gutenberg)",
+      }
+    url: "https://www.gutenberg.org/ebooks/50573"
+  - title: { de: "Natural Earth: Karten (gemeinfrei)", en: "Natural Earth: maps (public domain)" }
+    url: "https://www.naturalearthdata.com/"
+scope:
+  text:
+    de: |
+      Die App handelt vom Imperialismus, vor allem von etwa 1880 bis 1914: was Kolonien und Imperialismus sind, warum
+      europäische Staaten Kolonien wollten, wie sie vor allem Afrika aufteilten, was die Herrschaft für die Menschen
+      dort bedeutete, wie sie sich wehrten und was davon bis heute wirkt. Gewicht liegt darauf, Gründe und Folgen zu
+      erklären, Quellen nach ihrer Sicht zu befragen und ein Urteil zu begründen.
+      Ein eigenes Kapitel behandelt die deutschen Kolonien, den Völkermord an den Herero und Nama, den
+      Maji-Maji-Krieg und das Erinnern heute.
+    en: |
+      The app is about imperialism, above all from about 1880 to 1914: what colonies and imperialism are, why
+      European states wanted colonies, how they divided up above all Africa, what this rule meant for the people
+      there, how they resisted and what still has an effect today. The weight lies on explaining reasons and
+      consequences, asking sources about their point of view and giving reasons for a judgement.
+      A separate chapter deals with the German colonies, the genocide of the Herero and Nama, the Maji Maji War
+      and remembrance today.
+  out:
+    - {
+        de: "Frühere Kolonisation, etwa die Eroberung Amerikas, außer als kurzer Vergleich",
+        en: "Earlier colonisation, such as the conquest of America, beyond a brief comparison",
+      }
+    - { de: "Der transatlantische Sklavenhandel", en: "The transatlantic slave trade" }
+    - {
+        de: "Die Kolonialherrschaft in Asien im Einzelnen, etwa China mit Opiumkriegen und Boxerkrieg",
+        en: "Colonial rule in Asia in detail, for example China with the Opium Wars and the Boxer War",
+      }
+    - { de: "Der Imperialismus der USA, Japans und Russlands", en: "The imperialism of the USA, Japan and Russia" }
+    - {
+        de: "Krisen und Kriege zwischen den Kolonialmächten, etwa die Faschoda-Krise, die Marokkokrisen oder der Burenkrieg",
+        en: "Crises and wars between the colonial powers, such as the Fashoda crisis, the Moroccan crises or the Boer War",
+      }
+    - { de: "Ursachen und Verlauf des Ersten Weltkriegs", en: "Causes and course of the First World War" }
+    - {
+        de: "Die Unabhängigkeitsbewegungen und die Entkolonialisierung im 20. Jahrhundert, außer dem Beschluss zu den Grenzen von 1964",
+        en: "The independence movements and decolonisation in the 20th century, apart from the 1964 decision on borders",
+      }

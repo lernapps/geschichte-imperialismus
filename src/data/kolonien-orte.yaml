@@ -1,0 +1,9 @@
+# Orte der Karten zu Kolonialreichen (Längen- und Breitengrade in der Projektion der Grundkarte Welt)
+- id: aethiopien
+  name: { de: "Äthiopien (unabhängig)", en: "Ethiopia (independent)" }
+  x: 607.5
+  y: 165.0
+- id: liberia
+  name: { de: "Liberia (unabhängig)", en: "Liberia (independent)" }
+  x: 470.0
+  y: 170.9

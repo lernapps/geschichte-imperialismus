@@ -1,0 +1,57 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Das brauchst du hier
+  en: What you need here
+description:
+  de: "Kurze Wiederholung: Reichsgründung 1871."
+  en: "A short recap: the founding of the German Empire in 1871."
+recap: [geschichte/reichsgruendung-1871]
+blocks:
+  - type: text
+    text:
+      de: |
+        Kannst du das schon? **Reichsgründung 1871:** Ich kann erklären, wie das Deutsche Kaiserreich 1871 unter Bismarck entstand.
+
+        Preußen führte nacheinander drei Kriege: gegen Dänemark, gegen Österreich und gegen Frankreich. Nach dem dritten Krieg rief man in Versailles den deutschen Kaiser aus. So entstand das Deutsche Reich.
+
+        Das neue Reich wollte als Großmacht gelten, so wie Großbritannien und Frankreich. Diese Staaten besaßen Kolonien, und ein starker Staat, so dachte man, braucht welche. Wie Staaten damals Kolonien gewannen, hast du im Kapitel „Wettlauf um die Welt“ gelernt. In diesem Kapitel geht es um die Kolonien des Deutschen Reichs.
+      en: |
+        Can you do this already? **Founding of the German Empire:** I can explain how the German Empire came into being in 1871 under Bismarck.
+
+        Prussia fought three wars one after another: against Denmark, against Austria and against France. After the third war the German emperor was proclaimed at Versailles. That is how the German Empire came into being.
+
+        The new empire wanted to count as a great power, like Britain and France. These states owned colonies, and a strong state, people thought, needs them. How states won colonies then, you learned in the chapter “The race for the world”. This chapter is about the colonies of the German Empire.
+  - type: self-test
+    question:
+      de: "Was verband die drei Kriege Preußens gegen Dänemark, Österreich und Frankreich?"
+      en: "What linked the three wars of Prussia against Denmark, Austria and France?"
+    options:
+      - text:
+          {
+            de: "Sie führten unter Bismarck zur Gründung des Deutschen Reichs",
+            en: "They led under Bismarck to the founding of the German Empire",
+          }
+        correct: true
+        info:
+          {
+            de: "Das Reich entstand 1871 nach dem dritten Krieg.",
+            en: "The empire came into being in 1871 after the third war.",
+          }
+      - text: { de: "Sie dienten dem Erwerb von Kolonien in Afrika", en: "They served to win colonies in Africa" }
+        correct: false
+        info: { de: "Kolonien erwarb das Reich erst ab 1884.", en: "The empire won colonies only from 1884." }
+      - text: { de: "Sie waren Kriege um die Vorherrschaft auf dem Meer", en: "They were wars for supremacy at sea" }
+        correct: false
+        info:
+          { de: "Es ging um die Einheit der deutschen Staaten.", en: "They were about the unity of the German states." }
+    right: { de: "Richtig.", en: "Right." }
+    wrong: { de: "Lies die Wiederholung noch einmal.", en: "Read the recap once more." }
+scope:
+  de: |
+    Kurze Wiederholung zur Reichsgründung 1871. Unter Bismarck führte Preußen nacheinander Krieg gegen Dänemark, Österreich und Frankreich; diese drei Kriege führten zur Gründung des Deutschen Reichs. Nach dem Krieg gegen Frankreich wurde in Versailles der deutsche Kaiser ausgerufen. Die Kriege dienten weder dem Erwerb von Kolonien, den es erst ab 1884 gab, noch der Vorherrschaft auf dem Meer, sondern es ging um die Einheit der deutschen Staaten.
+
+    Das neue Reich wollte wie Großbritannien und Frankreich als Großmacht gelten. Weil diese Staaten Kolonien besaßen und man meinte, ein starker Staat brauche welche, schließt sich die Frage nach den deutschen Kolonien an. Wie Staaten damals Kolonien gewannen, ist aus dem Kapitel „Wettlauf um die Welt“ vorausgesetzt.
+  en: |
+    A short recap of the founding of the German Empire in 1871. Under Bismarck, Prussia waged war one after another against Denmark, Austria and France; these three wars led to the founding of the German Empire. After the war against France the German emperor was proclaimed at Versailles. The wars served neither to win colonies, which the empire acquired only from 1884, nor supremacy at sea; they were about the unity of the German states.
+
+    The new empire wanted to count as a great power like Britain and France. Because these states owned colonies and people thought a strong state needs them, the question of the German colonies follows. How states won colonies then is assumed from the chapter “The race for the world”.

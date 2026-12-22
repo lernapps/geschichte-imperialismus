@@ -1,0 +1,292 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: "Widerstand: Hendrik Witbooi und der Maji-Maji-Krieg"
+  en: "Resistance: Hendrik Witbooi and the Maji Maji war"
+description:
+  de: "Beschreiben, wie Menschen in den deutschen Kolonien sich wehrten, mit Witboois Worten und dem Maji-Maji-Krieg."
+  en: "Describe how people in the German colonies resisted, with Witbooi's words and the Maji Maji war."
+competencies: [deutsche-kolonien]
+blocks:
+  - type: section
+    id: einstieg
+    title: { de: "Witbooi sagt Nein zum „Schutz“", en: "Witbooi says no to “protection”" }
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Hinweis:** Diese Seite handelt auch von Krieg. Es gibt keine Bilder von Gewalt.
+
+            Nach dieser Seite kannst du an zwei Beispielen beschreiben, wie Menschen in den deutschen Kolonien Widerstand leisteten, sich also gegen die Herrschaft wehrten.
+
+            Zeitstrahl: Wann gab es diese Kämpfe?
+          en: |
+            **Note:** This page is also about war. There are no pictures of violence.
+
+            After this page you can describe with two examples how people in the German colonies resisted, that is, fought against the rule.
+
+            Timeline: when did these struggles happen?
+      - type: vue-component
+        component: ZeitstrahlAnzeige
+        props:
+          massstab: gross
+          abschnitt: { von: 1884, bis: 1919, name: { de: Kolonien, en: Colonies } }
+          frueher:
+            - { name: { de: Reichsgründung, en: German Empire }, jahr: 1871 }
+            - { name: { de: Wettlauf um die Welt, en: Race for the world }, jahr: 1880 }
+          ereignisse:
+            - { name: { de: Krieg gegen Herero und Nama, en: War against the Herero and Nama }, jahr: 1904 }
+            - { name: { de: Maji-Maji-Krieg, en: Maji Maji war }, jahr: 1905 }
+          texte:
+            massstab: { de: "Maßstab: große Zeitleiste", en: "Scale: large timeline" }
+            ausschnitt: { de: "Ausschnitt", en: "Close-up" }
+            kaestchen: { de: "Maßstab: Epochen.", en: "Scale: periods." }
+            satz:
+              de: "Zeitstrahl der Neuzeit. Hervorgehoben sind die deutschen Kolonien von 1884 bis 1919. Davor liegen die Reichsgründung 1871 und der Wettlauf um die Welt."
+              en: "Timeline of modern times. Highlighted are the German colonies from 1884 to 1919. Before them come the founding of the German Empire in 1871 and the race for the world."
+            ur: { de: "Ur­ge­schich­te", en: "Pre­his­tory" }
+            antike: { de: "Antike", en: "Ancient times" }
+            mittelalter: { de: "Mittel­alter", en: "Middle Ages" }
+            neuzeit: { de: "Neuzeit", en: "Modern times" }
+            schrift: { de: "ca. 3000 v. Chr.", en: "about 3000 BC" }
+            christi: { de: "Christi Geburt", en: "Birth of Christ" }
+            heute: { de: "heute", en: "today" }
+            vChr: { de: "v. Chr.", en: "BC" }
+            ereignisse: { de: "Eingetragen:", en: "Marked:" }
+            davor: { de: "Davor schon eingetragen:", en: "Already marked before:" }
+        nojs:
+          de: "Zeitstrahl der Neuzeit. Hervorgehoben sind die deutschen Kolonien von 1884 bis 1919. Davor: Reichsgründung 1871 und Wettlauf um die Welt ab 1880. Im Abschnitt: 1904 Krieg gegen Herero und Nama, 1905 Maji-Maji-Krieg."
+          en: "Timeline of modern times. Highlighted are the German colonies from 1884 to 1919. Before: the German Empire in 1871 and the race for the world from 1880. Inside: 1904 war against the Herero and Nama, 1905 Maji Maji war."
+      - type: figure
+        image: images/witbooi-portrait-leutwein-1908.jpg
+        alt:
+          de: "Schwarz-weißes Foto eines älteren Mannes mit hellem Hut und dunkler Jacke, der im Freien steht und sich auf ein Gewehr stützt."
+          en: "Black-and-white photo of an older man in a light hat and dark jacket standing outdoors, resting his hand on a rifle."
+        caption:
+          de: "Hendrik Witbooi (um 1830–1905), Kaptein (Oberhaupt) der Witbooi-Nama, der sich lange gegen die deutsche Herrschaft wehrte. Das Foto stammt aus Leutweins Buch von 1908, einem Buch der Kolonialherren."
+          en: "Hendrik Witbooi (um 1830–1905), Kaptein (chief) of the Witbooi Nama, who resisted German rule for many years. The photo comes from Leutwein's book of 1908, a book of the colonial rulers."
+        source:
+          {
+            de: "Theodor Leutwein, Elf Jahre Gouverneur in Deutsch-Südwestafrika, 1908, Bildtafel (archive.org)",
+            en: "Theodor Leutwein, Elf Jahre Gouverneur in Deutsch-Südwestafrika, 1908, Bildtafel (archive.org)",
+          }
+        author: "Fotograf unbekannt, vor 1905"
+        licence: gemeinfrei
+      - type: text
+        text:
+          de: |
+            **Das Angebot.** Hendrik Witbooi war Kaptein, das Oberhaupt einer Gruppe der Nama. 1892 bot ihm ein deutscher Vertreter „Schutz“ an. Das sollte heißen: Das Deutsche Reich herrscht über ihn. Witbooi schrieb seine Antwort in sein Tagebuch, auf Niederländisch (Kapholländisch).
+
+            Unsere Übersetzung unter dem Original haben Fachleute nicht geprüft. „Darunter stehen“ meint: unter dem Schutz eines anderen stehen.
+          en: |
+            **The offer.** Hendrik Witbooi was a Kaptein, the chief of a Nama group. In 1892 a German representative offered him “protection”. That would have meant: the German Empire rules over him. Witbooi wrote his reply in his diary, in Dutch (Cape Dutch).
+
+            Experts have not checked our translation below the original. “Stand under” means: being under another's protection.
+      # reading-text
+      - type: quote
+        text:
+          de: "„… want hy staat onder, en al wat onderstaan, is maar een onderdaan, van dien, die hem bescherm […] en deze Afrika is een land van ons rooi hoofden.“ Unsere Übersetzung: „… denn wer darunter steht, ist nur ein Untertan dessen, der ihn beschützt […] und dieses Afrika ist ein Land von uns roten Häuptlingen.“"
+          en: "“… want hy staat onder, en al wat onderstaan, is maar een onderdaan, van dien, die hem bescherm […] en deze Afrika is een land van ons rooi hoofden.” Our translation: “… for whoever stands under, is only a subject of the one who protects him […] and this Africa is a land of us red chiefs.”"
+        origin:
+          author: Hendrik Witbooi
+          work:
+            {
+              de: "Tagebuch, Aufzeichnung eines Gesprächs mit einem deutschen Vertreter",
+              en: "Diary, record of a talk with a German representative",
+            }
+          year: 1892
+        source:
+          {
+            de: "9. Juni 1892; Die dagboek van Hendrik Witbooi, Kapstadt 1929, DBNL; Schreibweise der Edition; Auszug mit Auslassung; Übersetzung eigen",
+            en: "9 June 1892; Die dagboek van Hendrik Witbooi, Cape Town 1929, DBNL; spelling of the edition; excerpt with omission; translation our own",
+          }
+        licence: gemeinfrei
+      - type: text
+        text:
+          de: |
+            **Witboois Gründe.** Witbooi sagt: Wer sich von einem anderen schützen lässt, wird dessen Untertan. Er wollte frei bleiben, denn Afrika gehöre den Oberhäuptern der Afrikaner. Er nennt sie „rote Häuptlinge“. Deshalb lehnte er 1892 ab.
+
+            **Krieg und Unterwerfung.** Die Deutschen wollten, dass Witbooi ihre Herrschaft anerkennt. Deshalb bekämpften ihn die deutschen Truppen (sie hießen „Schutztruppe“) 1893 und 1894, zuerst unter Hauptmann von François, dann unter Leutwein. 1894 unterwarf sich Witbooi.
+
+            **Zehn Jahre später.** Im Oktober 1904 schrieb Witbooi an Leutwein, er habe zehn Jahre unter deutschem Gesetz gestanden. In dieser Zeit seien viele Menschen in Afrika ohne Schuld umgekommen. Dann griff er selbst zu den Waffen.
+          en: |
+            **Witbooi's reasons.** Witbooi says: whoever lets another protect him becomes that person's subject. He wanted to stay free, because Africa belongs to the chiefs of the Africans. He calls them “red chiefs”. That is why he refused in 1892.
+
+            **War and submission.** The Germans wanted Witbooi to accept their rule. So the German troops (they were called the “Schutztruppe”, protection force) fought him in 1893 and 1894, first under Captain von François, then under Leutwein. In 1894 Witbooi submitted.
+
+            **Ten years later.** In October 1904 Witbooi wrote to Leutwein that he had stood ten years under German law. In that time many people in Africa had died without being guilty. Then he took up arms himself.
+  - type: section
+    id: maji
+    title: { de: "Der Maji-Maji-Krieg in Deutsch-Ostafrika", en: "The Maji Maji war in German East Africa" }
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Lage.** Deutsch-Ostafrika liegt im heutigen Tansania, Ruanda und Burundi. Die Menschen dort mussten Steuern zahlen und auf Feldern Baumwolle anbauen, weil die deutsche Verwaltung es befahl.
+
+            **Ziele.** Viele Gemeinschaften wehrten sich deshalb von 1905 bis 1907 im **Maji-Maji-Krieg**. Die Deutschen wollten ihre Herrschaft behalten und führten deshalb Krieg gegen sie.
+
+            **Das Wasser.** „Maji“ heißt in Kiswahili, einer Sprache Ostafrikas, „Wasser“. Viele glaubten, geweihtes Wasser schütze sie vor Kugeln. Dieser Glaube verband sie im Widerstand.
+
+            **Die Folgen.** Deutsche Truppen griffen auch Felder und Vorräte an, also die Nahrung. Deshalb kam es zu einer Hungersnot. Die Forschung schätzt die Toten auf mindestens 75.000, nach höheren Schätzungen bis zu 300.000.
+
+            **Eine Lücke.** Von Beteiligten gibt es Aussagen in Archiven und Büchern. Wir konnten aber keinen Wortlaut prüfen und zeigen deshalb keinen. Was Kämpfer wollten, sagen am ehesten sie selbst, Herrschende zeigen ihre eigene Sicht.
+          en: |
+            **The situation.** German East Africa lies in today's Tanzania, Rwanda and Burundi. The people there had to pay taxes and grow cotton on fields, because the German administration ordered it.
+
+            **The goals.** So many communities resisted from 1905 to 1907 in the **Maji Maji war**. The Germans wanted to keep their rule and therefore waged war against them.
+
+            **The water.** “Maji” means “water” in Kiswahili, a language of East Africa. Many believed that blessed water protected them from bullets. This belief united them in resistance.
+
+            **The results.** German troops also attacked fields and stores, that is, the food. That is why a famine followed. Research estimates the dead at at least 75,000, higher estimates up to 300,000.
+
+            **A gap.** There are statements of participants in archives and books. But we could not check any wording and therefore show none. What fighters wanted is best told by themselves; rulers show their own view.
+  - type: section
+    id: uebung
+    title: { de: Übung, en: Practice }
+    blocks:
+      - type: single-choice
+        id: witbooi-schutz
+        text:
+          de: "Witbooi lehnte 1892 das Angebot deutschen „Schutzes“ ab. Wie begründete er es in dem Auszug?"
+          en: "Witbooi refused the offer of German “protection” in 1892. How did he justify it in the excerpt?"
+        options:
+          - text:
+              {
+                de: "Wer sich schützen lässt, verliert früher oder später sein Vieh an den Beschützer",
+                en: "Whoever lets himself be protected sooner or later loses his cattle to the protector",
+              }
+            correct: false
+            info: { de: "Das steht nicht im Auszug.", en: "That is not in the excerpt." }
+          - text:
+              {
+                de: "Wer unter dem Schutz eines anderen steht, ist nur dessen Untertan",
+                en: "Whoever stands under the protection of another is only that person's subject",
+              }
+            correct: true
+            info: { de: "So sagt Witbooi es im Auszug.", en: "That is what Witbooi says in the excerpt." }
+          - text:
+              {
+                de: "Ein Oberhaupt braucht den Schutz eines Stärkeren, um selbstständig zu bleiben",
+                en: "A chief needs the protection of a stronger one in order to stay independent",
+              }
+            correct: false
+            info:
+              { de: "Das sagt er nicht, er meint das Gegenteil.", en: "He does not say that; he means the opposite." }
+        explanation:
+          de: "Für Witbooi hieß „Schutz“: die Herrschaft eines anderen anerkennen."
+          en: "For Witbooi “protection” meant accepting another's rule."
+      - type: multiple-choice
+        id: maji-ursachen
+        text:
+          de: "Welche Gründe für den Maji-Maji-Krieg nennt die Seite? Es können mehrere Antworten richtig sein."
+          en: "Which reasons for the Maji Maji war does the page name? More than one answer can be right."
+        options:
+          - text:
+              {
+                de: "Steuern, die die deutsche Verwaltung verlangte",
+                en: "Taxes demanded by the German administration",
+              }
+            correct: true
+            info: { de: "Die Menschen mussten sie zahlen.", en: "The people had to pay them." }
+          - text: { de: "Der Verlust von Weideland an deutsche Siedler", en: "The loss of pasture to German settlers" }
+            correct: false
+            info: { de: "Das nennt die Seite nicht als Grund.", en: "The page does not name this as a reason." }
+          - text: { de: "Befohlene Arbeit auf Feldern für Baumwolle", en: "Forced work on cotton fields" }
+            correct: true
+            info:
+              { de: "Die deutsche Verwaltung befahl diese Arbeit.", en: "The German administration ordered this work." }
+          - text:
+              {
+                de: "Eine Dürre, die mehrere Ernten hintereinander vernichtete",
+                en: "A drought that destroyed several harvests in a row",
+              }
+            correct: false
+            info: { de: "Das nennt die Seite nicht als Grund.", en: "The page does not name this as a reason." }
+        explanation:
+          de: "Steuern und befohlene Arbeit belasteten den Alltag. Deshalb wehrten sich viele. Der Krieg brachte Hunger und viele Tote."
+          en: "Taxes and forced work weighed on everyday life. That is why many resisted. The war brought hunger and many deaths."
+      - type: single-choice
+        id: luecke
+        text:
+          de: "Du willst wissen, was die Kämpfer im Maji-Maji-Krieg selbst wollten. Welcher Fund hilft dir dabei am meisten?"
+          en: "You want to know what the fighters in the Maji Maji war wanted themselves. Which find helps you most?"
+        options:
+          - text:
+              {
+                de: "Ein Bericht der deutschen Verwaltung aus dem Krieg, der nah am Geschehen geschrieben wurde",
+                en: "A report of the German administration from the war, written close to the events",
+              }
+            correct: false
+            info:
+              {
+                de: "Er ist nah am Geschehen, zeigt aber vor allem, wie die Verwaltung den Krieg sah.",
+                en: "It is close to the events but mainly shows how the administration saw the war.",
+              }
+          - text:
+              {
+                de: "Eine Rede von heute, in der ein Bundespräsident der Opfer der Kolonialherrschaft gedenkt",
+                en: "A speech of today in which a federal president remembers the victims of colonial rule",
+              }
+            correct: false
+            info:
+              {
+                de: "Die Rede zeigt, wie man heute erinnert. Der Redner war nicht dabei.",
+                en: "The speech shows how people remember today. The speaker was not there.",
+              }
+          - text:
+              {
+                de: "Die Erzählung eines früheren Kämpfers, Jahre später aufgeschrieben, die ich mit anderen vergleiche",
+                en: "The account of a former fighter, written down years later, which I compare with others",
+              }
+            correct: true
+            info:
+              {
+                de: "Hier spricht ein Beteiligter selbst. Weil Zeit vergangen ist, vergleichst du seine Worte.",
+                en: "A participant speaks here. Because time has passed, you compare the words.",
+              }
+        explanation:
+          de: "Was Menschen wollten, erfährst du am besten von ihnen selbst. Liest du nur Berichte der Herrschenden, erfährst du nur deren Sicht."
+          en: "What people wanted you learn best from them. If you read only reports of the rulers, you learn only their view."
+      - type: ordering
+        id: widerstand-reihenfolge
+        text:
+          de: "Bringe die Ereignisse in die richtige Reihenfolge, das früheste zuerst."
+          en: "Put the events in the right order, the earliest first."
+        items:
+          - {
+              de: "Witbooi lehnt das Angebot deutschen „Schutzes“ ab",
+              en: "Witbooi refuses the offer of German “protection”",
+            }
+          - {
+              de: "Deutsche Truppen kämpfen gegen Witbooi, bis er sich unterwirft",
+              en: "German troops fight Witbooi until he submits",
+            }
+          - { de: "Der Krieg gegen Herero und Nama beginnt", en: "The war against the Herero and Nama begins" }
+          - {
+              de: "Im Süden Ostafrikas beginnt der Maji-Maji-Krieg",
+              en: "In the south of East Africa the Maji Maji war begins",
+            }
+        explanation:
+          de: "1892, 1893/94, 1904 (Herero und Nama) und 1905 (Maji-Maji)."
+          en: "1892, 1893/94, 1904 (Herero and Nama) and 1905 (Maji Maji)."
+scope:
+  de: |
+    Widerstand heißt, sich gegen die Herrschaft zu wehren; zwei Beispiele sind Hendrik Witbooi und der Maji-Maji-Krieg.
+
+    Witbooi (um 1830–1905) war Kaptein, also Oberhaupt, der Witbooi-Nama und wehrte sich lange gegen die deutsche Herrschaft; sein Porträt stammt aus Leutweins Buch, einem Buch der Kolonialherren. 1892 bot ihm ein deutscher Vertreter „Schutz“ an, was deutsche Herrschaft über ihn bedeutet hätte. In seinem Tagebuch hielt er auf Niederländisch (Kapholländisch) fest: Wer unter dem Schutz eines anderen steht, ist nur dessen Untertan, und Afrika sei das Land der „roten Häuptlinge“, also der afrikanischen Oberhäupter. Er wollte frei bleiben und lehnte ab. Die Übersetzung ist nicht von Fachleuten geprüft. Weil die Deutschen seine Anerkennung ihrer Herrschaft wollten, bekämpfte ihn die „Schutztruppe“ 1893 und 1894, erst unter Hauptmann von François, dann unter Leutwein; 1894 unterwarf er sich. Im Oktober 1904 schrieb er Leutwein, er habe zehn Jahre unter deutschem Gesetz gestanden und in dieser Zeit seien viele Menschen in Afrika ohne Schuld umgekommen; dann griff er selbst zu den Waffen.
+
+    Maji-Maji-Krieg (1905–1907, beginnend im Süden) in Deutsch-Ostafrika, das im heutigen Tansania, Ruanda und Burundi lag: Die deutsche Verwaltung verlangte Steuern und befahl, auf Feldern Baumwolle anzubauen. Viele Gemeinschaften wollten das nicht mehr hinnehmen; die Deutschen wollten ihre Herrschaft behalten und führten Krieg gegen sie. Verlust von Weideland an Siedler oder eine Dürre werden nicht als Gründe genannt. „Maji“ heißt auf Kiswahili „Wasser“; der Glaube, geweihtes Wasser schütze vor Kugeln, verband viele Gemeinschaften. Deutsche Truppen griffen auch Felder und Vorräte an, was zu einer Hungersnot führte. Die Forschung schätzt mindestens 75.000 Tote, höhere Schätzungen bis zu 300.000. Aussagen von Beteiligten gibt es in Archiven und Büchern, ein Wortlaut wird aber nicht gezeigt, weil keiner geprüft werden konnte.
+
+    Quellen: Was die Kämpfer selbst wollten, erfährt man am ehesten aus der Erzählung eines früheren Kämpfers, auch wenn sie Jahre später aufgeschrieben wurde und deshalb mit anderen verglichen werden muss. Berichte der deutschen Verwaltung zeigen vor allem deren Sicht, eine heutige Gedenkrede zeigt, wie erinnert wird.
+
+    Zeitliche Folge: Witboois Ablehnung (1892), Kampf gegen ihn bis zur Unterwerfung (1893/94), Beginn des Kriegs gegen Herero und Nama (1904), Beginn des Maji-Maji-Kriegs (1905).
+  en: |
+    Resistance means fighting against the rule; two examples are Hendrik Witbooi and the Maji Maji war.
+
+    Witbooi (about 1830–1905) was Kaptein, that is, chief, of the Witbooi Nama and resisted German rule for many years; his portrait comes from Leutwein's book, a book of the colonial rulers. In 1892 a German representative offered him “protection”, which would have meant German rule over him. In his diary he recorded in Dutch (Cape Dutch) that whoever stands under another's protection is only that person's subject, and that Africa is the land of the “red chiefs”, meaning the African chiefs. He wanted to stay free and refused. The translation has not been checked by experts. Because the Germans wanted him to accept their rule, the “Schutztruppe” fought him in 1893 and 1894, first under Captain von François, then under Leutwein; in 1894 he submitted. In October 1904 he wrote to Leutwein that he had stood ten years under German law and that in this time many people in Africa had died without being guilty; then he took up arms himself.
+
+    The Maji Maji war (1905–1907, beginning in the south) in German East Africa, which lay in today's Tanzania, Rwanda and Burundi: the German administration demanded taxes and ordered people to grow cotton on fields. Many communities would no longer accept this; the Germans wanted to keep their rule and waged war against them. Loss of pasture to settlers or a drought are not named as reasons. “Maji” means “water” in Kiswahili; the belief that blessed water protects from bullets united many communities. German troops also attacked fields and stores, which led to a famine. Research estimates at least 75,000 dead, higher estimates up to 300,000. There are statements of participants in archives and books, but no wording is shown because none could be checked.
+
+    Sources: what the fighters themselves wanted is learned best from the account of a former fighter, even if written down years later and therefore to be compared with others. Reports of the German administration mainly show its view; a speech of remembrance today shows how people remember.
+
+    Order in time: Witbooi's refusal (1892), the fight against him until he submitted (1893/94), start of the war against the Herero and Nama (1904), start of the Maji Maji war (1905).

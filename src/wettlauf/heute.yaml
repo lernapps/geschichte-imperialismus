@@ -1,0 +1,353 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: "Spuren heute und ein Urteil"
+  en: "Traces today and a judgement"
+description:
+  de: "Folgen der Kolonialzeit heute nennen und die Leitfrage des Kapitels mit Belegen beantworten."
+  en: "Name effects of colonial times today and answer the key question of the chapter with evidence."
+competencies: [leben-in-den-kolonien]
+blocks:
+  - type: section
+    id: einstieg
+    title: { de: "Die Spuren der Kolonialzeit sind noch da", en: "The traces of colonial times are still there" }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Die Kolonialherrschaft brachte den Menschen Gewalt und Zwang, und sie hinterließ Spuren. Nach dieser Seite kannst du Folgen der Kolonialzeit von heute nennen und die Leitfrage des Kapitels beantworten.
+
+            **Grenzen.** Viele Staatsgrenzen in Afrika gehen auf Linien zurück, die Europäer um 1900 zogen, oft am Schreibtisch und ohne das Land zu kennen. Die Berliner Konferenz selbst hatte Afrika nicht aufgeteilt. Als die Staaten Afrikas unabhängig waren, beschlossen sie 1964, diese Grenzen zu behalten.
+
+            **Straßennamen.** In vielen deutschen Städten sind Straßen nach Männern benannt, die Kolonien eroberten. Ein Straßenname ehrt einen Menschen. Beim Erobern gab es aber Gewalt. Deshalb streiten Menschen darüber, ob man diese Männer weiter so ehren soll.
+
+            **Kunstwerke in Museen.** 1897 plünderten britische Soldaten die Stadt Benin im heutigen Nigeria (nicht der heutige Staat Benin). So kamen Tausende Kunstwerke aus Messing (einem Metall), die **Benin-Bronzen**, nach Europa, auch in deutsche Museen. Die Stücke waren also geraubt. Deshalb gab Deutschland 2022 das Eigentum an seinen Stücken an Nigeria zurück: Seitdem gehören sie wieder Nigeria. Die ersten wurden schon übergeben.
+
+            Zeitstrahl: Wie lange liegt die Zeit der Kolonien zurück?
+          en: |
+            Colonial rule brought people violence and force, and it left traces. After this page you can name effects of colonial times that we see today and answer the key question of the chapter.
+
+            **Borders.** Many state borders in Africa go back to lines that Europeans drew around 1900, often at desks and without knowing the land. The Berlin Conference itself had not divided Africa. When the African states were independent, they decided in 1964 to keep these borders.
+
+            **Street names.** In many German cities streets are named after men who conquered colonies. A street name honours a person. But conquest involved violence. So people argue about whether these men should still be honoured in this way.
+
+            **Works of art in museums.** In 1897 British soldiers looted the city of Benin in today's Nigeria (not today's state of Benin). This is how thousands of brass works of art, the **Benin Bronzes**, came to Europe, also to German museums. So the pieces had been stolen. That is why in 2022 Germany returned the ownership of its pieces to Nigeria: since then they belong to Nigeria again. The first ones have already been handed over.
+
+            Timeline: how long ago was the time of the colonies?
+      - type: vue-component
+        component: ZeitstrahlAnzeige
+        props:
+          massstab: gross
+          abschnitt: { von: 1880, bis: 1914, name: { de: Kolonien, en: Colonies } }
+          frueher:
+            - { name: { de: Industrialisierung, en: Industrialisation }, jahr: 1850 }
+            - { name: { de: Reichsgründung, en: German Empire }, jahr: 1871 }
+          ereignisse:
+            - { name: { de: Berliner Konferenz, en: Berlin Conference }, jahr: 1884 }
+          texte:
+            massstab: { de: "Maßstab: große Zeitleiste", en: "Scale: large timeline" }
+            ausschnitt: { de: "Ausschnitt", en: "Close-up" }
+            kaestchen: { de: "Maßstab: Epochen.", en: "Scale: periods." }
+            satz:
+              de: "Zeitstrahl der Neuzeit. Hervorgehoben sind die Kolonien in der Zeit des Imperialismus von 1880 bis 1914. Davor liegen die Industrialisierung und die Gründung des Deutschen Reichs 1871."
+              en: "Timeline of modern times. Highlighted are the colonies in the age of imperialism from 1880 to 1914. Before it come industrialisation and the founding of the German Empire in 1871."
+            ur: { de: "Ur­ge­schich­te", en: "Pre­his­tory" }
+            antike: { de: "Antike", en: "Ancient times" }
+            mittelalter: { de: "Mittel­alter", en: "Middle Ages" }
+            neuzeit: { de: "Neuzeit", en: "Modern times" }
+            schrift: { de: "ca. 3000 v. Chr.", en: "about 3000 BC" }
+            christi: { de: "Christi Geburt", en: "Birth of Christ" }
+            heute: { de: "heute", en: "today" }
+            vChr: { de: "v. Chr.", en: "BC" }
+            ereignisse: { de: "Eingetragen:", en: "Marked:" }
+            davor: { de: "Davor schon eingetragen:", en: "Already marked before:" }
+        nojs:
+          de: "Zeitstrahl der Neuzeit. Hervorgehoben sind die Kolonien in der Zeit des Imperialismus von 1880 bis 1914. Davor: Industrialisierung um 1850 und Reichsgründung 1871. Im Abschnitt: die Berliner Konferenz 1884."
+          en: "Timeline of modern times. Highlighted are the colonies in the age of imperialism from 1880 to 1914. Before it: industrialisation about 1850 and the German Empire in 1871. Inside: the Berlin Conference in 1884."
+      - type: definition
+        term: { de: Benin-Bronzen, en: "Benin Bronzes" }
+        explanation:
+          de: "Kunstwerke, vor allem aus Messing, aus dem Königreich Benin im heutigen Nigeria. Britische Soldaten nahmen sie 1897 mit."
+          en: "Works of art, mostly of brass, from the kingdom of Benin in today's Nigeria. British soldiers took them in 1897."
+      - type: figure
+        image: images/benin-messingplatte.jpg
+        alt:
+          de: "Reliefplatte aus Messing mit der Figur eines Mannes mit Kopfschmuck, umgeben von rosettenförmigen Verzierungen."
+          en: "Brass relief plaque showing a man in a headdress surrounded by rosette-shaped ornaments."
+        caption:
+          de: "Messingplatte aus dem Königreich Benin (16. oder 17. Jahrhundert). Britische Truppen nahmen solche Platten 1897 mit. Heute liegt diese im British Museum in London."
+          en: "Brass plaque from the Kingdom of Benin (16th or 17th century). British troops took such plaques in 1897. This one is now in the British Museum in London."
+        source: "https://commons.wikimedia.org/wiki/File:Benin_brass_plaque_03_(cropped).jpg"
+        author: "Michel wal (Foto, 2009); Platte: Künstler des Königreichs Benin"
+        licence: CC-BY-SA-3.0
+      - type: matching
+        id: spur-ursache
+        text:
+          de: "Welche Spur von heute hat welchen Ursprung in der Kolonialzeit?"
+          en: "Which trace of today has which origin in colonial times?"
+        pairs:
+          - {
+              left:
+                {
+                  de: "Fast schnurgerade Linien trennen Staaten in Afrika",
+                  en: "Lines almost dead straight separate states in Africa",
+                },
+              right:
+                {
+                  de: "Europäer verteilten am Schreibtisch Land, das sie nicht kannten",
+                  en: "Europeans at their desks shared out land they did not know",
+                },
+            }
+          - {
+              left:
+                {
+                  de: "Museen in Europa besitzen Messingplatten aus Westafrika",
+                  en: "Museums in Europe own brass plaques from West Africa",
+                },
+              right:
+                { de: "Britische Soldaten plünderten eine Königsstadt", en: "British soldiers looted a royal city" },
+            }
+          - {
+              left:
+                {
+                  de: "Deutsche streiten über Schilder an Straßenecken",
+                  en: "Germans argue about signs on street corners",
+                },
+              right:
+                {
+                  de: "Man ehrte Männer, die fremde Länder erobert hatten",
+                  en: "People honoured men who had conquered foreign lands",
+                },
+            }
+        distractors:
+          - {
+              de: "Die Berliner Konferenz verteilte alle Gebiete auf einer Karte",
+              en: "The Berlin Conference shared out all areas on a map",
+            }
+          - {
+              de: "Europäische Museen kauften die Werke den Königen ab",
+              en: "European museums bought the works from the kings",
+            }
+        explanation:
+          de: "Die Grenzen gehen auf Verträge der Kolonialmächte zurück, die Messingplatten auf die Plünderung von 1897 und der Streit auf die Ehrung der Eroberer."
+          en: "The borders go back to treaties between the colonial powers, the plaques to the looting of 1897, and the dispute to the honouring of the conquerors."
+  - type: section
+    id: urteil
+    title: { de: "Mein Urteil zur Leitfrage", en: "My judgement on the key question" }
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Warum teilten europäische Staaten um 1900 die Welt unter sich auf, und was bedeutete das für die Menschen dort?**
+
+            Für deine Antwort nutzt du, was du im Kapitel gelesen hast: Quellen der Kolonialmächte (der Staaten mit Kolonien), Stimmen aus Afrika und Indien und Spuren von heute. Zuerst prüfst du Belege. Du prüfst auch ein **Werturteil**, also ein Urteil darüber, ob etwas richtig oder falsch war. Dann beschreibst du die Lage in eigenen Worten.
+          en: |
+            **Key question: Why did European states divide the world up among themselves around 1900, and what did this mean for the people living there?**
+
+            For your answer, use what you read in the chapter: sources from the colonial powers (the states with colonies), voices from Africa and India, and traces of today. First you check evidence. You also examine a **value judgement**, a judgement about whether something was right or wrong. Then you describe the situation in your own words.
+  - type: section
+    id: uebung
+    title: { de: Übung, en: Practice }
+    blocks:
+      - type: multiple-choice
+        id: belege
+        text:
+          de: "Es können mehrere Antworten richtig sein. Welche Belege aus dem Kapitel stützen diese Antwort: Die Aufteilung diente vor allem den Interessen der Kolonialmächte, nicht denen der Menschen vor Ort?"
+          en: "Which evidence from the chapter supports this answer: the division served mainly the interests of the colonial powers, not of the people on the spot?"
+        options:
+          - text:
+              {
+                de: "Kein afrikanischer Herrscher saß 1884/85 am Tisch der Berliner Konferenz.",
+                en: "No African ruler sat at the table of the Berlin Conference in 1884/85.",
+              }
+            correct: true
+            info:
+              {
+                de: "Die Regeln wurden ohne die Betroffenen gemacht.",
+                en: "The rules were made without those affected.",
+              }
+          - text:
+              {
+                de: "Äthiopien blieb unabhängig und wurde von keinem Staat angegriffen.",
+                en: "Ethiopia stayed independent and was attacked by no state.",
+              }
+            correct: false
+            info:
+              {
+                de: "Italien griff Äthiopien an und verlor 1896 bei Adwa.",
+                en: "Italy attacked Ethiopia and lost at Adwa in 1896.",
+              }
+          - text:
+              {
+                de: "Im Kongo hielten Wachposten Frauen fest, damit Männer Kautschuk lieferten.",
+                en: "In the Congo guards held women so that men delivered rubber.",
+              }
+            correct: true
+            info:
+              {
+                de: "Die Firmen verdienten, weil Gewalt die Menschen zur Arbeit zwang.",
+                en: "The companies made money because violence forced people to work.",
+              }
+          - text:
+              {
+                de: "Ferry sagte, Kolonien seien eine gute Geldanlage für reiche Länder.",
+                en: "Ferry said colonies were a good investment for rich countries.",
+              }
+            correct: true
+            info:
+              {
+                de: "Er nennt das Interesse seines Landes als Grund.",
+                en: "He names the interest of his own country as the reason.",
+              }
+        explanation:
+          de: "Gute Belege zeigen, wer entschied, wem es nützte und wer die Folgen trug."
+          en: "Good evidence shows who decided, who gained and who bore the consequences."
+      - type: single-choice
+        id: urteilsart
+        text:
+          de: "Welche Art Urteil ist diese Aussage: „Die Kolonialherrschaft war Unrecht, weil die Menschen nicht mitentscheiden durften.“"
+          en: "What kind of judgement is this statement: “Colonial rule was unjust because the people were not allowed to take part in the decision.”"
+        options:
+          - text:
+              {
+                de: "Eine Tatsache, die man in jeder Quelle gleich nachlesen kann",
+                en: "A fact that can be read the same way in every source",
+              }
+            correct: false
+            info: { de: "„Unrecht“ ist ein Urteil, keine Messung.", en: "“Unjust” is a judgement, not a measurement." }
+          - text:
+              {
+                de: "Eine Meinung, die jede Seite gleich gut belegen kann",
+                en: "An opinion that every side can back equally well",
+              }
+            correct: false
+            info:
+              {
+                de: "Belege sind nicht für jede Meinung gleich stark. Ein Urteil wägt sie ab und nennt die eigene Sicht.",
+                en: "Evidence does not support every opinion equally. A judgement weighs it and names its point of view.",
+              }
+          - text:
+              {
+                de: "Ein Werturteil, das ich mit Quellen begründen muss",
+                en: "A value judgement that I have to back with sources",
+              }
+            correct: true
+            info:
+              {
+                de: "Es sagt, was richtig oder falsch war, und braucht Belege.",
+                en: "It says what was right or wrong and needs evidence.",
+              }
+        explanation:
+          de: "Im Fach Geschichte begründest du dein Urteil mit Quellen."
+          en: "In history you justify your judgement with sources."
+      - type: single-choice
+        id: heute-folgen
+        text:
+          de: "Welche Aussage über die Folgen der Kolonialzeit heute ist am besten begründet?"
+          en: "Which statement about the effects of colonial times today is best supported?"
+        options:
+          - text:
+              {
+                de: "Was damals entschieden wurde, prägt noch heute Staaten in Afrika und Städte in Europa",
+                en: "Decisions made then still shape states in Africa and cities in Europe today",
+              }
+            correct: true
+            info:
+              { de: "Grenzen, Museen und Straßennamen zeigen das.", en: "Borders, museums and street names show this." }
+          - text:
+              {
+                de: "Die Folgen treffen nur Afrika, in Europa erinnern bloß noch Geschichtsbücher daran",
+                en: "The effects hit only Africa, in Europe only history books still recall them",
+              }
+            correct: false
+            info:
+              {
+                de: "Auch Museen und Straßennamen in Europa zeigen Folgen.",
+                en: "Museums and street names in Europe show effects too.",
+              }
+          - text:
+              {
+                de: "Mit der Unabhängigkeit zogen die Staaten neue Grenzen und beendeten so die Folgen",
+                en: "With independence the states drew new borders and so ended the effects",
+              }
+            correct: false
+            info:
+              {
+                de: "1964 beschlossen die Staaten Afrikas, die alten Grenzen zu behalten.",
+                en: "In 1964 the states of Africa decided to keep the old borders.",
+              }
+        explanation:
+          de: "Was in der Kolonialzeit geschah, wirkt bis heute."
+          en: "What happened in colonial times still has an effect today."
+      - type: open-task
+        id: lage-und-gruende
+        task:
+          de: "Beschreibe in eigenen Worten, wie die Lage beim Wettlauf um die Welt um 1900 war und was europäische Staaten dazu brachte, Kolonien zu erobern, und Menschen in den Kolonien dazu, sich zu wehren."
+          en: "Describe in your own words what the situation was in the race for the world around 1900, and what made European states conquer colonies, and people in the colonies fight back."
+        points:
+          - text:
+              de: "Die europäischen Staaten waren Rivalen und wollten Rohstoffe, Märkte, Macht und Ansehen."
+              en: "The European states were rivals and wanted raw materials, markets, power and prestige."
+            source: /wettlauf/motive/#motive
+          - text:
+              de: "Viele Europäer rechtfertigten die Herrschaft mit Rassismus."
+              en: "Many Europeans used racism to justify their rule."
+            source: /wettlauf/motive/#motive
+          - text:
+              de: "Die Menschen in den Kolonien wurden nicht gefragt und litten unter Zwang und Gewalt."
+              en: "The people in the colonies were not asked and suffered force and violence."
+            source: /wettlauf/leben-unter-herrschaft/#erklaerung
+          - text:
+              de: "Manche wehrten sich, weil sie keine fremde Herrschaft wollten, etwa Äthiopien."
+              en: "Some fought back because they did not want foreign rule, for example Ethiopia."
+            source: /wettlauf/berliner-konferenz/#stimme
+          - text:
+              de: "Du schreibst ganze Sätze und verbindest sie mit weil oder deshalb."
+              en: "You write full sentences and link them with because or so."
+            kind: form
+        solution:
+          de: |
+            Um 1900 waren europäische Staaten Rivalen. Ihre Fabriken brauchten Rohstoffe und Käufer, und Kolonien galten als Zeichen von Macht. Deshalb wollte kein Staat zurückbleiben. Der Brite Rhodes hoffte außerdem, mit Kolonien Arbeitslosigkeit und Bürgerkrieg zu Hause zu verhindern. Viele Europäer behaupteten außerdem, sie seien anderen überlegen. So rechtfertigten sie die Herrschaft.
+
+            Die Menschen in den Kolonien wurden nicht gefragt. Viele mussten unter Zwang und Gewalt arbeiten, und Geld floss aus Ländern wie Indien ab. Manche wehrten sich, weil sie frei bleiben wollten. Äthiopien siegte 1896 gegen Italien, und in Deutsch-Ostafrika kam es zum Maji-Maji-Krieg.
+          en: |
+            Around 1900 European states were rivals. Their factories needed raw materials and buyers, and colonies were seen as a sign of power. So no state wanted to fall behind. The Briton Rhodes also hoped that colonies would prevent unemployment and civil war at home. Many Europeans also claimed they were better than others. In this way they justified their rule.
+
+            The people in the colonies were not asked. Many had to work under force and violence, and money flowed out of countries like India. Some fought back because they wanted to stay free. Ethiopia defeated Italy in 1896, and in German East Africa there was the Maji Maji war.
+scope:
+  de: |
+    Die Kolonialherrschaft brachte Gewalt und Zwang und hinterließ Spuren bis heute. Grenzen: Viele Staatsgrenzen
+    in Afrika gehen auf Linien zurück, die Europäer um 1900 am Schreibtisch für Land zogen, das sie nicht kannten;
+    die Staaten Afrikas beschlossen 1964, sie zu behalten. Straßennamen: In vielen deutschen Städten ehren sie
+    Männer, die Kolonien eroberten; weil es dabei Gewalt gab, ist umstritten, ob man sie weiter ehren soll.
+    Benin-Bronzen: Britische Soldaten plünderten 1897 die Stadt Benin im Königreich Benin im heutigen Nigeria
+    (nicht der heutige Staat Benin) und brachten Tausende Kunstwerke, vor allem aus Messing, nach Europa, auch in
+    deutsche Museen; sie waren geraubt, nicht gekauft. 2022 gab Deutschland das Eigentum an seinen Stücken an
+    Nigeria zurück, die ersten wurden schon übergeben. Eine Messingplatte aus dem 16. oder 17. Jahrhundert liegt
+    im British Museum in London. Leitfrage: Warum teilten europäische Staaten um 1900 die Welt unter sich auf, und
+    was bedeutete das für die Menschen dort? Eine Antwort: Die Staaten waren Rivalen und wollten Rohstoffe,
+    Märkte, Macht und Ansehen; Rhodes wollte auch Arbeitslosigkeit und Bürgerkrieg zu Hause verhindern; viele
+    rechtfertigten die Herrschaft mit Rassismus. Die Menschen wurden nicht gefragt, litten unter Zwang und Gewalt,
+    aus Indien floss Geld ab; manche wehrten sich, um frei zu bleiben (Äthiopien 1896 gegen Italien,
+    Maji-Maji-Krieg in Deutsch-Ostafrika). Belege dafür, dass die Aufteilung vor allem den Kolonialmächten diente:
+    kein afrikanischer Herrscher bei der Berliner Konferenz, Geiselnahme für Kautschuk im Kongo, Ferrys Wort von
+    der Geldanlage; falsch wäre, Äthiopien sei nie angegriffen worden. Ein Werturteil sagt, ob etwas richtig oder
+    falsch war (z. B. Kolonialherrschaft war Unrecht, weil die Menschen nicht mitentscheiden durften); es ist
+    keine nachlesbare Tatsache und muss mit Quellen begründet, abgewogen und als eigene Sicht kenntlich sein.
+  en: |
+    Colonial rule brought violence and coercion and left traces to this day. Borders: many state borders in Africa
+    go back to lines that Europeans drew at their desks around 1900 for land they did not know; in 1964 the
+    African states decided to keep them. Street names: in many German cities they honour men who conquered
+    colonies; because this involved violence, it is disputed whether they should still be honoured. Benin Bronzes:
+    in 1897 British soldiers plundered Benin City in the Kingdom of Benin in today's Nigeria (not today's state of
+    Benin) and took thousands of works of art, mainly of brass, to Europe, including to German museums; they were
+    looted, not bought. In 2022 Germany returned ownership of its pieces to Nigeria, and the first have already
+    been handed over. A brass plaque from the 16th or 17th century is in the British Museum in London. Key
+    question: why did European states divide the world up among themselves around 1900, and what did this mean for
+    the people there? One answer: the states were rivals and wanted raw materials, markets, power and prestige;
+    Rhodes also wanted to prevent unemployment and civil war at home; many justified the rule with racism. The
+    people were not asked, suffered coercion and violence, money drained out of India; some resisted to stay free
+    (Ethiopia against Italy in 1896, the Maji-Maji War in German East Africa). Evidence that the division mainly
+    served the colonial powers: no African ruler at the Berlin Conference, hostage-taking for rubber in the Congo,
+    Ferry's remark on investment; it would be wrong to say that Ethiopia was never attacked. A value judgement
+    says whether something was right or wrong (e.g. colonial rule was unjust because the people had no say); it is
+    not a fact that can be looked up and must be backed with sources, weighed and marked as one's own view.
