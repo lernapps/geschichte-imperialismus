@@ -16,19 +16,23 @@ blocks:
           de: |
             **Leitfrage des Kapitels: Was bedeutete die deutsche Kolonialherrschaft für die Menschen dort, und wie gehen wir heute damit um?**
 
-            Nach dieser Seite kannst du zeigen, welche Kolonien das Deutsche Reich hatte, und beschreiben, wie es sie erwarb. Du kennst schon aus dem Kapitel davor, dass Staaten Afrika und andere Gebiete aufteilten. Jetzt geht es um das Deutsche Reich.
+            Nach dieser Seite kannst du zeigen, welche Kolonien das Deutsche Reich hatte, und beschreiben, wie es sie bekam. Im Kapitel davor hast du gesehen, dass europäische Staaten Afrika und andere Gebiete unter sich aufteilten. Jetzt geht es um das Deutsche Reich.
 
-            Das Reich nannte seine Kolonien „**Schutzgebiete**“. Das Wort ist Sprache der Kolonialherren. Es sollte die Herrschaft wie Schutz aussehen lassen. Wir benutzen es nur in Anführungszeichen.
+            Das Deutsche Reich nannte seine Kolonien „**Schutzgebiete**“. Das Wort ist Sprache der Kolonialherren: Die Herrschaft sollte wie Schutz aussehen. Deshalb benutzen wir es nur in Anführungszeichen.
 
             **Hinweis:** Dieses Kapitel behandelt Gewalt, Krieg und einen Völkermord. Die Menschen, die davon betroffen waren, kommen zuerst zu Wort.
+
+            Der Zeitstrahl beantwortet die Frage: Wann hatte das Deutsche Reich Kolonien?
           en: |
             **Key question of the chapter: What did German colonial rule mean for the people there, and how do we deal with it today?**
 
-            After this page you can show which colonies the German Empire had, and describe how it acquired them. From the chapter before you know that states divided up Africa and other areas. Now it is about the German Empire.
+            After this page you can show which colonies the German Empire had, and describe how it got them. In the chapter before you saw that European states divided Africa and other areas among themselves. Now it is about the German Empire.
 
-            The empire called its colonies “**protectorates**” (“Schutzgebiete”). The word is the language of the colonial rulers. It was meant to make rule look like protection. We use it only in quotation marks.
+            The German Empire called its colonies “**protectorates**” (“Schutzgebiete”). The word is the language of the colonial rulers: their rule was meant to look like protection. That is why we use it only in quotation marks.
 
             **Note:** This chapter deals with violence, war and a genocide. The people affected speak first.
+
+            The timeline answers the question: when did the German Empire have colonies?
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
@@ -60,6 +64,12 @@ blocks:
         nojs:
           de: "Zeitstrahl der Neuzeit. Hervorgehoben sind die deutschen Kolonien von 1884 bis 1919. Davor: Reichsgründung 1871 und Wettlauf um die Welt ab 1880. Im Abschnitt: 1904 Krieg gegen Herero und Nama, 1905 Maji-Maji-Krieg."
           en: "Timeline of modern times. Highlighted are the German colonies from 1884 to 1919. Before: the German Empire in 1871 and the race for the world from 1880. Inside: 1904 war against the Herero and Nama, 1905 Maji Maji war."
+      - type: text
+        text:
+          de: |
+            Die Karte beantwortet die Frage: Wo lagen die Kolonien des Deutschen Reichs, und welche kamen nach 1885 dazu?
+          en: |
+            The map answers the question: where were the colonies of the German Empire, and which were added after 1885?
       - type: vue-component
         component: KarteAnzeige
         props:
@@ -73,16 +83,16 @@ blocks:
               ausschnitt: { west: -25, ost: 160, sued: -45, nord: 45 }
               gebiete: [togo, kamerun, dswa, doa, neuguinea]
               satz:
-                de: "Bis 1885: Das Deutsche Reich erklärt Togo, Kamerun, Deutsch-Südwestafrika, Deutsch-Ostafrika und Teile Neuguineas zu Kolonien."
-                en: "By 1885: The German Empire declares Togo, Cameroon, German South West Africa, German East Africa and parts of New Guinea to be colonies."
+                de: "Bis 1885: Das Deutsche Reich stellt Togo, Kamerun, Deutsch-Südwestafrika, Deutsch-Ostafrika und Teile Neuguineas unter seine Herrschaft."
+                en: "By 1885: The German Empire puts Togo, Cameroon, German South West Africa, German East Africa and parts of New Guinea under its rule."
             - id: s1914
               name: { de: "Um 1914", en: "About 1914" }
               ausschnitt: { west: -25, ost: 160, sued: -45, nord: 45 }
               orte: [mikronesien]
               gebiete: [togo, kamerun, dswa, doa, neuguinea, kiautschou]
               satz:
-                de: "Um 1914: dazu Kiautschou in China (seit 1898) und Inseln im Pazifik. Samoa liegt außerhalb des Kartenausschnitts."
-                en: "About 1914: Kiautschou in China (since 1898) and islands in the Pacific have been added. Samoa lies outside the map section."
+                de: "Um 1914: Dazu kamen Kiautschou in China (seit 1898) und Inseln im Pazifik. Die Insel Samoa liegt außerhalb der Karte."
+                en: "About 1914: Kiautschou in China (since 1898) and islands in the Pacific have been added. The island of Samoa lies outside the map."
           texte:
             staende: { de: "Stand der Karte", en: "Stage of the map" }
             gebiete: { de: "Gebiete:", en: "Areas:" }
@@ -103,13 +113,30 @@ blocks:
       - type: text
         text:
           de: |
-            Reichskanzler Bismarck wollte zuerst keine Kolonien. Kaufleute drängten ihn. Der Bremer Kaufmann Adolf Lüderitz kaufte 1883 Land an der Küste im Südwesten Afrikas. 1884 stellte das Reich sein Gebiet unter seine Herrschaft. Dann folgten Togo und Kamerun (1884) sowie Deutsch-Ostafrika (1885), dort durch die Gesellschaft von Carl Peters. 1898 pachtete das Reich Kiautschou in China, 1899 kamen Inseln im Pazifik dazu. 1919 verlor das Reich alle Kolonien im Frieden von Versailles.
+            **Kaufleute drängen.** Reichskanzler Bismarck, der Chef der Regierung, wollte zuerst keine Kolonien. Aber deutsche Kaufleute drängten ihn, weil sie in Übersee Geschäfte machten und dafür den Schutz des Reichs wollten.
 
-            Verträge mit afrikanischen Anführern waren oft unklar. Die Menschen vor Ort wurden bei der Aufteilung nicht gefragt. Deutsch-Südwestafrika liegt im heutigen Namibia, Deutsch-Ostafrika im heutigen Tansania, Ruanda und Burundi. Die Gebiete auf der Karte sind ungefähr gezeichnet, Kiautschou größer als in Wirklichkeit.
+            **Die ersten Kolonien.** Der Bremer Kaufmann Adolf Lüderitz kaufte 1883 Land an der Küste im Südwesten Afrikas. 1884 stellte das Reich sein Gebiet unter seine Herrschaft. 1884 folgten auch Togo und Kamerun. 1885 kam Deutsch-Ostafrika dazu, wo die Gesellschaft von Carl Peters Land erworben hatte.
+
+            **Später.** 1898 pachtete (mietete für lange Zeit) das Reich Kiautschou in China, 1899 kamen Inseln im Pazifik dazu. 1919, nach dem Ersten Weltkrieg, verlor das Reich im Vertrag von Versailles alle Kolonien.
+
+            **Die Menschen vor Ort.** Niemand fragte sie, als das Reich die Gebiete unter seine Herrschaft stellte. Verträge mit afrikanischen Anführern waren oft unklar.
+
+            **Heute.** Deutsch-Südwestafrika liegt im heutigen Namibia, Deutsch-Ostafrika im heutigen Tansania, Ruanda und Burundi. Die Karte zeigt die Gebiete nur ungefähr, Kiautschou größer als in Wirklichkeit.
+
+            **Wie begründeten die Herrschenden das?** Das zeigen zwei Texte aus der Zeit: eine Rede von Bismarck und ein Schutzbrief. Das ist eine Urkunde, mit der Kaiser Wilhelm I. einer Gesellschaft seinen „Schutz“ zusagte.
           en: |
-            Chancellor Bismarck first did not want colonies. Merchants pressed him. The Bremen merchant Adolf Lüderitz bought land on the coast in the southwest of Africa in 1883. In 1884 the empire put his area under its rule. Then followed Togo and Cameroon (1884) and German East Africa (1885), there through the society of Carl Peters. In 1898 the empire leased Kiautschou in China, and in 1899 islands in the Pacific were added. In 1919 the empire lost all its colonies in the Treaty of Versailles.
+            **Merchants press.** Chancellor Bismarck, the head of the government, did not want colonies at first. But German merchants pressed him, because they did business overseas and wanted the empire to protect it.
 
-            Treaties with African leaders were often unclear. The people on the spot were not asked when the areas were divided up. German South West Africa lies in today's Namibia, German East Africa in today's Tanzania, Rwanda and Burundi. The areas on the map are drawn roughly, Kiautschou larger than in reality.
+            **The first colonies.** The Bremen merchant Adolf Lüderitz bought land on the coast in the southwest of Africa in 1883. In 1884 the empire put his area under its rule. Togo and Cameroon followed in 1884 as well. In 1885 German East Africa was added, where the society of Carl Peters had acquired land.
+
+            **Later.** In 1898 the empire leased (rented for a long time) Kiautschou in China, and in 1899 islands in the Pacific were added. In 1919, after the First World War, the empire lost all its colonies in the Treaty of Versailles.
+
+            **The people there.** Nobody asked them when the empire put the areas under its rule. Treaties with African leaders were often unclear.
+
+            **Today.** German South West Africa lies in today's Namibia, German East Africa in today's Tanzania, Rwanda and Burundi. The map shows the areas only roughly, Kiautschou larger than in reality.
+
+            **How did the rulers justify this?** Two texts from the time show it: a speech by Bismarck and a letter of protection. That is a document in which Emperor Wilhelm I promised a society his “protection”.
+      # reading-text
       - type: quote
         text:
           de: "Und das bejahe ich, allerdings mit weniger Sicherheit vom Standpunkte der Zweckmäßigkeit – ich kann nicht voraussehen, was daraus wird – aber mit unbedingter Sicherheit vom Standpunkte der staatlichen Pflicht."
@@ -128,6 +155,7 @@ blocks:
             en: "Reichstag, 26 June 1884; reprint: Germanhistorydocs (GHDI), after Bismarck, Werke in Auswahl, vol. 7; beginning of sentence shortened; English own translation",
           }
         licence: gemeinfrei
+      # reading-text
       - type: quote
         text:
           de: "Nachdem die […] Vorsitzenden der Gesellschaft für deutsche Kolonisation […] Unsern Schutz für die Gebietserwerbungen der Gesellschaft in Ostafrika […] nachgesucht […] haben, so bestätigen Wir hiermit, daß Wir diese Oberhoheit angenommen und die betr. Gebiete […] unter Unseren Kaiserlichen Schutz gestellt haben."
@@ -146,6 +174,12 @@ blocks:
             en: "27 February 1885, countersigned by Bismarck; reprint: GHDI; sentence shortened; English own translation",
           }
         licence: gemeinfrei
+      - type: text
+        text:
+          de: |
+            Die Tabelle beantwortet die Frage: Wer spricht in den beiden Texten, zu wem – und wer kommt nicht zu Wort?
+          en: |
+            The table answers the question: who speaks in the two texts, to whom – and who does not get a say?
       - type: table
         caption:
           {
@@ -166,13 +200,13 @@ blocks:
             - { de: "Für die Abgeordneten und die Handelsgesellschaft", en: "For the deputies and the trading company" }
           - - { de: "Wer fehlt?", en: "Who is missing?" }
             - {
-                de: "Die Menschen vor Ort: Ihre Sicht kommt in beiden Texten nicht vor.",
-                en: "The people on the spot: their view appears in neither text.",
+                de: "Die Menschen vor Ort: Beide Texte sagen nicht, was sie wollten.",
+                en: "The people there: neither text says what they wanted.",
               }
-          - - { de: "Absichtlich oder zufällig überliefert?", en: "Unintentional or intentional?" }
+          - - { de: "Absichtlich oder zufällig überliefert?", en: "Passed on on purpose or by chance?" }
             - {
-                de: "Absichtlich: Beide Texte sollten Herrschaft begründen.",
-                en: "Intentional: both texts were meant to justify rule.",
+                de: "Absichtlich: Beide Texte sollten die Herrschaft begründen.",
+                en: "On purpose: both texts were meant to justify the rule.",
               }
       - type: figure
         image: images/afrika-karte-1914-friederichsen.jpg
@@ -180,8 +214,8 @@ blocks:
           de: "Farbige Landkarte von Afrika und Südeuropa mit Staatsgrenzen und roten Schiffslinien; unten links ein Dampfschiff auf stürmischer See."
           en: "Colour map of Africa and southern Europe with state borders and red shipping lines; at the bottom left a steamship on rough seas."
         caption:
-          de: "Afrika aus deutscher Sicht, 1914: eine Wandkarte mit Schiffslinien zwischen Hamburg und den Kolonien. Sie ist eine Quelle für die Sicht von Handel und Schifffahrt des Kaiserreichs. Von den Menschen vor Ort ist darauf nichts zu sehen."
-          en: "Africa from a German point of view, 1914: a wall map with shipping lines between Hamburg and the colonies. It is a source for the view of trade and shipping of the empire. The people living there do not appear on it."
+          de: "Diese Wandkarte von 1914 beantwortet die Frage: Wie sahen deutsche Händler und Reeder Afrika? Sie zeigt die Schiffslinien zwischen Hamburg und den Kolonien. Die Menschen, die dort lebten, sieht man nicht."
+          en: "This wall map of 1914 answers the question: how did German traders and shipowners see Africa? It shows the shipping lines between Hamburg and the colonies. You do not see the people who lived there."
         source:
           {
             de: "https://www.loc.gov/item/2021668660/ (Library of Congress, keine bekannten Rechte)",
@@ -201,22 +235,22 @@ blocks:
         options:
           - text:
               {
-                de: "Kaufleute erwarben Land und Verträge, danach stellte das Reich die Gebiete unter seinen Schutz",
-                en: "Merchants acquired land and treaties, then the empire placed the areas under its protection",
+                de: "Kaufleute erwarben Land und Verträge, danach stellte das Reich die Gebiete unter seine Herrschaft",
+                en: "Merchants acquired land and treaties, then the empire put the areas under its rule",
               }
             correct: true
             info:
               {
-                de: "So begann es in Südwestafrika mit Lüderitz.",
-                en: "That is how it began in the southwest with Lüderitz.",
+                de: "So begann es im Südwesten Afrikas mit dem Kaufmann Lüderitz.",
+                en: "That is how it began in the southwest of Africa with the merchant Lüderitz.",
               }
           - text:
               {
-                de: "Das Reich schickte Truppen, die Gebiete besetzten, und schloss danach Verträge mit den Herrschern",
+                de: "Das Reich schickte Truppen, die Gebiete besetzten, und schloss erst danach Verträge mit Herrschern",
                 en: "The empire sent troops who occupied areas, and then made treaties with the rulers",
               }
             correct: false
-            info: { de: "Am Anfang standen Händler, nicht das Heer.", en: "Traders came first, not the army." }
+            info: { de: "Am Anfang standen Kaufleute, nicht Soldaten.", en: "Merchants came first, not soldiers." }
           - text:
               {
                 de: "Afrikanische Herrscher baten das Reich um Schutz vor anderen Kolonialmächten",
@@ -225,12 +259,12 @@ blocks:
             correct: false
             info:
               {
-                de: "Die Bitte kam von Kaufleuten und Gesellschaften.",
-                en: "The request came from merchants and societies.",
+                de: "Um „Schutz“ baten deutsche Kaufleute und ihre Gesellschaften.",
+                en: "German merchants and their societies asked for “protection”.",
               }
         explanation:
-          de: "Die Aufteilung geschah über Verträge von Händlern und Beschlüsse in Berlin, ohne die Menschen vor Ort."
-          en: "The division came through traders' treaties and decisions in Berlin, without the people on the spot."
+          de: "Zuerst sicherten sich Kaufleute Land und Verträge. Dann beschloss die Regierung in Berlin, dort zu herrschen. Die Menschen vor Ort fragte sie nicht."
+          en: "First merchants secured land and treaties. Then the government in Berlin decided to rule there. It did not ask the people who lived there."
       - type: single-choice
         id: schutzgebiet
         text:
@@ -239,19 +273,26 @@ blocks:
         options:
           - text:
               {
-                de: "Die Kaufleute des Reichs und ihre Geschäfte, nicht die Menschen vor Ort",
-                en: "The merchants of the empire and their business, not the people on the spot",
+                de: "Die deutschen Kaufleute und ihre Geschäfte, nicht die Menschen vor Ort",
+                en: "The German merchants and their business, not the people who lived there",
               }
             correct: true
             info:
-              { de: "Das Wort „Schutz“ meint hier die Händler.", en: "The word “protection” means the traders here." }
+              {
+                de: "Mit „Schutz“ meint Bismarck hier Hilfe für die Kaufleute.",
+                en: "By “protection” Bismarck means help for the merchants here.",
+              }
           - text:
               {
                 de: "Die Menschen vor Ort vor Übergriffen durch andere europäische Mächte",
                 en: "The people on the spot from attacks by other European powers",
               }
             correct: false
-            info: { de: "Von ihnen ist in der Rede keine Rede.", en: "They are not mentioned in the speech." }
+            info:
+              {
+                de: "Die Menschen vor Ort erwähnt Bismarck in diesem Satz nicht.",
+                en: "Bismarck does not mention the people there in this sentence.",
+              }
           - text:
               {
                 de: "Händler und Menschen vor Ort, weil Handel allen nützt",
@@ -260,12 +301,12 @@ blocks:
             correct: false
             info:
               {
-                de: "Die Rede nennt nur die Untertanen des Reichs.",
-                en: "The speech names only the subjects of the empire.",
+                de: "Bismarck spricht nur von den Kaufleuten des Reichs.",
+                en: "Bismarck speaks only of the merchants of the empire.",
               }
         explanation:
-          de: "Wörter einer Quelle zeigen deren Absicht. Hier: Herrschaft als Schutz bezeichnen."
-          en: "The words of a source show its purpose. Here: calling rule protection."
+          de: "Die Wörter einer Quelle verraten ihre Absicht. Hier soll die Herrschaft wie Schutz klingen."
+          en: "The words of a source reveal its purpose. Here rule is meant to sound like protection."
       - type: matching
         id: kolonie-staat
         text:
@@ -283,8 +324,8 @@ blocks:
           - { de: Südafrika, en: South Africa }
           - { de: Kenia, en: Kenya }
         explanation:
-          de: "Südafrika und Kenia grenzten an die deutschen Kolonien, standen aber unter britischer Herrschaft."
-          en: "South Africa and Kenya bordered the German colonies, but were under British rule."
+          de: "Südafrika und Kenia grenzten an deutsche Kolonien. Sie gehörten aber nicht dazu, weil dort Großbritannien herrschte."
+          en: "South Africa and Kenya bordered German colonies. They did not belong to them, because Britain ruled there."
       - type: ordering
         id: erwerb-reihenfolge
         text:
@@ -292,14 +333,14 @@ blocks:
           en: "Put the events in the right order, the earliest first."
         items:
           - {
-              de: "Lüderitz kauft Land an der Küste Südwestafrikas",
-              en: "Lüderitz buys land on the coast of South West Africa",
+              de: "Lüderitz kauft Land an der Küste im Südwesten Afrikas",
+              en: "Lüderitz buys land on the coast in the southwest of Africa",
             }
           - {
-              de: "Togo und Kamerun werden unter die Herrschaft des Reichs gestellt",
-              en: "Togo and Cameroon are put under the rule of the empire",
+              de: "Das Reich stellt Togo und Kamerun unter seine Herrschaft",
+              en: "The empire puts Togo and Cameroon under its rule",
             }
-          - { de: "Deutsch-Ostafrika entsteht", en: "German East Africa comes into being" }
+          - { de: "Deutsch-Ostafrika kommt dazu", en: "German East Africa is added" }
           - { de: "Das Reich pachtet Kiautschou in China", en: "The empire leases Kiautschou in China" }
         explanation:
           de: "1883, 1884, 1885 und 1898."
@@ -318,8 +359,8 @@ blocks:
             correct: true
             info:
               {
-                de: "Die Gesellschaft bat, nicht die Herrscher vor Ort.",
-                en: "The society asked, not the rulers on the spot.",
+                de: "Die Gesellschaft bat um Schutz, nicht die Herrscher vor Ort.",
+                en: "The society asked for protection, not the rulers there.",
               }
           - text:
               {
@@ -329,16 +370,16 @@ blocks:
             correct: false
             info:
               {
-                de: "Der Text nennt die Gesellschaft als Bittsteller.",
-                en: "The text names the society as petitioner.",
+                de: "Laut dem Text bat die Gesellschaft um den Schutz.",
+                en: "According to the text, the society asked for protection.",
               }
           - text: { de: "Der Sultan von Sansibar für sein Reich", en: "The sultan of Zanzibar for his realm" }
             correct: false
             info:
               {
-                de: "Der Text grenzt die Gebiete vom Reich des Sultans ab.",
-                en: "The text sets the areas apart from the realm of the sultan.",
+                de: "Laut dem Text liegen die Gebiete außerhalb des Reichs des Sultans.",
+                en: "According to the text, the areas lie outside the realm of the sultan.",
               }
         explanation:
-          de: "Die Quelle zeigt die Sicht der Gesellschaft und des Kaisers."
-          en: "The source shows the view of the society and of the emperor."
+          de: "Der Schutzbrief zeigt nur, was die Gesellschaft und der Kaiser wollten, nicht die Sicht der Menschen vor Ort."
+          en: "The letter shows only what the society and the emperor wanted, not the view of the people there."
