@@ -41,17 +41,17 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Folgen der Kolonialzeit heute nennen und die Leitfrage des Kapitels mit Belegen beantworten.
 
-### Die Kolonialzeit ist nicht vorbei
+### Die Spuren der Kolonialzeit sind noch da
 
-Nach dieser Seite kannst du Folgen der Kolonialzeit heute nennen und die Leitfrage des Kapitels beantworten. Die Seite davor handelte vom Alltag im Kongo. Jetzt fragst du: Was davon spüren wir bis heute?
+Die Kolonialherrschaft brachte den Menschen Gewalt und Zwang, und sie hinterließ Spuren. Nach dieser Seite kannst du Folgen der Kolonialzeit von heute nennen und die Leitfrage des Kapitels beantworten.
 
 **Grenzen.** Viele Staatsgrenzen in Afrika gehen auf Linien zurück, die Europäer um 1900 zogen.
 
-**Straßennamen.** In vielen deutschen Städten tragen Straßen die Namen von Männern, die Kolonien eroberten. Menschen streiten darüber, ob das so bleiben soll.
+**Straßennamen.** In vielen deutschen Städten sind Straßen nach Männern benannt, die Kolonien eroberten. Ein Straßenname ehrt einen Menschen. Beim Erobern gab es aber Gewalt. Deshalb streiten Menschen darüber, ob man diese Männer weiter so ehren soll.
 
-**Museumsobjekte.** 1897 plünderten britische Soldaten die Stadt Benin im heutigen Nigeria (nicht der heutige Staat Benin). Tausende Kunstwerke aus Messing (einem Metall), die **Benin-Bronzen**, kamen nach Europa, auch in deutsche Museen. 2022 gab Deutschland das Eigentum an diesen Stücken an Nigeria zurück, und erste Stücke wurden zurückgegeben.
+**Kunstwerke in Museen.** 1897 plünderten britische Soldaten die Stadt Benin im heutigen Nigeria (nicht der heutige Staat Benin). So kamen Tausende Kunstwerke aus Messing (einem Metall), die **Benin-Bronzen**, nach Europa, auch in deutsche Museen. Die Stücke waren also geraubt. Deshalb gab Deutschland 2022 das Eigentum an seinen Stücken an Nigeria zurück: Seitdem gehören sie wieder Nigeria. Die ersten wurden schon übergeben.
 
-Interaktiv: Zeitstrahl der Neuzeit. Hervorgehoben ist der Imperialismus von 1880 bis 1914. Davor: Industrialisierung um 1850 und Reichsgründung 1871. Im Abschnitt: die Berliner Konferenz 1884.
+Interaktiv: Zeitstrahl der Neuzeit. Hervorgehoben sind die Kolonien in der Zeit des Imperialismus von 1880 bis 1914. Davor: Industrialisierung um 1850 und Reichsgründung 1871. Im Abschnitt: die Berliner Konferenz 1884.
 
 - **Benin-Bronzen**: Kunstwerke, vor allem aus Messing, aus dem Königreich Benin im heutigen Nigeria. Britische Soldaten nahmen sie 1897 mit.
 
@@ -63,7 +63,7 @@ Bild: Reliefplatte aus Messing mit der Figur eines Mannes mit Kopfschmuck, umgeb
 
 **Leitfrage: Warum teilten europäische Staaten um 1900 die Welt unter sich auf, und was bedeutete das für die Menschen dort?**
 
-Nutze, was du im Kapitel gelesen hast: Quellen von Kolonialherren, Stimmen aus Afrika und Indien und Spuren von heute.
+Für deine Antwort nutzt du, was du im Kapitel gelesen hast: Quellen der Kolonialmächte (der Staaten mit Kolonien), Stimmen aus Afrika und Indien und Spuren von heute. Zuerst prüfst du Belege. Du prüfst auch ein **Werturteil**, also ein Urteil darüber, ob etwas richtig oder falsch war. Dann beschreibst du die Lage in eigenen Worten.
 
 ### Übung
 
@@ -73,12 +73,14 @@ Nutze, was du im Kapitel gelesen hast: Quellen von Kolonialherren, Stimmen aus A
 
 - Aufgabe `heute-folgen` (unten)
 
+- Aufgabe `lage-und-gruende` (unten)
+
 ### Aufgabe spur-ursache
 
 - Aufgabe: Welche Spur von heute hat welchen Ursprung in der Kolonialzeit?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Fast gerade Staatsgrenzen in Afrika – Verträge der Kolonialmächte; Benin-Bronzen in Museen in Europa – Plünderung der Stadt Benin 1897; Streit um Straßennamen – Ehrung von Kolonialherren
-- Erklärung: Alle drei Spuren führen zu Entscheidungen von Europäern in der Kolonialzeit.
+- Lösung: Fast schnurgerade Linien trennen Staaten in Afrika – Europäer verteilten am Schreibtisch Land, das sie nicht kannten; Museen in Europa besitzen Messingplatten aus Westafrika – Britische Soldaten plünderten eine Königsstadt; Deutsche streiten über Schilder an Straßenecken – Man ehrte Männer, die fremde Länder erobert hatten
+- Erklärung: Die Grenzen gehen auf Verträge der Kolonialmächte zurück, die Messingplatten auf die Plünderung von 1897 und der Streit auf die Ehrung der Eroberer.
 - Link: [../?via=tutor#spur-ursache](../?via=tutor#spur-ursache)
 
 ### Aufgabe belege
@@ -87,11 +89,11 @@ Nutze, was du im Kapitel gelesen hast: Quellen von Kolonialherren, Stimmen aus A
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Kein afrikanischer Herrscher saß 1884/85 am Tisch der Berliner Konferenz. – Die Regeln wurden ohne die Betroffenen gemacht.
-  - ✓ Im Kongo hielten Wachposten Frauen fest, damit Männer Kautschuk lieferten. – Gewalt sicherte den Gewinn der Firmen.
+  - ✓ Im Kongo hielten Wachposten Frauen fest, damit Männer Kautschuk lieferten. – Die Firmen verdienten, weil Gewalt die Menschen zur Arbeit zwang.
   - ✓ Ferry sagte, Kolonien seien eine gute Geldanlage für reiche Länder. – Er nennt das Interesse seines Landes als Grund.
   - ✗ Äthiopien blieb unabhängig und wurde von keinem Staat angegriffen. – Italien griff Äthiopien an und verlor 1896 bei Adwa.
 - Lösung: Kein afrikanischer Herrscher saß 1884/85 am Tisch der Berliner Konferenz.; Im Kongo hielten Wachposten Frauen fest, damit Männer Kautschuk lieferten.; Ferry sagte, Kolonien seien eine gute Geldanlage für reiche Länder.
-- Erklärung: Gute Belege sind Quellen, die zeigen, wer entschied und wer die Folgen trug.
+- Erklärung: Gute Belege zeigen, wer entschied, wem es nützte und wer die Folgen trug.
 - Link: [../?via=tutor#belege](../?via=tutor#belege)
 
 ### Aufgabe urteilsart
@@ -101,9 +103,9 @@ Nutze, was du im Kapitel gelesen hast: Quellen von Kolonialherren, Stimmen aus A
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Ein Werturteil, das ich mit Quellen begründen muss – Es sagt, was richtig oder falsch war, und braucht Belege.
   - ✗ Eine Tatsache, die man in jeder Quelle gleich nachlesen kann – „Unrecht“ ist ein Urteil, keine Messung.
-  - ✗ Eine Meinung, die jede Seite gleich gut belegen kann – Ein Urteil gewichtet Belege und nennt die Sicht.
+  - ✗ Eine Meinung, die jede Seite gleich gut belegen kann – Belege sind nicht für jede Meinung gleich stark. Ein Urteil wägt sie ab und nennt die eigene Sicht.
 - Lösung: Ein Werturteil, das ich mit Quellen begründen muss
-- Erklärung: In Geschichte begründest du dein Urteil mit Quellen.
+- Erklärung: Im Fach Geschichte begründest du dein Urteil mit Quellen.
 - Link: [../?via=tutor#urteilsart](../?via=tutor#urteilsart)
 
 ### Aufgabe heute-folgen
@@ -111,9 +113,23 @@ Nutze, was du im Kapitel gelesen hast: Quellen von Kolonialherren, Stimmen aus A
 - Aufgabe: Welche Aussage über die Folgen der Kolonialzeit heute ist am besten begründet?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Grenzen, Museumsobjekte und Straßennamen gehen auf Entscheidungen der Kolonialzeit zurück – Alle drei Spuren führen zur Kolonialzeit.
-  - ✗ Folgen gibt es nur in Afrika, in Europa sind keine geblieben – Auch Museen und Straßennamen in Europa zeigen Folgen.
-  - ✗ Die Folgen sind verschwunden, seit die Kolonien unabhängig sind – Grenzen und Streit um Rückgabe wirken weiter.
-- Lösung: Grenzen, Museumsobjekte und Straßennamen gehen auf Entscheidungen der Kolonialzeit zurück
-- Erklärung: Die Folgen reichen bis heute.
+  - ✓ Was damals entschieden wurde, prägt noch heute Staaten in Afrika und Städte in Europa – Grenzen, Museen und Straßennamen zeigen das.
+  - ✗ Die Folgen treffen nur Afrika, in Europa erinnern bloß noch Geschichtsbücher daran – Auch Museen und Straßennamen in Europa zeigen Folgen.
+  - ✗ Mit der Unabhängigkeit zogen die Staaten neue Grenzen und beendeten so die Folgen – 1964 beschlossen die Staaten Afrikas, die alten Grenzen zu behalten.
+- Lösung: Was damals entschieden wurde, prägt noch heute Staaten in Afrika und Städte in Europa
+- Erklärung: Was in der Kolonialzeit geschah, wirkt bis heute.
 - Link: [../?via=tutor#heute-folgen](../?via=tutor#heute-folgen)
+
+### Aufgabe lage-und-gruende
+
+- Aufgabe: Beschreibe in eigenen Worten, wie die Lage beim Wettlauf um die Welt um 1900 war und was europäische Staaten dazu brachte, Kolonien zu erobern, und Menschen in den Kolonien dazu, sich zu wehren.
+- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
+  - P1 (Inhalt) Die europäischen Staaten waren Rivalen und wollten Rohstoffe, Märkte, Macht und Ansehen. Quelle: [/wettlauf/motive/#motive](../../../wettlauf/motive/#motive)
+  - P2 (Inhalt) Viele Europäer rechtfertigten die Herrschaft mit Rassismus. Quelle: [/wettlauf/motive/#motive](../../../wettlauf/motive/#motive)
+  - P3 (Inhalt) Die Menschen in den Kolonien wurden nicht gefragt und litten unter Zwang und Gewalt. Quelle: [/wettlauf/leben-unter-herrschaft/#erklaerung](../../../wettlauf/leben-unter-herrschaft/#erklaerung)
+  - P4 (Inhalt) Manche wehrten sich, weil sie keine fremde Herrschaft wollten, etwa Äthiopien. Quelle: [/wettlauf/berliner-konferenz/#stimme](../../../wettlauf/berliner-konferenz/#stimme)
+  - P5 (Form) Du schreibst ganze Sätze und verbindest sie mit weil oder deshalb.
+- Musterantwort: Um 1900 waren europäische Staaten Rivalen. Ihre Fabriken brauchten Rohstoffe und Käufer, und Kolonien galten als Zeichen von Macht. Deshalb wollte kein Staat zurückbleiben. Der Brite Rhodes hoffte außerdem, mit Kolonien Arbeitslosigkeit und Bürgerkrieg zu Hause zu verhindern. Viele Europäer behaupteten außerdem, sie seien anderen überlegen. So rechtfertigten sie die Herrschaft. Die Menschen in den Kolonien wurden nicht gefragt. Viele mussten unter Zwang und Gewalt arbeiten, und Geld floss aus Ländern wie Indien ab. Manche wehrten sich, weil sie frei bleiben wollten. Äthiopien siegte 1896 gegen Italien, und in Deutsch-Ostafrika kam es zum Maji-Maji-Krieg.
+- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
+- Link: [../?via=tutor#lage-und-gruende](../?via=tutor#lage-und-gruende)

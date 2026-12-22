@@ -43,11 +43,15 @@ Am Beispiel Kongo beschreiben, was Kolonialherrschaft für die Menschen bedeutet
 
 ### Ein Wachposten und gefangene Frauen
 
-Nach dieser Seite kannst du an einem Beispiel beschreiben, was Kolonialherrschaft für die Menschen bedeutete. **Kolonisierte** nennen wir die Menschen, die in einer Kolonie unter fremder Herrschaft lebten.
+**Was bedeutete die Kolonialherrschaft für die Menschen?** Nach dieser Seite kannst du das am Beispiel Kongo beschreiben. **Kolonisierte** nennen wir die Menschen, die in einer Kolonie unter fremder Herrschaft lebten.
 
-Der Kongo wurde 1885 zum „Kongo-Freistaat“. Der Name klingt frei, doch das Land gehörte dem belgischen König Leopold II. persönlich. 1904 legte Casement seinen Bericht vor, 1908 übernahm der belgische Staat das Land. Das Land lieferte Kautschuk für Reifen. 1903 reiste der britische Konsul (ein Vertreter seines Staates im Ausland) Roger Casement durch das Land. Dies ist ein Wortwechsel mit einem Wachposten einer Kautschukfirma. Der Wachposten war selbst ein Kongolese und arbeitete im Auftrag der Firma. Seine Antwort kennen wir nur über Casement:
+Ab 1885 hieß der Kongo „Kongo-Freistaat“. Der Name klingt frei, doch das Land gehörte dem belgischen König Leopold II. persönlich. Erst 1908 übernahm es der belgische Staat. Firmen verdienten dort an Kautschuk, aus dem man zum Beispiel Reifen machte.
 
-Interaktiv: Zeitstrahl der Neuzeit. Hervorgehoben ist der Imperialismus von 1880 bis 1914. Davor: Industrialisierung um 1850 und Reichsgründung 1871. Im Abschnitt: die Berliner Konferenz 1884.
+**Zwang zum Sammeln.** Deshalb verlangten sie und die Beamten von jedem Dorf eine bestimmte Menge. Wer sie nicht lieferte, wurde bestraft oder verlor Angehörige als **Geiseln** (Gefangene, mit denen man Druck macht).
+
+1903 reiste der britische Konsul (ein Vertreter seines Staates im Ausland) Roger Casement durch den Kongo. Er sprach mit einem Wachposten einer Kautschukfirma, der selbst Kongolese war. Seine Antworten kennen wir nur aus Casements Bericht:
+
+Interaktiv: Zeitstrahl der Neuzeit. Hervorgehoben sind die Kolonien in der Zeit des Imperialismus von 1880 bis 1914. Davor: Industrialisierung um 1850 und Reichsgründung 1871. Im Abschnitt: die Berliner Konferenz 1884.
 
 > Frage: Warum nehmt ihr die Frauen fest und nicht die Männer? – Antwort: Siehst du nicht? Würde ich die Männer festhalten, wer sollte dann den Kautschuk sammeln? Nehme ich ihre Frauen, wollen die Männer sie schnell zurückhaben, und der Kautschuk kommt rasch und in der richtigen Menge.
 >
@@ -57,9 +61,9 @@ Interaktiv: Zeitstrahl der Neuzeit. Hervorgehoben ist der Imperialismus von 1880
 
 ### Was das für die Menschen hieß
 
-Die Firmen und Beamten verlangten von jedem Dorf eine Menge Kautschuk. Wer sie nicht lieferte, wurde bestraft oder verlor Angehörige als **Geiseln**. **Vorsicht, brutal:** Casement berichtet auch von Menschen, denen Soldaten die Hand abgehauen hatten. Ein Junge erzählte ihm, er habe aus Angst, getötet zu werden, ganz still gelegen. Heute sind sich Historikerinnen und Historiker einig: Es gab sehr viel Gewalt. Wie viele Menschen starben, ist unter ihnen **strittig**; die Schätzungen gehen von etwa einer bis zu über zehn Millionen Toten. Fest steht nur: Es waren sehr viele.
+**Vorsicht, brutal:** Casement berichtet auch von Menschen, denen Soldaten die Hand abgehauen hatten. Ein Junge, der Gewalt überlebt hatte, erzählte ihm: Er habe sich nicht gerührt, weil er Angst hatte, getötet zu werden. Historikerinnen und Historiker sind sich einig, dass es sehr viel Gewalt gab. Wie viele Menschen starben, ist aber **strittig**. Die Schätzungen reichen von etwa einer bis zu über zehn Millionen Toten.
 
-Auch in anderen Kolonien litten die Menschen unter **Zwangsarbeit** und Steuern. Der britische Kolonialminister Joseph Chamberlain sagte 1901, man müsse die Menschen in Afrika zur Arbeit erziehen. Im englischen Original steht „natives“, ein Wort der Kolonialherren, das heute abwertend klingt:
+**Auch anderswo** litten die Menschen unter **Zwangsarbeit** und Steuern. Die Kolonialmächte wollten, dass die Menschen für sie arbeiteten. Der britische Kolonialminister Joseph Chamberlain begründete das 1901 so, als sei es zum Besten der Menschen. Das Original nennt die Menschen „natives“, ein heute abwertendes Wort:
 
 - **Zwangsarbeit**: Arbeit, die Menschen unter Drohung oder Gewalt leisten müssen und nicht frei wählen können.
 
@@ -67,7 +71,9 @@ Auch in anderen Kolonien litten die Menschen unter **Zwangsarbeit** und Steuern.
 >
 > – Joseph Chamberlain, Rede im britischen Unterhaus, 1901
 
-Mit einer Steuer, die man nur in Geld bezahlen konnte, wurden sie gezwungen, für Firmen zu arbeiten. Doch die Menschen leisteten Widerstand: Äthiopien besiegte Italien. In Deutsch-Ostafrika erhoben sich viele zwischen 1905 und 1907 im Maji-Maji-Aufstand.
+**Die Steuer als Zwang.** Manche Steuern konnten die Menschen nur mit Geld bezahlen. Um dieses Geld zu bekommen, mussten sie für Firmen arbeiten.
+
+**Widerstand.** Viele wollten die fremde Herrschaft nicht hinnehmen. In Deutsch-Ostafrika, einer Kolonie des Deutschen Reichs, kämpften sie zwischen 1905 und 1907 gegen die deutsche Herrschaft: im Maji-Maji-Krieg. Äthiopien hatte schon 1896 die Truppen Italiens besiegt und wurde damals keine Kolonie.
 
 - Aufgabe `sicht` (unten)
 
@@ -75,13 +81,15 @@ Bild: Schwarz-weiße Karikatur einer riesigen Schlange mit dem Kopf eines gekrö
 
 ### Wessen Sicht ist das?
 
-Kärtchen zum Wortwechsel mit dem Wachposten:
+Die Regierung des Kongo-Freistaats bestritt Teile von Casements Bericht. Viele Angaben sind aber durch andere Quellen belegt. Woher wissen wir, was der Wachposten sagte, und warum wurde es aufgeschrieben?
+
+Quellenkärtchen zum Wortwechsel mit dem Wachposten:
 - Frage | Antwort
 - Was? | Wortwechsel mit einem Wachposten, aufgeschrieben im Bericht
 - Wer? | Roger Casement, britischer Konsul, Reise 1903, Bericht 1904
 - Für wen? | Für die britische Regierung und die Öffentlichkeit
-- Warum? | Er wollte Missstände belegen. Der Bericht half, den Kongo zu verändern.
-- Absichtlich oder zufällig überliefert? | Tradition: Er schrieb den Bericht, damit er gelesen wird.
+- Warum? | Er wollte Missstände (schlimme Zustände) belegen. Der Bericht half, den Kongo zu verändern.
+- Absichtlich oder zufällig überliefert? | Absichtlich überliefert (Fachwort: Tradition): Er schrieb den Bericht, damit andere ihn lesen.
 
 ### Übung
 
@@ -94,19 +102,19 @@ Kärtchen zum Wortwechsel mit dem Wachposten:
 - Aufgabe: Im Kongo nahmen Wachposten Frauen fest. Warum taten sie das nach den Worten des Wachpostens?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Männer sollten aus Sorge um ihre Frauen schneller Kautschuk liefern – Er sagt es ausdrücklich: Die Männer wollten ihre Frauen zurück.
+  - ✓ Männer sollten aus Sorge um ihre Frauen schneller Kautschuk liefern – Er sagt es ausdrücklich: Die Männer wollten ihre Frauen zurück und sammelten deshalb.
   - ✗ Frauen sollten den Kautschuk selbst sammeln, weil Männer fehlten – Er sagt, Kautschuk sammeln sei Männerarbeit.
   - ✗ Die Firma wollte die Frauen als Arbeiterinnen für die Station gewinnen – Davon sagt er in diesem Wortwechsel nichts.
 - Lösung: Männer sollten aus Sorge um ihre Frauen schneller Kautschuk liefern
-- Erklärung: Das Festhalten von Angehörigen zwang Menschen zur Arbeit.
+- Erklärung: Weil die Firma Angehörige festhielt, mussten Menschen arbeiten.
 - Link: [../?via=tutor#geiseln](../?via=tutor#geiseln)
 
 ### Aufgabe sicht
 
 - Aufgabe: Wessen Sicht gibt jede Aussage wieder?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: „Wir müssen sie lehren zu arbeiten.“ – Ein britischer Kolonialminister; „Wer sollte sonst den Kautschuk sammeln?“ – Ein Wachposten einer Kautschukfirma; Er lag still und hoffte, nicht getötet zu werden. – Ein Junge, der Gewalt überlebte
-- Erklärung: Jede Aussage hat einen Sprecher und einen Zweck. Das gehört zum Lesen von Quellen.
+- Lösung: „… müssen wir sie lehren zu arbeiten.“ – Ein britischer Kolonialminister; „Wer sollte dann den Kautschuk sammeln?“ – Ein Wachposten einer Kautschukfirma; Er rührte sich nicht, weil er Angst hatte, getötet zu werden. – Ein Junge, der Gewalt überlebte
+- Erklärung: Jede Aussage hat einen Sprecher und einen Zweck. Darauf achtest du, wenn du Quellen liest.
 - Link: [../?via=tutor#sicht](../?via=tutor#sicht)
 
 ### Aufgabe kongo-reihenfolge
@@ -114,7 +122,7 @@ Kärtchen zum Wortwechsel mit dem Wachposten:
 - Aufgabe: Bringe die Ereignisse zum Kongo in die richtige Reihenfolge, das früheste zuerst.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
 - Lösung: 1. Leopold II. erhält den Kongo als eigenen Besitz, 2. Casement legt seinen Bericht vor, 3. Der belgische Staat übernimmt den Kongo
-- Erklärung: 1885 Leopold II., 1904 der Bericht, 1908 der belgische Staat.
+- Erklärung: Leopold II. erhielt den Kongo 1885. Casement legte 1904 seinen Bericht vor. 1908 übernahm der belgische Staat das Land.
 - Link: [../?via=tutor#kongo-reihenfolge](../?via=tutor#kongo-reihenfolge)
 
 ### Aufgabe kritik
@@ -127,5 +135,5 @@ Kärtchen zum Wortwechsel mit dem Wachposten:
   - ✗ Ein Bericht eines Konsuls ist immer ganz neutral. – Jeder Bericht hat einen Verfasser und einen Zweck.
   - ✗ Weil er Brite war, darf man ihm nichts glauben. – Viele Angaben sind durch andere Quellen belegt.
 - Lösung: Er schrieb ihn für die britische Regierung, um Missstände zu belegen.; Die Regierung des Kongo-Freistaats (König Leopold II.) bestritt Teile davon.
-- Erklärung: Quellenkritik heißt: Verfasser, Zweck und andere Quellen prüfen, ohne alles zu glauben oder alles abzulehnen.
+- Erklärung: Quellenkritik heißt: Du prüfst Verfasser, Zweck und andere Quellen. Du glaubst nicht alles und lehnst nicht alles ab.
 - Link: [../?via=tutor#kritik](../?via=tutor#kritik)

@@ -39,29 +39,31 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 ## Context: the page “Africa is divided up: borders drawn with a ruler”
 
-Show on a map how Africa was divided up between 1880 and 1914, and name the effects on borders today.
+Describe how Africa was divided up between 1880 and 1914, and name the effects on borders today.
 
 ### A continent is shared out
 
-After this page you can describe how Africa was divided up between 1880 and 1914. On the page before you got to know the Berlin Conference. Here you see what happened afterwards.
+At the Berlin Conference of 1884/85 the colonial powers (states with colonies) agreed rules. Then the race for Africa began. After this page you can describe how Africa was divided up between 1880 and 1914.
 
 - Exercise `unabhaengig` (below)
 
-### The ruler in the mind
+### Borders as if drawn with a ruler
 
-Switch to **about 1914**. Britain and France have the largest areas; Belgium (Congo), the German Empire, Portugal and Italy (for example Libya) come in as well. Ethiopia and Liberia are not coloured: they stayed independent.
+**Who got what?** About 1914 Britain and France had the largest areas. Belgium (Congo), the German Empire, Portugal and Italy (for example Libya) had colonies too. Only Ethiopia and Liberia stayed independent.
 
-Many borders were drawn in Europe at a desk, often **straight as with a ruler**. The British prime minister Lord Salisbury himself said about it in 1890. Note: many people lived there, he just did not know them or their land.
+**Borders from a desk.** Europeans drew many borders at desks in Europe, often **straight as with a ruler**. The colonial powers made treaties about them with each other, often without knowing the land. Someone who does not know a land can easily just draw a straight line on the map. The British prime minister (head of government) Lord Salisbury spoke about this himself in 1890:
 
 > We have been engaged in drawing lines upon maps where no white man's feet have ever trod. We have been giving away mountains and rivers and lakes to each other, only hindered by the small impediment that we never knew exactly where the mountains and rivers and lakes were.
 >
 > – Lord Salisbury, Speech in London, as passed down; wording not checked against the original, 1890
 
-Who is not asked here? The people who lived there. Communities were split by new borders, others were joined in one colony although little connected them.
+**Nobody asked the people who lived there.** So new borders cut some communities apart. Others ended up in the same colony although little connected them.
 
 ### Effects today
 
-Today there are over 50 states in Africa. Many borders go back to colonial times. When the states became independent they faced a choice: they could draw new borders, which would have caused disputes, or keep the old ones. In 1964 the states of Africa agreed in the Organisation of African Unity to keep the borders from colonial times. Conflicts today have many causes; the borders are only one of them.
+**Why do the borders still exist?** Today there are over 50 states in Africa. Many of their borders date from colonial times. When the states became independent they had to choose: draw new borders or keep the old ones. New borders would have caused disputes. So in 1964 the states of Africa agreed in the Organisation of African Unity (an association of these states) to keep the old borders.
+
+Conflicts today have many causes. The borders are only one of them.
 
 ### Practice
 
@@ -77,14 +79,14 @@ Today there are over 50 states in Africa. Many borders go back to colonial times
 
 ### Exercise unabhaengig
 
-- Task: Compared with the map of about 1880: What does the map of about 1914 mainly show?
+- Task: About 1880 European states held mainly coastal strips in Africa. By about 1914 only Ethiopia and Liberia were still independent there. How did this happen?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Most of Africa was divided up in a little over thirty years – It happened that fast, after the Berlin Conference.
-  - ✗ The division went on in small even steps since the Middle Ages – Until 1880 it was only a fraction.
-  - ✗ Between 1880 and 1914 the colonial powers gave up large areas again – The areas grew, they did not shrink.
-- Solution: Most of Africa was divided up in a little over thirty years
-- Explanation: Between 1880 and 1914 Africa was almost entirely divided up.
+  - ✓ After the conference the states pushed from the coasts far inland – Each state wanted to secure land before a rival did.
+  - ✗ The conference shared out the inland on a map in 1884/85 – The conference only laid down rules and did not divide up Africa.
+  - ✗ African rulers gave up their lands voluntarily after the conference – The people there were not asked, and some fought back.
+- Solution: After the conference the states pushed from the coasts far inland
+- Explanation: In a little over thirty years almost all of Africa was divided up.
 - Link: [../?via=tutor#unabhaengig](../?via=tutor#unabhaengig)
 
 ### Exercise groesste
@@ -112,11 +114,11 @@ Today there are over 50 states in Africa. Many borders go back to colonial times
 - Task: Why do many borders in Africa run almost straight?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ They were made in Europe from maps, not from the areas of the people – Salisbury himself said that lines were drawn on maps.
+  - ✓ Europeans drew them from maps, not from the areas of the people there – Salisbury himself said that lines were drawn on maps.
   - ✗ They followed the borders of old African kingdoms, merely straightened – Old kingdoms were often cut apart.
   - ✗ They were negotiated by African rulers with the Europeans – African rulers were not at the table.
-- Solution: They were made in Europe from maps, not from the areas of the people
-- Explanation: The borders came from treaties between the colonial powers.
+- Solution: Europeans drew them from maps, not from the areas of the people there
+- Explanation: The borders arose because the colonial powers made treaties with each other.
 - Link: [../?via=tutor#lineal](../?via=tutor#lineal)
 
 ### Exercise grenzen-aendern
@@ -128,7 +130,7 @@ Today there are over 50 states in Africa. Many borders go back to colonial times
   - ✗ They thought the borders fair because they reflected old communities – The borders often split communities.
   - ✗ The former colonial powers demanded it as a condition of independence – It was a decision of the African states themselves.
 - Solution: They wanted to avoid disputes and wars over new borders
-- Explanation: They decided for themselves how to deal with this legacy.
+- Explanation: The states of Africa decided for themselves how to deal with this legacy of colonial times.
 - Link: [../?via=tutor#grenzen-aendern](../?via=tutor#grenzen-aendern)
 
 ### Exercise afrika-reihenfolge
@@ -136,5 +138,5 @@ Today there are over 50 states in Africa. Many borders go back to colonial times
 - Task: Put these events in the right order, the earliest first.
 - Answer format: put the items in the right order (the app shows them shuffled)
 - Solution: 1. The Berlin Conference sets rules for the race for Africa, 2. Ethiopia defeats the troops of Italy, 3. Italy conquers Libya, 4. The states of Africa decide to keep the borders
-- Explanation: Berlin 1884/85, Adwa 1896, Libya 1911/12, decision of the African states 1964.
+- Explanation: The Berlin Conference met in 1884/85. The battle of Adwa was in 1896. Italy conquered Libya in 1911/12. The African states took their decision in 1964.
 - Link: [../?via=tutor#afrika-reihenfolge](../?via=tutor#afrika-reihenfolge)

@@ -45,23 +45,23 @@ Show the colonies of the German Empire on a map and explain how the empire acqui
 
 **Key question of the chapter: What did German colonial rule mean for the people there, and how do we deal with it today?**
 
-After this page you can show which colonies the German Empire had, and describe how it got them. In the chapter before you saw that European states divided Africa and other areas among themselves. Now it is about the German Empire.
+After this page you can show which colonies the German Empire had, and describe how it got them. From the chapter before you know: European states divided Africa and other areas among themselves.
 
-The German Empire called its colonies “**protectorates**” (“Schutzgebiete”). The word is the language of the colonial rulers: their rule was meant to look like protection. That is why we use it only in quotation marks.
+The empire called its colonies “**protectorates**” (“Schutzgebiete”). The word is the language of the colonial rulers: their rule was meant to look like protection. That is why we use it only in quotation marks.
 
-**Note:** This chapter deals with violence, war and a genocide. On the page about that genocide, the people affected speak first.
+**Note:** This chapter deals with violence, war and a genocide. About it you hear the people affected first.
 
 The timeline answers the question: when did the German Empire have colonies?
 
 Interactive: Timeline of modern times. Highlighted are the German colonies from 1884 to 1919. Before: the German Empire in 1871 and the race for the world from 1880. Inside: 1904 war against the Herero and Nama, 1905 Maji Maji war.
 
-The map answers the question: where were the colonies of the German Empire, and which were added after 1885?
+The map answers the question: where were the colonies of the German Empire, and which were added after 1885? It shows the areas only roughly, Kiautschou larger than in reality.
 
 Interactive: Map of Africa, Asia and the Pacific with the German colonies. By 1885: Togo, Cameroon, German South West Africa, German East Africa and parts of New Guinea. About 1914 also Kiautschou in China and islands in the Pacific.
 
 ### How the empire came by colonies
 
-**Merchants press.** Chancellor Bismarck, the head of the government, did not want colonies at first. But German merchants pressed him, because they did business overseas and wanted the empire to protect it. In the end Bismarck said yes to this protection.
+**Merchants press.** Chancellor Bismarck, the head of the government, did not want colonies at first. But German merchants pressed him, because they did business overseas and wanted the empire to protect it.
 
 **The first colonies.** The Bremen merchant Adolf Lüderitz bought land on the coast in the southwest of Africa in 1883. In 1884 the empire put his area under its rule. Togo and Cameroon followed in 1884 as well. In 1885 German East Africa was added, where the society of Carl Peters had acquired land.
 
@@ -69,9 +69,7 @@ Interactive: Map of Africa, Asia and the Pacific with the German colonies. By 18
 
 **The people there.** There were treaties with African leaders, but they were often unclear. Nobody asked whether the people wanted to live under German rule.
 
-**Today.** German South West Africa lies in today's Namibia, German East Africa in today's Tanzania, Rwanda and Burundi. The map shows the areas only roughly, Kiautschou larger than in reality.
-
-**How did the rulers justify this?** Two texts from the time show it: a speech by Bismarck in the Reichstag, the German parliament, and a letter of protection. That is a document in which Emperor Wilhelm I promised a society his “protection”.
+**How did the rulers justify this?** This is shown by a speech by Bismarck in the Reichstag, the German parliament, and a letter of protection: a document in which Emperor Wilhelm I promised a society “protection”.
 
 > And I say yes to that, though with less certainty from the point of view of expediency – I cannot foresee what will come of it – but with absolute certainty from the point of view of the duty of the state.
 >
@@ -83,7 +81,7 @@ Interactive: Map of Africa, Asia and the Pacific with the German colonies. By 18
 
 **In plain words:** Bismarck says: I do not know whether colonies pay off. But the state must protect its merchants. So he agreed despite his doubts. The letter of protection says: the society asked for protection, and the emperor now rules over these areas.
 
-The table answers the question: who speaks in the two texts, to whom – and who does not get a say?
+The table shows: who speaks to whom, and who is missing?
 
 Source card for the letter of protection and the speech:
 - Question | Answer

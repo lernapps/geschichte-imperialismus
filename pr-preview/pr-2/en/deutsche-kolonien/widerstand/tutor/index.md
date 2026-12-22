@@ -45,7 +45,7 @@ Describe how people in the German colonies resisted, with Witbooi's words and th
 
 **Note:** This page is also about war. There are no pictures of violence.
 
-After this page you can describe with two examples how people in the German colonies resisted, that is, fought against the rule. The page before was about the war against the Herero and Nama.
+After this page you can describe with two examples how people in the German colonies resisted, that is, fought against the rule.
 
 The timeline answers the question: when did these struggles happen?
 
@@ -55,7 +55,7 @@ Picture: Black-and-white photo of an older man in a light hat and dark jacket st
 
 **The offer.** Hendrik Witbooi was a Kaptein, the chief of a Nama group. In 1892 a German representative offered him “protection”. That would have meant: the German Empire rules over him. Witbooi wrote his reply in his diary, in Dutch (Cape Dutch).
 
-A short excerpt in the original follows, below it our own translation. Experts have not checked it. “Stand under” means: being under another's protection.
+Experts have not checked our translation below the original. “Stand under” means: being under another's protection.
 
 > “… want hy staat onder, en al wat onderstaan, is maar een onderdaan, van dien, die hem bescherm […] en deze Afrika is een land van ons rooi hoofden.” Our translation: “… for whoever stands under, is only a subject of the one who protects him […] and this Africa is a land of us red chiefs.”
 >
@@ -65,7 +65,7 @@ A short excerpt in the original follows, below it our own translation. Experts h
 
 **War and submission.** The Germans wanted Witbooi to accept their rule. So the German troops (they were called the “Schutztruppe”, protection force) fought him in 1893 and 1894, first under Captain von François, then under Leutwein. In 1894 Witbooi submitted.
 
-**Ten years later.** In October 1904 Witbooi wrote to Leutwein that he had stood ten years under German law. In that time many people in Africa had died without being guilty. Then he took up arms himself. He died in 1905.
+**Ten years later.** In October 1904 Witbooi wrote to Leutwein that he had stood ten years under German law. In that time many people in Africa had died without being guilty. Then he took up arms himself.
 
 ### The Maji Maji war in German East Africa
 
@@ -78,8 +78,6 @@ A short excerpt in the original follows, below it our own translation. Experts h
 **The results.** German troops attacked not only fighters but also fields and stores, that is, the food. That is why a famine followed. Research estimates the dead at at least 75,000, higher estimates up to 300,000.
 
 **A gap.** There are statements of participants in archives and books. But we could not check any wording and therefore show none.
-
-**Remembering.** In 2023 the federal president visited the Maji Maji museum in Songea in Tanzania. The next page is about that.
 
 ### Practice
 

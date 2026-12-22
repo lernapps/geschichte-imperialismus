@@ -39,29 +39,31 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Die Berliner Konferenz: Wer saß am Tisch?“
 
-Die Berliner Konferenz 1884/85 mit der Frage lesen, wer mitentschied und wer nicht, und eine Bildquelle prüfen.
+Bei der Berliner Konferenz 1884/85 fragen, wer mitentschied und wer nicht, und eine Bildquelle prüfen.
 
 ### Ein Tisch in Berlin
 
-Nach dieser Seite kannst du erklären, wie Europa Afrika aufteilte, und auch sagen, wer dabei fehlte. Die Seite davor hat gezeigt, was die Staaten wollten. Jetzt geht es um ein Treffen im Winter 1884/85.
+Europäische Staaten wollten Kolonien, und sie waren dabei Rivalen. Deshalb brauchten sie Regeln für ihren Wettstreit um Afrika. Darum ging es bei einem Treffen im Winter 1884/85. Nach dieser Seite kannst du erklären, wie Europa Afrika aufteilte und wer dabei nicht gefragt wurde.
 
-Der deutsche Reichskanzler Otto von Bismarck leitete in Berlin eine Konferenz, zu der Deutschland und Frankreich 14 Staaten einluden: europäische Staaten, das Osmanische Reich und die USA. Die Berliner Konferenz tagte vom 15. November 1884 bis zum 26. Februar 1885. Das Bild unten ist ein zeitgenössischer Stich.
+Der deutsche Reichskanzler (Chef der Regierung) Otto von Bismarck leitete in Berlin eine Konferenz. Deutschland und Frankreich hatten dazu eingeladen. 14 Staaten nahmen teil: europäische Staaten, das Osmanische Reich (um die heutige Türkei) und die USA. Die Berliner Konferenz tagte vom 15. November 1884 bis zum 26. Februar 1885.
 
-Interaktiv: Zeitstrahl der Neuzeit. Hervorgehoben ist der Imperialismus von 1880 bis 1914. Davor: Industrialisierung um 1850 und Reichsgründung 1871. Im Abschnitt: die Berliner Konferenz 1884.
+Interaktiv: Zeitstrahl der Neuzeit. Hervorgehoben sind die Kolonien in der Zeit des Imperialismus von 1880 bis 1914. Davor: Industrialisierung um 1850 und Reichsgründung 1871. Im Abschnitt: die Berliner Konferenz 1884.
 
-Bild: Schwarz-weißer Stich von Männern in Anzügen und Uniformen an einem langen Tisch vor einer großen Afrikakarte. Es sind nur Europäer zu sehen. Bildunterschrift: Die Berliner Konferenz 1884/85, Holzstich nach einer Zeichnung von Adalbert von Rößler. Das Bild ist eine Darstellung der Zeit für Zeitungsleser in Europa. Es zeigt Vertreter europäischer Mächte vor einer Afrikakarte, aber keine Afrikaner.
+Bild: Schwarz-weißer Stich von Männern in Anzügen und Uniformen an einem langen Tisch vor einer großen Afrikakarte. Es sind nur Europäer zu sehen. Bildunterschrift: Die Berliner Konferenz 1884/85, Holzstich nach einer Zeichnung von Adalbert von Rößler. Das Bild ist eine Quelle der Zeit, gemacht für Zeitungsleser in Europa. Es zeigt Vertreter europäischer Staaten vor einer Afrikakarte, aber keine Afrikaner.
 
 - Aufgabe `wer-fehlte` (unten)
 
 ### Was die Konferenz beschloss
 
-Die Konferenz teilte Afrika **nicht** auf einer Karte auf. Sie legte Spielregeln fest. Der Handel auf den Flüssen Kongo und Niger sollte frei sein. Und: Ein Staat durfte Küstengebiet nur beanspruchen, wenn er es **wirklich besetzte** („effektive Besetzung“). Danach rannten die Staaten los, um ins Landesinnere zu kommen und Land zu sichern. Außerdem erkannte sie den Kongo als Besitz des belgischen Königs Leopold II. an. Der Wettlauf um Afrika begann.
+**Spielregeln statt Aufteilung.** Die Konferenz teilte Afrika **nicht** auf einer Karte auf. Die Staaten vereinbarten Regeln. Der Handel auf den Flüssen Kongo und Niger sollte frei sein. Ein Staat durfte Küstengebiet nur beanspruchen, wenn er es **wirklich besetzte** („effektive Besetzung“). Außerdem erkannte die Konferenz den Kongo als Besitz des belgischen Königs Leopold II. an.
+
+**Die Folge: ein Wettlauf.** Danach wollte jeder Staat der erste sein. Auch das Land hinter den Küsten wollten die Staaten haben. Deshalb drängten sie ins Landesinnere, um es sich zu sichern.
 
 - Aufgabe `beschluesse` (unten)
 
 ### Eine Stimme aus Afrika
 
-Äthiopien war ein altes Reich. Sein Kaiser Menelik II. wusste, was Europa vorhatte. 1891 schrieb er an die europäischen Mächte. Dieser Satz wird oft zitiert:
+**Menelik II. wollte unabhängig bleiben.** Äthiopien war ein altes Reich. Sein Kaiser Menelik II. wusste, was Europa vorhatte. Er wollte sein Land nicht aufteilen lassen. Deshalb schrieb er 1891 an die europäischen Kolonialmächte (Staaten mit Kolonien). Dieser Satz wird oft zitiert:
 
 Bild: Schwarz-weiß-Foto eines Mannes mit hoher Krone und reich verziertem Mantel, der auf einem Thron sitzt und einen Stab hält. Bildunterschrift: Menelik II., Kaiser von Äthiopien, im Krönungsornat. Das Foto ist ein Herrscherbild und zeigt, wie er gesehen werden wollte.
 
@@ -69,25 +71,29 @@ Bild: Schwarz-weiß-Foto eines Mannes mit hoher Krone und reich verziertem Mante
 >
 > – Menelik II., Rundschreiben an die europäischen Mächte, 1891
 
-Menelik hielt Wort. 1896 besiegte sein Heer bei Adwa die Truppen Italiens, das Äthiopien beherrschen wollte. Äthiopien blieb unabhängig, bis Italien es 1935 angriff und 1936 besetzte. Menelik eroberte allerdings selbst Gebiete von Nachbarvölkern. Liberia, gegründet von befreiten versklavten Menschen aus Amerika und lange von deren Nachkommen regiert, war das andere Land, das nicht Kolonie wurde.
+**Menelik hielt Wort.** Italien wollte Äthiopien beherrschen. Doch 1896 besiegte Meneliks Heer bei Adwa die italienischen Truppen. Deshalb blieb Äthiopien unabhängig, bis Italien es 1935 angriff und 1936 besetzte. Allerdings eroberte Menelik auch selbst Gebiete von Nachbarvölkern.
+
+Außer Äthiopien wurde nur **Liberia** nicht zur Kolonie. Gegründet hatten es befreite versklavte Menschen aus Amerika, und lange regierten dort ihre Nachkommen.
 
 - Aufgabe `aethiopien` (unten)
 
-Bild: Farbige Zeichnung eines gekrönten Reiters auf einem weißen Pferd mit Soldaten in einer Berglandschaft. Bildunterschrift: Menelik II. bei Adwa 1896, Titelbild der französischen Zeitung Le Petit Journal von Fortuné Méaulle. Das Bild ist eine Darstellung für Leser in Frankreich und stellt ihn idealisiert dar.
+Bild: Farbige Zeichnung eines gekrönten Reiters auf einem weißen Pferd mit Soldaten in einer Berglandschaft. Bildunterschrift: Menelik II. bei Adwa 1896, Titelbild der französischen Zeitung Le Petit Journal von Fortuné Méaulle. Es wurde für Leser in Frankreich gezeichnet und zeigt ihn schöner und heldenhafter, als ein Foto es täte (idealisiert).
 
 ### Ein Bild von damals prüfen
 
-**Bildquelle:** 1892 erschien in der britischen Zeitschrift „Punch“ eine Karikatur von Edward Linley Sambourne. Sie zeigt Cecil Rhodes als Riesen, der mit einem Fuß in Kapstadt und mit dem anderen in Kairo steht und ein Telegrafenkabel durch Afrika spannt. Es wurde für Leser in Großbritannien gedruckt. Es ist eine **Darstellung** der Sicht eines Zeichners. Es zeigt nicht, wie Afrika war.
+**Wie sah ein britischer Zeichner den Wettlauf?** 1892 erschien in der britischen Zeitschrift „Punch“ eine Karikatur, also eine Zeichnung, die übertreibt. Edward Linley Sambourne zeigt Cecil Rhodes, den du schon kennst, als Riesen. Mit einem Fuß steht Rhodes in Kapstadt, mit dem anderen in Kairo, und er spannt ein Telegrafenkabel durch Afrika.
 
 Bild: Karikatur eines Mannes mit Gewehr, der breitbeinig über Afrika steht und ein Telegrafenkabel in den Händen hält. Bildunterschrift: „The Rhodes Colossus“, Karikatur von Edward Linley Sambourne, Punch, 10. Dezember 1892. Eine Bildquelle der Zeit. Sie zeigt die Sicht eines Briten für britische Leser.
 
-Kärtchen zur Karikatur:
+Wer zeichnete die Karikatur, für wen und warum? Das zeigt das Quellenkärtchen.
+
+Quellenkärtchen zur Karikatur:
 - Frage | Antwort
 - Was? | Karikatur: Rhodes als Riese über Afrika
 - Wer? Wann? | Edward Linley Sambourne, 1892
 - Für wen? | Leser einer britischen Zeitschrift
 - Warum? | Sie macht sich über Rhodes' Plan lustig und zeigt ihn zugleich als mächtig.
-- Absichtlich oder zufällig überliefert? | Tradition: Sie wurde für Leser gemacht.
+- Absichtlich oder zufällig überliefert? | Absichtlich überliefert (Fachwort: Tradition): Sie wurde für Leser gemacht.
 
 ### Übung
 
@@ -100,10 +106,10 @@ Kärtchen zur Karikatur:
 - Aufgabe: Wer entschied auf der Berliner Konferenz 1884/85 über Regeln für Afrika mit, und wer nicht?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Europäische Staaten, die USA und das Osmanische Reich, aber keine Herrscher Afrikas – Kein afrikanisches Reich war eingeladen.
-  - ✗ Europäische Staaten und wichtige Herrscher Afrikas, aber ohne die USA – Die USA waren dabei, die Herrscher Afrikas nicht.
+  - ✓ Europäische Staaten, die USA und das Osmanische Reich, aber keine afrikanischen Herrscher – Kein afrikanisches Reich war eingeladen.
+  - ✗ Europäische Staaten und wichtige afrikanische Herrscher, aber ohne die USA – Die USA waren dabei, afrikanische Herrscher nicht.
   - ✗ Nur Staaten mit Kolonien in Afrika, ohne USA und Osmanisches Reich – Es kamen auch Staaten ohne Kolonien dort, etwa die USA.
-- Lösung: Europäische Staaten, die USA und das Osmanische Reich, aber keine Herrscher Afrikas
+- Lösung: Europäische Staaten, die USA und das Osmanische Reich, aber keine afrikanischen Herrscher
 - Erklärung: Über Afrika wurde ohne die Menschen in Afrika beraten.
 - Link: [../?via=tutor#wer-fehlte](../?via=tutor#wer-fehlte)
 
@@ -117,7 +123,7 @@ Kärtchen zur Karikatur:
   - ✗ Afrikanische Herrscher bekamen ein Mitspracherecht. – Sie waren nicht eingeladen.
   - ✗ Afrika wurde Land für Land genau aufgeteilt. – Die Aufteilung geschah erst danach, durch Verträge und Besetzung.
 - Lösung: Der Handel auf Kongo und Niger sollte frei sein.; Küstengebiet beanspruchen durfte nur, wer es wirklich besetzte.
-- Erklärung: Die Konferenz setzte Spielregeln. Die Aufteilung folgte danach.
+- Erklärung: Die Konferenz legte nur Spielregeln fest. Aufgeteilt wurde Afrika erst danach.
 - Link: [../?via=tutor#beschluesse](../?via=tutor#beschluesse)
 
 ### Aufgabe aethiopien
@@ -129,7 +135,7 @@ Kärtchen zur Karikatur:
   - ✗ Die Berliner Konferenz hatte das Land ausdrücklich unter Schutz gestellt – Die Konferenz hat Afrikas Herrscher gar nicht beteiligt.
   - ✗ Kein europäischer Staat wollte das arme Land und griff es je an – Italien griff an und verlor bei Adwa.
 - Lösung: Ein starkes Heer unter Menelik II. besiegte 1896 Italiens Truppen
-- Erklärung: Widerstand und ein starkes Heer waren entscheidend.
+- Erklärung: Äthiopien leistete Widerstand, und sein starkes Heer konnte gewinnen.
 - Link: [../?via=tutor#aethiopien](../?via=tutor#aethiopien)
 
 ### Aufgabe karikatur-fehlt
@@ -148,6 +154,6 @@ Kärtchen zur Karikatur:
 
 - Aufgabe: Bringe die Ereignisse in die richtige Reihenfolge, das früheste zuerst.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Die Berliner Konferenz tagt, 2. Menelik II. schreibt an die europäischen Mächte, 3. Äthiopien siegt bei Adwa, 4. Der Erste Weltkrieg beginnt
-- Erklärung: Berlin 1884/85, Meneliks Brief 1891, Adwa 1896, der Krieg 1914.
+- Lösung: 1. Die Berliner Konferenz tagt, 2. Menelik II. schreibt an die europäischen Kolonialmächte, 3. Äthiopien siegt bei Adwa, 4. Der Erste Weltkrieg beginnt
+- Erklärung: Die Berliner Konferenz tagte 1884/85. Menelik schrieb 1891. Die Schlacht bei Adwa war 1896. Der Erste Weltkrieg begann 1914.
 - Link: [../?via=tutor#reihenfolge](../?via=tutor#reihenfolge)

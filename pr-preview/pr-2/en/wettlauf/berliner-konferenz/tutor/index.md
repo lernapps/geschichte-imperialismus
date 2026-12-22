@@ -43,25 +43,27 @@ Read the Berlin Conference of 1884/85 by asking who took part in the decisions a
 
 ### A table in Berlin
 
-After this page you can explain how Europe divided Africa, and also say who was missing. The page before showed what the states wanted. Now it is about a meeting in the winter of 1884/85.
+European states wanted colonies, and they were rivals. So they needed rules for their competition for Africa. A meeting in the winter of 1884/85 dealt with this. After this page you can explain how Europe divided Africa and who was not asked.
 
-The German chancellor Otto von Bismarck led a conference in Berlin to which Germany and France invited 14 states: European states, the Ottoman Empire and the USA. The Berlin Conference met from 15 November 1884 to 26 February 1885. The picture below is a contemporary engraving.
+The German chancellor (head of government) Otto von Bismarck led a conference in Berlin. Germany and France had issued the invitations. 14 states took part: European states, the Ottoman Empire (around today's Turkey) and the USA. The Berlin Conference met from 15 November 1884 to 26 February 1885.
 
-Interactive: Timeline of modern times. Highlighted is imperialism from 1880 to 1914. Before it: industrialisation about 1850 and the German Empire in 1871. Inside: the Berlin Conference in 1884.
+Interactive: Timeline of modern times. Highlighted are the colonies in the age of imperialism from 1880 to 1914. Before it: industrialisation about 1850 and the German Empire in 1871. Inside: the Berlin Conference in 1884.
 
-Picture: Black-and-white engraving of men in suits and uniforms at a long table in front of a large map of Africa. Only Europeans can be seen. Caption: The Berlin Conference 1884/85, wood engraving after a drawing by Adalbert von Rößler. The picture is an account of the time for newspaper readers in Europe. It shows representatives of European powers before a map of Africa, but no Africans.
+Picture: Black-and-white engraving of men in suits and uniforms at a long table in front of a large map of Africa. Only Europeans can be seen. Caption: The Berlin Conference 1884/85, wood engraving after a drawing by Adalbert von Rößler. The picture is a source of the time, made for newspaper readers in Europe. It shows representatives of European states before a map of Africa, but no Africans.
 
 - Exercise `wer-fehlte` (below)
 
 ### What the conference decided
 
-The conference did **not** divide Africa up on a map. It laid down rules. Trade on the rivers Congo and Niger should be free. And: a state could claim coastal land only if it **really occupied** it (“effective occupation”). After that the states rushed inland to secure land. It also recognised the Congo as the property of the Belgian king Leopold II. The race for Africa began.
+**Rules instead of a division.** The conference did **not** divide Africa up on a map. The states agreed rules. Trade on the rivers Congo and Niger should be free. A state could claim coastal land only if it **really occupied** it (“effective occupation”). The conference also recognised the Congo as the property of the Belgian king Leopold II.
+
+**The result: a race.** After that each state wanted to be first. The states also wanted the land behind the coasts. So they pushed inland to secure it for themselves.
 
 - Exercise `beschluesse` (below)
 
 ### A voice from Africa
 
-Ethiopia was an old empire. Its emperor Menelik II knew what Europe planned. In 1891 he wrote to the European powers. This sentence is often quoted:
+**Menelik II wanted to stay independent.** Ethiopia was an old empire. Its emperor Menelik II knew what Europe planned. He did not want his country to be divided up. So in 1891 he wrote to the European colonial powers (states with colonies). This sentence is often quoted:
 
 Picture: Black-and-white photo of a man wearing a tall crown and richly decorated cloak, seated on a throne holding a staff. Caption: Menelik II, emperor of Ethiopia, in coronation dress. The photo is a ruler's portrait and shows how he wished to be seen.
 
@@ -69,19 +71,23 @@ Picture: Black-and-white photo of a man wearing a tall crown and richly decorate
 >
 > – Menelik II., Circular letter to the European powers, 1891
 
-Menelik kept his word. In 1896 his army defeated the troops of Italy at Adwa; Italy had wanted to rule Ethiopia. Ethiopia stayed independent until Italy attacked it in 1935 and occupied it in 1936. Menelik, however, conquered areas of neighbouring peoples himself. Liberia, founded by formerly enslaved people from America and long ruled by their descendants, was the other country that did not become a colony.
+**Menelik kept his word.** Italy wanted to rule Ethiopia. But in 1896 Menelik's army defeated the Italian troops at Adwa. So Ethiopia stayed independent until Italy attacked it in 1935 and occupied it in 1936. However, Menelik also conquered areas of neighbouring peoples himself.
+
+Apart from Ethiopia, only **Liberia** did not become a colony. Formerly enslaved people from America had founded it, and their descendants ruled there for a long time.
 
 - Exercise `aethiopien` (below)
 
-Picture: Coloured illustration of a crowned rider on a white horse with soldiers in a mountain landscape. Caption: Menelik II at Adwa 1896, cover of the French newspaper Le Petit Journal by Fortuné Méaulle. The picture is an account for readers in France and shows him in an idealised way.
+Picture: Coloured illustration of a crowned rider on a white horse with soldiers in a mountain landscape. Caption: Menelik II at Adwa 1896, cover of the French newspaper Le Petit Journal by Fortuné Méaulle. It was drawn for readers in France and shows him as finer and more heroic than a photo would (idealised).
 
 ### Testing a picture from the time
 
-**Picture source:** In 1892 the British magazine “Punch” printed a cartoon by Edward Linley Sambourne. It shows Cecil Rhodes as a giant with one foot in Cape Town and the other in Cairo, stringing a telegraph cable across Africa. It was printed for readers in Britain. It is a **view** of one cartoonist. It does not show what Africa was like.
+**How did a British artist see the race?** In 1892 the British magazine “Punch” printed a cartoon, a drawing that exaggerates. Edward Linley Sambourne shows Cecil Rhodes, whom you already know, as a giant. Rhodes stands with one foot in Cape Town and the other in Cairo, stringing a telegraph cable across Africa.
 
 Picture: Caricature of a man with a rifle standing astride Africa holding a telegraph wire in his hands. Caption: “The Rhodes Colossus”, cartoon by Edward Linley Sambourne, Punch, 10 December 1892. A picture source of the time. It shows the view of a Briton for British readers.
 
-Card for the cartoon:
+Who drew the cartoon, for whom and why? The source card shows it.
+
+Source card for the cartoon:
 - Question | Answer
 - What? | Cartoon: Rhodes as a giant over Africa
 - Who? When? | Edward Linley Sambourne, 1892
@@ -100,10 +106,10 @@ Card for the cartoon:
 - Task: Who took part in deciding rules for Africa at the Berlin Conference of 1884/85, and who did not?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ European states, the USA and the Ottoman Empire, but no rulers of Africa – No African kingdom was invited.
-  - ✗ European states and important rulers of Africa, but without the USA – The USA took part, the rulers of Africa did not.
+  - ✓ European states, the USA and the Ottoman Empire, but no African rulers – No African kingdom was invited.
+  - ✗ European states and important African rulers, but without the USA – The USA took part, African rulers did not.
   - ✗ Only states with colonies in Africa, without the USA and the Ottoman Empire – States without colonies there came too, such as the USA.
-- Solution: European states, the USA and the Ottoman Empire, but no rulers of Africa
+- Solution: European states, the USA and the Ottoman Empire, but no African rulers
 - Explanation: Africa was discussed without the people of Africa.
 - Link: [../?via=tutor#wer-fehlte](../?via=tutor#wer-fehlte)
 
@@ -129,7 +135,7 @@ Card for the cartoon:
   - ✗ The Berlin Conference had expressly placed the country under protection – The conference did not involve Africa's rulers at all.
   - ✗ No European state wanted the poor country or ever attacked it – Italy attacked and lost at Adwa.
 - Solution: A strong army under Menelik II defeated Italy's troops in 1896
-- Explanation: Resistance and a strong army were decisive.
+- Explanation: Ethiopia resisted, and its strong army was able to win.
 - Link: [../?via=tutor#aethiopien](../?via=tutor#aethiopien)
 
 ### Exercise karikatur-fehlt
@@ -148,6 +154,6 @@ Card for the cartoon:
 
 - Task: Put the events in the right order, the earliest first.
 - Answer format: put the items in the right order (the app shows them shuffled)
-- Solution: 1. The Berlin Conference meets, 2. Menelik II writes to the European powers, 3. Ethiopia wins at Adwa, 4. The First World War begins
-- Explanation: Berlin 1884/85, Menelik's letter 1891, Adwa 1896, the war 1914.
+- Solution: 1. The Berlin Conference meets, 2. Menelik II writes to the European colonial powers, 3. Ethiopia wins at Adwa, 4. The First World War begins
+- Explanation: The Berlin Conference met in 1884/85. Menelik wrote in 1891. The battle of Adwa was in 1896. The First World War began in 1914.
 - Link: [../?via=tutor#reihenfolge](../?via=tutor#reihenfolge)

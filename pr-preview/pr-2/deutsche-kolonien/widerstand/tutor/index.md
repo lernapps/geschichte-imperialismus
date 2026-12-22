@@ -45,7 +45,7 @@ Beschreiben, wie Menschen in den deutschen Kolonien sich wehrten, mit Witboois W
 
 **Hinweis:** Diese Seite handelt auch von Krieg. Es gibt keine Bilder von Gewalt.
 
-Nach dieser Seite kannst du an zwei Beispielen beschreiben, wie Menschen in den deutschen Kolonien Widerstand leisteten, sich also gegen die Herrschaft wehrten. Auf der Seite davor ging es um den Krieg gegen Herero und Nama.
+Nach dieser Seite kannst du an zwei Beispielen beschreiben, wie Menschen in den deutschen Kolonien Widerstand leisteten, sich also gegen die Herrschaft wehrten.
 
 Der Zeitstrahl beantwortet die Frage: Wann gab es diese Kämpfe?
 
@@ -55,7 +55,7 @@ Bild: Schwarz-weißes Foto eines älteren Mannes mit hellem Hut und dunkler Jack
 
 **Das Angebot.** Hendrik Witbooi war Kaptein, das Oberhaupt einer Gruppe der Nama. 1892 bot ihm ein deutscher Vertreter „Schutz“ an. Das sollte heißen: Das Deutsche Reich herrscht über ihn. Witbooi schrieb seine Antwort in sein Tagebuch, auf Niederländisch (Kapholländisch).
 
-Es folgt ein kurzer Auszug im Original, darunter unsere eigene Übersetzung. Fachleute haben sie nicht geprüft. „Darunter stehen“ meint: unter dem Schutz eines anderen stehen.
+Unsere Übersetzung unter dem Original haben Fachleute nicht geprüft. „Darunter stehen“ meint: unter dem Schutz eines anderen stehen.
 
 > „… want hy staat onder, en al wat onderstaan, is maar een onderdaan, van dien, die hem bescherm […] en deze Afrika is een land van ons rooi hoofden.“ Unsere Übersetzung: „… denn wer darunter steht, ist nur ein Untertan dessen, der ihn beschützt […] und dieses Afrika ist ein Land von uns roten Häuptlingen.“
 >
@@ -65,7 +65,7 @@ Es folgt ein kurzer Auszug im Original, darunter unsere eigene Übersetzung. Fac
 
 **Krieg und Unterwerfung.** Die Deutschen wollten, dass Witbooi ihre Herrschaft anerkennt. Deshalb bekämpften ihn die deutschen Truppen (sie hießen „Schutztruppe“) 1893 und 1894, zuerst unter Hauptmann von François, dann unter Leutwein. 1894 unterwarf sich Witbooi.
 
-**Zehn Jahre später.** Im Oktober 1904 schrieb Witbooi an Leutwein, er habe zehn Jahre unter deutschem Gesetz gestanden. In dieser Zeit seien viele Menschen in Afrika ohne Schuld umgekommen. Dann griff er selbst zu den Waffen. Er starb 1905.
+**Zehn Jahre später.** Im Oktober 1904 schrieb Witbooi an Leutwein, er habe zehn Jahre unter deutschem Gesetz gestanden. In dieser Zeit seien viele Menschen in Afrika ohne Schuld umgekommen. Dann griff er selbst zu den Waffen.
 
 ### Der Maji-Maji-Krieg in Deutsch-Ostafrika
 
@@ -78,8 +78,6 @@ Es folgt ein kurzer Auszug im Original, darunter unsere eigene Übersetzung. Fac
 **Die Folgen.** Deutsche Truppen griffen nicht nur Kämpfer an, sondern auch Felder und Vorräte, also die Nahrung. Deshalb kam es zu einer Hungersnot. Die Forschung schätzt die Toten auf mindestens 75.000, nach höheren Schätzungen bis zu 300.000.
 
 **Eine Lücke.** Von Beteiligten gibt es Aussagen in Archiven und Büchern. Wir konnten aber keinen Wortlaut prüfen und zeigen deshalb keinen.
-
-**Erinnern.** 2023 besuchte der Bundespräsident das Maji-Maji-Museum in Songea in Tansania. Davon handelt die nächste Seite.
 
 ### Übung
 

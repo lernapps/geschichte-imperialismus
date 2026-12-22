@@ -41,17 +41,17 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 Name effects of colonial times today and answer the key question of the chapter with evidence.
 
-### Colonial times are not over
+### The traces of colonial times are still there
 
-After this page you can name effects of colonial times today and answer the key question of the chapter. The page before was about everyday life in the Congo. Now you ask: what do we still feel today?
+Colonial rule brought people violence and force, and it left traces. After this page you can name effects of colonial times that we see today and answer the key question of the chapter.
 
 **Borders.** Many state borders in Africa go back to lines that Europeans drew around 1900.
 
-**Street names.** In many German cities streets bear the names of men who conquered colonies. People argue about whether this should stay.
+**Street names.** In many German cities streets are named after men who conquered colonies. A street name honours a person. But conquest involved violence. So people argue about whether these men should still be honoured in this way.
 
-**Museum objects.** In 1897 British soldiers looted the city of Benin in today's Nigeria (not today's state of Benin). Thousands of brass works of art, the **Benin Bronzes**, came to Europe, also to German museums. In 2022 Germany returned the ownership to Nigeria, and the first pieces were handed back.
+**Works of art in museums.** In 1897 British soldiers looted the city of Benin in today's Nigeria (not today's state of Benin). This is how thousands of brass works of art, the **Benin Bronzes**, came to Europe, also to German museums. So the pieces had been stolen. That is why in 2022 Germany returned the ownership of its pieces to Nigeria: since then they belong to Nigeria again. The first ones have already been handed over.
 
-Interactive: Timeline of modern times. Highlighted is imperialism from 1880 to 1914. Before it: industrialisation about 1850 and the German Empire in 1871. Inside: the Berlin Conference in 1884.
+Interactive: Timeline of modern times. Highlighted are the colonies in the age of imperialism from 1880 to 1914. Before it: industrialisation about 1850 and the German Empire in 1871. Inside: the Berlin Conference in 1884.
 
 - **Benin Bronzes**: Works of art, mostly of brass, from the kingdom of Benin in today's Nigeria. British soldiers took them in 1897.
 
@@ -63,7 +63,7 @@ Picture: Brass relief plaque showing a man in a headdress surrounded by rosette-
 
 **Key question: Why did European states divide the world up among themselves around 1900, and what did this mean for the people living there?**
 
-Use what you read in the chapter: sources of colonial rulers, voices from Africa and India, and traces of today.
+For your answer, use what you read in the chapter: sources from the colonial powers (the states with colonies), voices from Africa and India, and traces of today. First you check evidence. You also examine a **value judgement**, a judgement about whether something was right or wrong. Then you describe the situation in your own words.
 
 ### Practice
 
@@ -73,12 +73,14 @@ Use what you read in the chapter: sources of colonial rulers, voices from Africa
 
 - Exercise `heute-folgen` (below)
 
+- Exercise `lage-und-gruende` (below)
+
 ### Exercise spur-ursache
 
 - Task: Which trace of today has which origin in colonial times?
 - Answer format: match each item on the left with one on the right
-- Solution: Almost straight state borders in Africa – Treaties of the colonial powers; Benin Bronzes in museums in Europe – Looting of the city of Benin in 1897; Dispute about street names – Honouring of colonial rulers
-- Explanation: All three traces lead to decisions of Europeans in colonial times.
+- Solution: Lines almost dead straight separate states in Africa – Europeans at their desks shared out land they did not know; Museums in Europe own brass plaques from West Africa – British soldiers looted a royal city; Germans argue about signs on street corners – People honoured men who had conquered foreign lands
+- Explanation: The borders go back to treaties between the colonial powers, the plaques to the looting of 1897, and the dispute to the honouring of the conquerors.
 - Link: [../?via=tutor#spur-ursache](../?via=tutor#spur-ursache)
 
 ### Exercise belege
@@ -87,11 +89,11 @@ Use what you read in the chapter: sources of colonial rulers, voices from Africa
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ No African ruler sat at the table of the Berlin Conference in 1884/85. – The rules were made without those affected.
-  - ✓ In the Congo guards held women so that men delivered rubber. – Violence secured the companies' profits.
+  - ✓ In the Congo guards held women so that men delivered rubber. – The companies made money because violence forced people to work.
   - ✓ Ferry said colonies were a good investment for rich countries. – He names the interest of his own country as the reason.
   - ✗ Ethiopia stayed independent and was attacked by no state. – Italy attacked Ethiopia and lost at Adwa in 1896.
 - Solution: No African ruler sat at the table of the Berlin Conference in 1884/85.; In the Congo guards held women so that men delivered rubber.; Ferry said colonies were a good investment for rich countries.
-- Explanation: Good evidence is sources that show who decided and who bore the consequences.
+- Explanation: Good evidence shows who decided, who gained and who bore the consequences.
 - Link: [../?via=tutor#belege](../?via=tutor#belege)
 
 ### Exercise urteilsart
@@ -101,7 +103,7 @@ Use what you read in the chapter: sources of colonial rulers, voices from Africa
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ A value judgement that I have to back with sources – It says what was right or wrong and needs evidence.
   - ✗ A fact that can be read the same way in every source – “Unjust” is a judgement, not a measurement.
-  - ✗ An opinion that every side can back equally well – A judgement weighs evidence and names the view.
+  - ✗ An opinion that every side can back equally well – Evidence does not support every opinion equally. A judgement weighs it and names its point of view.
 - Solution: A value judgement that I have to back with sources
 - Explanation: In history you justify your judgement with sources.
 - Link: [../?via=tutor#urteilsart](../?via=tutor#urteilsart)
@@ -111,9 +113,23 @@ Use what you read in the chapter: sources of colonial rulers, voices from Africa
 - Task: Which statement about the effects of colonial times today is best supported?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Borders, museum objects and street names go back to decisions of colonial times – All three traces lead to colonial times.
-  - ✗ There are effects only in Africa, none remained in Europe – Museums and street names in Europe show effects too.
-  - ✗ The effects disappeared once the colonies became independent – Borders and disputes over returns still have an effect.
-- Solution: Borders, museum objects and street names go back to decisions of colonial times
-- Explanation: The effects reach to today.
+  - ✓ Decisions made then still shape states in Africa and cities in Europe today – Borders, museums and street names show this.
+  - ✗ The effects hit only Africa, in Europe only history books still recall them – Museums and street names in Europe show effects too.
+  - ✗ With independence the states drew new borders and so ended the effects – In 1964 the states of Africa decided to keep the old borders.
+- Solution: Decisions made then still shape states in Africa and cities in Europe today
+- Explanation: What happened in colonial times still has an effect today.
 - Link: [../?via=tutor#heute-folgen](../?via=tutor#heute-folgen)
+
+### Exercise lage-und-gruende
+
+- Task: Describe in your own words what the situation was in the race for the world around 1900, and what made European states conquer colonies, and people in the colonies fight back.
+- Answer format: type it in their own words, or write it on paper and take a photo of the sheet
+- A good answer has (P1, P2 … as the app names them):
+  - P1 (content) The European states were rivals and wanted raw materials, markets, power and prestige. Source: [/wettlauf/motive/#motive](../../../wettlauf/motive/#motive)
+  - P2 (content) Many Europeans used racism to justify their rule. Source: [/wettlauf/motive/#motive](../../../wettlauf/motive/#motive)
+  - P3 (content) The people in the colonies were not asked and suffered force and violence. Source: [/wettlauf/leben-unter-herrschaft/#erklaerung](../../../wettlauf/leben-unter-herrschaft/#erklaerung)
+  - P4 (content) Some fought back because they did not want foreign rule, for example Ethiopia. Source: [/wettlauf/berliner-konferenz/#stimme](../../../wettlauf/berliner-konferenz/#stimme)
+  - P5 (form) You write full sentences and link them with because or so.
+- Model answer: Around 1900 European states were rivals. Their factories needed raw materials and buyers, and colonies were seen as a sign of power. So no state wanted to fall behind. The Briton Rhodes also hoped that colonies would prevent unemployment and civil war at home. Many Europeans also claimed they were better than others. In this way they justified their rule. The people in the colonies were not asked. Many had to work under force and violence, and money flowed out of countries like India. Some fought back because they wanted to stay free. Ethiopia defeated Italy in 1896, and in German East Africa there was the Maji Maji war.
+- How to help: the app shows the points only after the answer; the child ticks which ones the answer has, and “missing P2, P4” names the others. If you lack the answer, ask the child to paste it or to attach the photo of the sheet. Check point by point, the ticked ones too, and say first what went well. For a missing point, ask a question that leads to it and name its source. Do not give away the model answer before the child has tried again. For a point of form, show with one of the child's sentences how it gets better.
+- Link: [../?via=tutor#lage-und-gruende](../?via=tutor#lage-und-gruende)

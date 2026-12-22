@@ -45,23 +45,23 @@ Die Kolonien des Deutschen Reichs auf einer Karte zeigen und erklären, wie das 
 
 **Leitfrage des Kapitels: Was bedeutete die deutsche Kolonialherrschaft für die Menschen dort, und wie gehen wir heute damit um?**
 
-Nach dieser Seite kannst du zeigen, welche Kolonien das Deutsche Reich hatte, und beschreiben, wie es sie bekam. Im Kapitel davor hast du gesehen, dass europäische Staaten Afrika und andere Gebiete unter sich aufteilten. Jetzt geht es um das Deutsche Reich.
+Nach dieser Seite kannst du zeigen, welche Kolonien das Deutsche Reich hatte, und beschreiben, wie es sie bekam. Aus dem Kapitel davor weißt du: Europäische Staaten teilten Afrika und andere Gebiete unter sich auf.
 
-Das Deutsche Reich nannte seine Kolonien „**Schutzgebiete**“. Das Wort ist Sprache der Kolonialherren: Die Herrschaft sollte wie Schutz aussehen. Deshalb benutzen wir es nur in Anführungszeichen.
+Das Reich nannte seine Kolonien „**Schutzgebiete**“. Das Wort ist Sprache der Kolonialherren: Die Herrschaft sollte wie Schutz aussehen. Deshalb benutzen wir es nur in Anführungszeichen.
 
-**Hinweis:** Dieses Kapitel behandelt Gewalt, Krieg und einen Völkermord. Auf der Seite über diesen Völkermord kommen zuerst die Betroffenen zu Wort.
+**Hinweis:** Dieses Kapitel behandelt Gewalt, Krieg und einen Völkermord. Dazu hörst du zuerst die Betroffenen.
 
 Der Zeitstrahl beantwortet die Frage: Wann hatte das Deutsche Reich Kolonien?
 
 Interaktiv: Zeitstrahl der Neuzeit. Hervorgehoben sind die deutschen Kolonien von 1884 bis 1919. Davor: Reichsgründung 1871 und Wettlauf um die Welt ab 1880. Im Abschnitt: 1904 Krieg gegen Herero und Nama, 1905 Maji-Maji-Krieg.
 
-Die Karte beantwortet die Frage: Wo lagen die Kolonien des Deutschen Reichs, und welche kamen nach 1885 dazu?
+Die Karte beantwortet die Frage: Wo lagen die Kolonien des Deutschen Reichs, und welche kamen nach 1885 dazu? Sie zeigt die Gebiete nur ungefähr, Kiautschou größer als in Wirklichkeit.
 
 Interaktiv: Karte von Afrika, Asien und dem Pazifik mit den deutschen Kolonien. Bis 1885: Togo, Kamerun, Deutsch-Südwestafrika, Deutsch-Ostafrika und Teile Neuguineas. Um 1914 dazu Kiautschou in China und Inseln im Pazifik.
 
 ### Wie das Reich zu Kolonien kam
 
-**Kaufleute drängen.** Reichskanzler Bismarck, der Chef der Regierung, wollte zuerst keine Kolonien. Aber deutsche Kaufleute drängten ihn, weil sie in Übersee Geschäfte machten und dafür den Schutz des Reichs wollten. Schließlich sagte Bismarck Ja zu diesem Schutz.
+**Kaufleute drängen.** Reichskanzler Bismarck, der Chef der Regierung, wollte zuerst keine Kolonien. Aber deutsche Kaufleute drängten ihn, weil sie in Übersee Geschäfte machten und dafür den Schutz des Reichs wollten.
 
 **Die ersten Kolonien.** Der Bremer Kaufmann Adolf Lüderitz kaufte 1883 Land an der Küste im Südwesten Afrikas. 1884 stellte das Reich sein Gebiet unter seine Herrschaft. 1884 folgten auch Togo und Kamerun. 1885 kam Deutsch-Ostafrika dazu, wo die Gesellschaft von Carl Peters Land erworben hatte.
 
@@ -69,9 +69,7 @@ Interaktiv: Karte von Afrika, Asien und dem Pazifik mit den deutschen Kolonien. 
 
 **Die Menschen vor Ort.** Es gab zwar Verträge mit afrikanischen Anführern, aber sie waren oft unklar. Ob die Menschen unter deutscher Herrschaft leben wollten, fragte niemand.
 
-**Heute.** Deutsch-Südwestafrika liegt im heutigen Namibia, Deutsch-Ostafrika im heutigen Tansania, Ruanda und Burundi. Die Karte zeigt die Gebiete nur ungefähr, Kiautschou größer als in Wirklichkeit.
-
-**Wie begründeten die Herrschenden das?** Das zeigen zwei Texte aus der Zeit: eine Rede Bismarcks im Reichstag, dem deutschen Parlament, und ein Schutzbrief. Das ist eine Urkunde, mit der Kaiser Wilhelm I. einer Gesellschaft seinen „Schutz“ zusagte.
+**Wie begründeten die Herrschenden das?** Das zeigen eine Rede Bismarcks im Reichstag, dem deutschen Parlament, und ein Schutzbrief: eine Urkunde, mit der Kaiser Wilhelm I. einer Gesellschaft „Schutz“ zusagte.
 
 > Und das bejahe ich, allerdings mit weniger Sicherheit vom Standpunkte der Zweckmäßigkeit – ich kann nicht voraussehen, was daraus wird – aber mit unbedingter Sicherheit vom Standpunkte der staatlichen Pflicht.
 >
@@ -83,7 +81,7 @@ Interaktiv: Karte von Afrika, Asien und dem Pazifik mit den deutschen Kolonien. 
 
 **In einfachen Worten:** Bismarck sagt: Ob sich Kolonien lohnen, weiß ich nicht. Aber der Staat muss seine Kaufleute schützen. Deshalb stimmte er trotz seiner Zweifel zu. Der Schutzbrief sagt: Die Gesellschaft hat um Schutz gebeten, und der Kaiser herrscht jetzt über diese Gebiete.
 
-Die Tabelle beantwortet die Frage: Wer spricht in den beiden Texten, zu wem – und wer kommt nicht zu Wort?
+Die Tabelle zeigt: Wer spricht zu wem, und wer fehlt?
 
 Quellenkärtchen zu Schutzbrief und Rede:
 - Frage | Antwort
