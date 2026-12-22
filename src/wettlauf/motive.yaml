@@ -3,8 +3,8 @@ title:
   de: "Warum wollten Staaten Kolonien? Die Motive"
   en: "Why did states want colonies? The motives"
 description:
-  de: "Vier Motive des Imperialismus aus Stimmen der Zeit herauslesen und mit der Sicht der Menschen in den Kolonien vergleichen."
-  en: "Find four motives of imperialism in voices of the time and compare them with the view of the people in the colonies."
+  de: "Vier Motive (Beweggründe) für Kolonien aus Stimmen der Zeit herauslesen und mit einer Sicht aus einer Kolonie vergleichen."
+  en: "Find four motives for colonies in voices of the time and compare them with a view from a colony."
 competencies: [imperialismus]
 blocks:
   - type: section
@@ -14,9 +14,17 @@ blocks:
       - type: text
         text:
           de: |
-            Nach dieser Seite kannst du Motive des Imperialismus nennen und an Quellen belegen. Auf der Seite davor hast du gesehen, wer welche Kolonien hatte. Jetzt fragst du: **Warum?** Drei Politiker sagten es selbst. Beachte: Sie wollten ihre Politik gut begründen. Ihre Worte sind eine Quelle für ihre Sicht, nicht für die Wahrheit.
+            Du weißt jetzt, wer welche Kolonien hatte. Aber **warum** wollten Staaten Kolonien? Nach dieser Seite kannst du Motive (Beweggründe) für den **Imperialismus** nennen und an Quellen belegen. Imperialismus ist das Streben eines Staates, seine Macht über andere Länder auszudehnen.
+
+            Drei Politiker begründeten selbst, warum ihr Land Kolonien brauche. Weil sie andere überzeugen wollten, sind ihre Worte eine Quelle für ihre Sicht, nicht für die Wahrheit.
+
+            **Achtung:** Das erste Zitat enthält rassistische Sätze, also Sätze, die Menschen nach ihrer Herkunft abwerten. Sie sind falsch. Du liest sie trotzdem, weil sie verraten, wie Ferry dachte.
           en: |
-            After this page you can name motives of imperialism and back them with sources. On the page before you saw who had which colonies. Now you ask: **Why?** Three politicians said it themselves. Note: they wanted to justify their policy well. Their words are a source for their view, not for the truth.
+            Now you know who had which colonies. But **why** did states want colonies? After this page you can name motives (reasons for acting) for **imperialism** and back them with sources. Imperialism is a state's drive to extend its power over other countries.
+
+            Three politicians said themselves why their country needed colonies. They wanted to convince others. So their words are a source for their view, not for the truth.
+
+            **Warning:** The first quotation contains racist sentences, which rank people by their origin. They are false. You still read them because they reveal how Ferry thought.
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
@@ -32,8 +40,8 @@ blocks:
             ausschnitt: { de: "Ausschnitt", en: "Close-up" }
             kaestchen: { de: "Maßstab: Epochen.", en: "Scale: periods." }
             satz:
-              de: "Zeitstrahl der Neuzeit. Hervorgehoben ist der Imperialismus von 1880 bis 1914. Davor liegen die deutsche Reichsgründung 1871 und die Industrialisierung."
-              en: "Timeline of modern times. Highlighted is imperialism from 1880 to 1914. Before it come the founding of the German Empire in 1871 and industrialisation."
+              de: "Zeitstrahl der Neuzeit. Hervorgehoben ist der Imperialismus von 1880 bis 1914. Davor liegen die Industrialisierung und die Gründung des Deutschen Reichs 1871."
+              en: "Timeline of modern times. Highlighted is imperialism from 1880 to 1914. Before it come industrialisation and the founding of the German Empire in 1871."
             ur: { de: "Ur­ge­schich­te", en: "Pre­his­tory" }
             antike: { de: "Antike", en: "Ancient times" }
             mittelalter: { de: "Mittel­alter", en: "Middle Ages" }
@@ -47,10 +55,7 @@ blocks:
         nojs:
           de: "Zeitstrahl der Neuzeit. Hervorgehoben ist der Imperialismus von 1880 bis 1914. Davor: Industrialisierung um 1850 und Reichsgründung 1871. Im Abschnitt: die Berliner Konferenz 1884."
           en: "Timeline of modern times. Highlighted is imperialism from 1880 to 1914. Before it: industrialisation about 1850 and the German Empire in 1871. Inside: the Berlin Conference in 1884."
-      - type: text
-        text:
-          de: "**Achtung:** Das erste Zitat enthält rassistische Sätze. Sie sind falsch. Wir zeigen sie, weil sie zeigen, wie Ferry dachte."
-          en: "**Warning:** The first quotation contains racist sentences. They are false. We show them because they show how Ferry thought."
+      # reading-text
       - type: quote
         text:
           de: "Die Kolonialpolitik ist die Tochter der Industriepolitik. […] Für die reichen Länder ist die Kolonie eine der besten Geldanlagen. […] Die sogenannten höheren Rassen haben ein Recht gegenüber den sogenannten niederen Rassen. Sie haben die Pflicht, diese zu zivilisieren."
@@ -65,6 +70,7 @@ blocks:
             en: "Speech of 28 July 1885, three passages joined and shortened; own translation from the French; original in the public domain",
           }
         licence: gemeinfrei
+      # reading-text
       - type: quote
         text:
           de: "Ich war gestern im Londoner East End und besuchte eine Versammlung von Arbeitslosen und hörte die Rufe „Brot, Brot!“ Das Reich ist eine Brotfrage. Wenn ihr einen Bürgerkrieg vermeiden wollt, müsst ihr Imperialisten werden und neue Länder gewinnen, um die Menschen, für die es zu Hause keine Arbeit gab, anzusiedeln und neue Märkte für die Waren aus Fabriken und Bergwerken zu schaffen."
@@ -79,6 +85,7 @@ blocks:
             en: "Passed down through several quotations (among them Lenin 1916); wording unchecked; own translation, shortened",
           }
         licence: gemeinfrei
+      # reading-text
       - type: quote
         text:
           de: "Wir wollen niemand in den Schatten stellen, aber wir verlangen auch unseren Platz an der Sonne."
@@ -93,6 +100,10 @@ blocks:
             en: "Reichstag speech on the occupation of Kiautschou, 6 December 1897; own translation; original in the public domain",
           }
         licence: gemeinfrei
+      - type: text
+        text:
+          de: Wer sprach wann zu wem, und was wollte er erreichen? Das zeigt das Quellenkärtchen.
+          en: Who spoke when to whom, and what did he want to achieve? The source card shows it.
       - type: table
         caption: { de: "Quellenkärtchen zu den drei Reden", en: "Source card for the three speeches" }
         header:
@@ -102,18 +113,18 @@ blocks:
         rows:
           - - { de: "Ferry", en: Ferry }
             - {
-                de: "Französischer Politiker, 1885, für die Abgeordneten. Er wollte Geld für Kolonien bekommen.",
-                en: "French politician, 1885, for the deputies. He wanted to win money for colonies.",
+                de: "Französischer Politiker, 1885, für die Abgeordneten (das Parlament). Er wollte, dass sie Geld für Kolonien geben.",
+                en: "French politician, 1885, for the deputies (the parliament). He wanted them to grant money for colonies.",
               }
           - - { de: "Rhodes", en: Rhodes }
             - {
-                de: "Unternehmer und Politiker, 1895, für Zuhörer. Er warb für das Empire.",
-                en: "Businessman and politician, 1895, for listeners. He promoted the Empire.",
+                de: "Britischer Unternehmer und Politiker, 1895, für Zuhörer. Er warb für das „Empire“, das britische Weltreich.",
+                en: "British businessman and politician, 1895, for listeners. He spoke up for the Empire, Britain's world-wide realm.",
               }
           - - { de: "Bülow", en: "Bülow" }
             - {
-                de: "Deutscher Staatssekretär, 1897, für den Reichstag. Er verteidigte die Besetzung von Kiautschou und warb für Flotte und Kolonien.",
-                en: "German secretary of state, 1897, for the Reichstag. He defended the occupation of Kiautschou and promoted a fleet and colonies.",
+                de: "Deutscher Staatssekretär (ähnlich einem Minister), 1897, für den Reichstag (das Parlament). Das Reich hatte Kiautschou in China besetzt. Er verteidigte das und warb für Flotte und Kolonien.",
+                en: "German secretary of state (similar to a minister), 1897, for the Reichstag (the parliament). The Empire had occupied Kiautschou in China. He defended this and called for a fleet and colonies.",
               }
   - type: section
     id: motive
@@ -122,9 +133,25 @@ blocks:
       - type: text
         text:
           de: |
-            Aus solchen Stimmen lesen Historikerinnen und Historiker vier Motive heraus. **Wirtschaft:** Fabriken brauchten Rohstoffe wie Kautschuk und Märkte, auf denen sie verkaufen konnten. **Macht und Prestige:** Ein starker Staat besaß Kolonien. **Überlegenheitsdenken:** Viele Europäer behaupteten, sie seien anderen Menschen überlegen und müssten sie „zivilisieren“. Es gibt keine „Rassen“ unter Menschen, das ist eine falsche Idee. Wir nennen so etwas **Rassismus**. Er hat keine wissenschaftliche Grundlage. Er diente dazu, Herrschaft zu rechtfertigen. **Siedlung und Mission:** Menschen wollten Land gewinnen oder Menschen zum Christentum bekehren.
+            Historikerinnen und Historiker lesen aus solchen Stimmen vier Motive heraus.
+
+            **Wirtschaft:** Fabriken brauchten Rohstoffe wie Kautschuk. Außerdem brauchten sie Märkte, auf denen sie ihre Waren verkaufen konnten. Rhodes hoffte, so auch Arbeitslosigkeit und Bürgerkrieg zu verhindern.
+
+            **Macht und Prestige (Ansehen):** Wer Kolonien besaß, galt als starker Staat. Deshalb wollte kein Rivale zurückstehen.
+
+            **Überlegenheitsdenken:** Viele Europäer behaupteten, sie seien anderen Menschen überlegen und müssten sie „zivilisieren“. Unter Menschen gibt es aber keine „Rassen“. Die Behauptung ist **Rassismus**. Sie sollte die Herrschaft rechtfertigen.
+
+            **Siedlung und Mission:** Manche wollten Land zum Siedeln gewinnen, andere Menschen zum Christentum bekehren.
           en: |
-            From such voices historians read four motives. **Economy:** factories needed raw materials such as rubber, and markets on which to sell. **Power and prestige:** a strong state owned colonies. **Belief in superiority:** many Europeans claimed they were better than other people and had to “civilise” them. There are no “races” among humans; that is a false idea. We call this **racism**. It has no scientific basis. It served to justify rule. **Settlement and mission:** people wanted to gain land, or to convert people to Christianity.
+            Historians read four motives from such voices.
+
+            **Economy:** factories needed raw materials such as rubber. They also needed markets where they could sell their goods. Rhodes hoped that this would also prevent unemployment and civil war.
+
+            **Power and prestige (standing):** a state with colonies was seen as strong. So no rival wanted to fall behind.
+
+            **Belief in superiority:** many Europeans claimed they were better than other people and had to “civilise” them. But there are no “races” among humans. This claim is **racism**. It was meant to justify rule.
+
+            **Settlement and mission:** some wanted to gain land to settle, others wanted to convert people to Christianity.
       - type: definition
         term: { de: Rassismus, en: Racism }
         explanation:
@@ -133,9 +160,9 @@ blocks:
       - type: text
         text:
           de: |
-            **Die andere Seite:** Dadabhai Naoroji, ein Inder, der im britischen Parlament saß, schrieb 1901 ein Buch. Darin rechnete er vor: Jedes Jahr floss viel Geld aus Indien nach Großbritannien, für Gehälter von Beamten, Pensionen und Zinsen. Er nannte das „Abfluss“ („drain“). Indien bekomme dafür zu wenig zurück. (Nacherzählung, kein Wortlaut.)
+            **Die Sicht aus einer Kolonie:** Indien wurde von Großbritannien beherrscht. Der Inder Dadabhai Naoroji saß im britischen Parlament. Er wollte zeigen, dass Indien für diese Herrschaft teuer bezahlte. Deshalb rechnete er 1901 in einem Buch vor: Jedes Jahr floss viel Geld aus Indien nach Großbritannien, für Gehälter von Beamten, Pensionen und Zinsen. Er nannte das „Abfluss“ („drain“). Indien bekomme dafür zu wenig zurück. (Nacherzählung, kein Wortlaut.)
           en: |
-            **The other side:** Dadabhai Naoroji, an Indian who sat in the British Parliament, wrote a book in 1901. In it he worked out that each year much money flowed out of India to Britain, for officials' salaries, pensions and interest. He called it the “drain”. India received too little in return. (Retelling, not his exact words.)
+            **The view from a colony:** Britain ruled India. Dadabhai Naoroji, an Indian, sat in the British Parliament. He wanted to show that India paid dearly for this rule. So in a book of 1901 he worked out that each year much money flowed out of India to Britain, for officials' salaries, pensions and interest. He called it the “drain”. India received too little in return. (Retelling, not his exact words.)
   - type: section
     id: uebung
     title: { de: Übung, en: Practice }
@@ -167,8 +194,8 @@ blocks:
         distractors:
           - { de: "Schutz vor einem Angriff", en: "Protection from an attack" }
         explanation:
-          de: "Ferry nennt Geld und falsche Ideen über „Rassen“ in einer Rede. Eine Quelle kann mehrere Motive enthalten."
-          en: "Ferry names money and racist ideas in one speech. One source can hold several motives."
+          de: "Ferry nennt in einer Rede sowohl Geld als auch falsche Ideen über „Rassen“. Eine Quelle kann also mehrere Motive enthalten."
+          en: "In one speech Ferry names both money and racist ideas. So one source can hold several motives."
       - type: single-choice
         id: rhodes-bote
         text:
@@ -194,7 +221,7 @@ blocks:
             correct: false
             info:
               {
-                de: "Davon spricht Rhodes nicht. Die Menschen in den Kolonien kommen bei ihm nicht vor.",
+                de: "Davon spricht Rhodes nicht. Die Menschen in den Kolonien kommen in seinen Worten nicht vor.",
                 en: "Rhodes does not say this. The people in the colonies do not appear in his words.",
               }
           - text:
@@ -205,8 +232,8 @@ blocks:
             correct: false
             info: { de: "Er nennt Märkte und Land, nicht das Heer.", en: "He names markets and land, not the army." }
         explanation:
-          de: "Rhodes spricht zu seinen Landsleuten und nennt ihren Nutzen."
-          en: "Rhodes speaks to his own countrymen and names their benefit."
+          de: "Rhodes spricht zu seinen Landsleuten. Deshalb nennt er, was ihnen nützt."
+          en: "Rhodes speaks to his own countrymen. So he names what helps them."
       - type: multiple-choice
         id: sicht-naoroji
         text:
@@ -226,8 +253,8 @@ blocks:
               }
           - text:
               {
-                de: "Die Begründungen zeigen nur die Sicht der Kolonialherren.",
-                en: "The reasons show only the view of the colonial rulers.",
+                de: "Die Begründungen zeigen nur die Sicht der Kolonialmächte.",
+                en: "The reasons show only the view of the colonial powers.",
               }
             correct: true
             info:
@@ -247,8 +274,8 @@ blocks:
                 en: "They are speeches by politicians who wanted to justify their policy.",
               }
         explanation:
-          de: "Quellen der Herrschenden zeigen ihre Sicht. Für ein ganzes Bild braucht man auch Stimmen der Beherrschten."
-          en: "Sources of the rulers show their view. For the whole picture you also need voices of the ruled."
+          de: "Quellen der Kolonialmächte zeigen nur deren Sicht. Für ein ganzes Bild braucht man auch Stimmen der Menschen in den Kolonien."
+          en: "Sources from the colonial powers show only their view. For the whole picture you also need voices of the people in the colonies."
       - type: single-choice
         id: rassismus-stimmt
         text:
@@ -263,7 +290,7 @@ blocks:
             correct: true
             info:
               {
-                de: "So wurde Herrschaft gerechtfertigt. Die Idee hat keine wissenschaftliche Grundlage.",
+                de: "So rechtfertigte man die Herrschaft. Die Idee hat keine wissenschaftliche Grundlage.",
                 en: "This is how rule was justified. The idea has no scientific basis.",
               }
           - text:

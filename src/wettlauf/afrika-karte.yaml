@@ -3,8 +3,8 @@ title:
   de: "Afrika wird aufgeteilt: Grenzen mit dem Lineal"
   en: "Africa is divided up: borders drawn with a ruler"
 description:
-  de: "Auf einer Karte zeigen, wie Afrika zwischen 1880 und 1914 aufgeteilt wurde, und die Folgen für die Grenzen heute nennen."
-  en: "Show on a map how Africa was divided up between 1880 and 1914, and name the effects on borders today."
+  de: "Beschreiben, wie Afrika zwischen 1880 und 1914 aufgeteilt wurde, und die Folgen für die Grenzen von heute nennen."
+  en: "Describe how Africa was divided up between 1880 and 1914, and name the effects on borders today."
 competencies: [aufteilung-afrikas]
 blocks:
   - type: section
@@ -14,14 +14,14 @@ blocks:
       - type: text
         text:
           de: |
-            Nach dieser Seite kannst du beschreiben, wie Afrika zwischen 1880 und 1914 aufgeteilt wurde. Auf der Seite davor hast du die Berliner Konferenz kennengelernt. Hier siehst du, was danach geschah.
+            Auf der Berliner Konferenz 1884/85 vereinbarten die Kolonialmächte Regeln. Danach begann der Wettlauf um Afrika. Nach dieser Seite kannst du beschreiben, wie Afrika zwischen 1880 und 1914 aufgeteilt wurde.
           en: |
-            After this page you can describe how Africa was divided up between 1880 and 1914. On the page before you got to know the Berlin Conference. Here you see what happened afterwards.
+            At the Berlin Conference of 1884/85 the colonial powers agreed rules. Then the race for Africa began. After this page you can describe how Africa was divided up between 1880 and 1914.
       - type: single-choice
         id: unabhaengig
         text:
-          de: "Verglichen mit der Karte um 1880: Was zeigt die Karte um 1914 vor allem?"
-          en: "Compared with the map of about 1880: What does the map of about 1914 mainly show?"
+          de: "Vergleiche zwei Karten von Afrika, um 1880 und um 1914: Was zeigt die Karte um 1914 vor allem?"
+          en: "Compare two maps of Africa, about 1880 and about 1914: what does the map of about 1914 mainly show?"
         options:
           - text:
               {
@@ -31,8 +31,8 @@ blocks:
             correct: true
             info:
               {
-                de: "So schnell geschah das, nach der Berliner Konferenz.",
-                en: "It happened that fast, after the Berlin Conference.",
+                de: "Nach der Berliner Konferenz ging die Aufteilung sehr schnell.",
+                en: "After the Berlin Conference the division went very fast.",
               }
           - text:
               {
@@ -53,18 +53,18 @@ blocks:
           en: "Between 1880 and 1914 Africa was almost entirely divided up."
   - type: section
     id: erklaerung
-    title: { de: "Das Lineal im Kopf", en: "The ruler in the mind" }
+    title: { de: "Grenzen wie mit dem Lineal", en: "Borders as if drawn with a ruler" }
     blocks:
       - type: text
         text:
           de: |
-            Schalte auf **um 1914**. Großbritannien und Frankreich haben die größten Gebiete, dazu kommen Belgien (Kongo), das Deutsche Reich, Portugal und Italien (zum Beispiel Libyen). Äthiopien und Liberia sind nicht gefärbt: Sie blieben unabhängig.
+            **Wer bekam was?** Großbritannien und Frankreich hatten um 1914 die größten Gebiete. Auch Belgien (Kongo), das Deutsche Reich, Portugal und Italien (zum Beispiel Libyen) hatten Kolonien. Nur Äthiopien und Liberia blieben unabhängig.
 
-            Viele Grenzen wurden in Europa am Schreibtisch gezogen, oft **gerade wie mit dem Lineal**. Der britische Premierminister Lord Salisbury sagte 1890 selbst darüber. Beachte: Dort lebten viele Menschen, nur kannte er sie und ihr Land nicht.
+            **Grenzen vom Schreibtisch.** Viele Grenzen zogen Europäer in Europa am Schreibtisch, oft **gerade wie mit dem Lineal**. So teilten die Mächte Land untereinander auf, ohne es zu kennen. Darüber sprach der britische Premierminister (Regierungschef) Lord Salisbury 1890 selbst:
           en: |
-            Switch to **about 1914**. Britain and France have the largest areas; Belgium (Congo), the German Empire, Portugal and Italy (for example Libya) come in as well. Ethiopia and Liberia are not coloured: they stayed independent.
+            **Who got what?** About 1914 Britain and France had the largest areas. Belgium (Congo), the German Empire, Portugal and Italy (for example Libya) had colonies too. Only Ethiopia and Liberia stayed independent.
 
-            Many borders were drawn in Europe at a desk, often **straight as with a ruler**. The British prime minister Lord Salisbury himself said about it in 1890. Note: many people lived there, he just did not know them or their land.
+            **Borders from a desk.** Europeans drew many borders at desks in Europe, often **straight as with a ruler**. In this way the powers divided land among themselves without knowing it. The British prime minister (head of government) Lord Salisbury spoke about this himself in 1890:
       - type: quote
         text:
           de: "Wir haben Linien auf Karten gezogen, in Gegenden, in die noch nie ein weißer Mensch seinen Fuß gesetzt hat. Wir haben einander Berge, Flüsse und Seen geschenkt. Nur wussten wir nicht genau, wo diese Berge, Flüsse und Seen lagen."
@@ -86,9 +86,9 @@ blocks:
       - type: text
         text:
           de: |
-            Wer ist hier nicht gefragt? Die Menschen, die dort lebten. Gemeinschaften wurden durch neue Grenzen getrennt, andere wurden in einer Kolonie zusammengefasst, obwohl sie wenig verband.
+            **Niemand fragte die Menschen, die dort lebten.** Deshalb zerschnitten neue Grenzen manche Gemeinschaften. Andere kamen in dieselbe Kolonie, obwohl sie wenig verband.
           en: |
-            Who is not asked here? The people who lived there. Communities were split by new borders, others were joined in one colony although little connected them.
+            **Nobody asked the people who lived there.** So new borders cut some communities apart. Others ended up in the same colony although little connected them.
   - type: section
     id: heute
     title: { de: "Folgen bis heute", en: "Effects today" }
@@ -96,9 +96,13 @@ blocks:
       - type: text
         text:
           de: |
-            Heute gibt es in Afrika über 50 Staaten. Viele Grenzen gehen auf die Kolonialzeit zurück. Als die Staaten unabhängig wurden, standen sie vor einer Wahl: Sie konnten neue Grenzen ziehen, das hätte Streit gebracht, oder die alten behalten. 1964 beschlossen die Staaten Afrikas in der Organisation für Afrikanische Einheit, die Grenzen aus der Kolonialzeit zu behalten. Konflikte heute haben viele Gründe, die Grenzen sind nur einer davon.
+            **Warum gibt es die Grenzen noch?** Heute gibt es in Afrika über 50 Staaten. Viele ihrer Grenzen stammen aus der Kolonialzeit. Als die Staaten unabhängig wurden, mussten sie wählen: neue Grenzen ziehen oder die alten behalten. Neue Grenzen hätten Streit gebracht. Deshalb beschlossen die Staaten Afrikas 1964 in der Organisation für Afrikanische Einheit (einem Zusammenschluss dieser Staaten), die alten Grenzen zu behalten.
+
+            Konflikte von heute haben viele Gründe. Die Grenzen sind nur einer davon.
           en: |
-            Today there are over 50 states in Africa. Many borders go back to colonial times. When the states became independent they faced a choice: they could draw new borders, which would have caused disputes, or keep the old ones. In 1964 the states of Africa agreed in the Organisation of African Unity to keep the borders from colonial times. Conflicts today have many causes; the borders are only one of them.
+            **Why do the borders still exist?** Today there are over 50 states in Africa. Many of their borders date from colonial times. When the states became independent they had to choose: draw new borders or keep the old ones. New borders would have caused disputes. So in 1964 the states of Africa agreed in the Organisation of African Unity (an association of these states) to keep the old borders.
+
+            Conflicts today have many causes. The borders are only one of them.
   - type: section
     id: uebung
     title: { de: Übung, en: Practice }
@@ -153,8 +157,8 @@ blocks:
         options:
           - text:
               {
-                de: "Sie entstanden in Europa nach Karten, nicht nach den Gebieten der Menschen",
-                en: "They were made in Europe from maps, not from the areas of the people",
+                de: "Europäer zogen sie nach Karten, nicht nach den Gebieten der Menschen dort",
+                en: "Europeans drew them from maps, not from the areas of the people there",
               }
             correct: true
             info:
@@ -177,8 +181,8 @@ blocks:
             correct: false
             info: { de: "Afrikanische Herrscher saßen nicht am Tisch.", en: "African rulers were not at the table." }
         explanation:
-          de: "Die Grenzen entstanden aus Verträgen der Kolonialmächte."
-          en: "The borders came from treaties between the colonial powers."
+          de: "Die Grenzen entstanden, weil die Kolonialmächte Verträge miteinander schlossen."
+          en: "The borders arose because the colonial powers made treaties with each other."
       - type: single-choice
         id: grenzen-aendern
         text:
@@ -215,8 +219,8 @@ blocks:
                 en: "It was a decision of the African states themselves.",
               }
         explanation:
-          de: "Sie entschieden selbst, wie sie mit diesem Erbe umgehen."
-          en: "They decided for themselves how to deal with this legacy."
+          de: "Die Staaten Afrikas entschieden selbst, wie sie mit diesem Erbe der Kolonialzeit umgehen."
+          en: "The states of Africa decided for themselves how to deal with this legacy of colonial times."
       - type: ordering
         id: afrika-reihenfolge
         text:
@@ -234,5 +238,5 @@ blocks:
               en: "The states of Africa decide to keep the borders",
             }
         explanation:
-          de: "Berlin 1884/85, Adwa 1896, Libyen 1911/12, Beschluss der Staaten Afrikas 1964."
-          en: "Berlin 1884/85, Adwa 1896, Libya 1911/12, decision of the African states 1964."
+          de: "Die Berliner Konferenz tagte 1884/85. Die Schlacht bei Adwa war 1896. Italien eroberte Libyen 1911/12. Die Staaten Afrikas fassten ihren Beschluss 1964."
+          en: "The Berlin Conference met in 1884/85. The battle of Adwa was in 1896. Italy conquered Libya in 1911/12. The African states took their decision in 1964."

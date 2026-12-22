@@ -18,11 +18,41 @@ blocks:
           de: |
             **Leitfrage des Kapitels: Warum teilten europäische Staaten um 1900 die Welt unter sich auf, und was bedeutete das für die Menschen dort?**
 
-            Du lernst auf dieser Seite, auf einer Karte zu zeigen, wer um 1914 Kolonien hatte (Gebiete, die ein fremder Staat beherrscht), und zu erklären, was **Imperialismus** heißt (der Drang von Staaten, ihre Macht über andere Länder auszudehnen). Vorher hast du gelernt, wie in Europa Fabriken wuchsen und Nationalstaaten entstanden. Daran knüpft diese Seite an.
+            Auf dieser Seite klärst du zuerst, **wer** um 1914 Kolonien hatte. Eine Kolonie ist ein Gebiet, das ein fremder Staat beherrscht. Du lernst auch, was **Imperialismus** heißt: das Streben eines Staates, seine Macht über andere Länder auszudehnen. Du weißt schon, dass in Europa Fabriken wuchsen und Nationalstaaten entstanden. Daran knüpft diese Seite an. Der Zeitstrahl zeigt, wann das alles geschah.
           en: |
             **Key question of the chapter: Why did European states divide the world up among themselves around 1900, and what did this mean for the people living there?**
 
-            On this page you learn to show on a map who had colonies about 1914 (areas ruled by a foreign state), and to explain what **imperialism** means (the drive of states to extend their power over other countries). Before this, you learned how factories grew in Europe and how nation states formed. This page builds on that.
+            On this page you first find out **who** had colonies about 1914. A colony is an area ruled by a foreign state. You also learn what **imperialism** means: a state's drive to extend its power over other countries. You already know that factories grew in Europe and that nation states formed. This page builds on that. The timeline shows when all this happened.
+      - type: vue-component
+        component: ZeitstrahlAnzeige
+        props:
+          massstab: gross
+          abschnitt: { von: 1880, bis: 1914, name: { de: Kolonien, en: Colonies } }
+          frueher:
+            - { name: { de: Industrialisierung, en: Industrialisation }, jahr: 1850 }
+            - { name: { de: Reichsgründung, en: German Empire }, jahr: 1871 }
+          ereignisse:
+            - { name: { de: Berliner Konferenz, en: Berlin Conference }, jahr: 1884 }
+          texte:
+            massstab: { de: "Maßstab: die Neuzeit", en: "Scale: modern times" }
+            ausschnitt: { de: "Ausschnitt", en: "Close-up" }
+            kaestchen: { de: "Maßstab: Epochen.", en: "Scale: periods." }
+            satz:
+              de: "Zeitstrahl der Neuzeit. Hervorgehoben ist der Imperialismus von 1880 bis 1914. Davor liegen die Industrialisierung und die Gründung des Deutschen Reichs 1871."
+              en: "Timeline of modern times. Highlighted is imperialism from 1880 to 1914. Before it come industrialisation and the founding of the German Empire in 1871."
+            ur: { de: "Ur­ge­schich­te", en: "Pre­his­tory" }
+            antike: { de: "Antike", en: "Ancient times" }
+            mittelalter: { de: "Mittel­alter", en: "Middle Ages" }
+            neuzeit: { de: "Neuzeit", en: "Modern times" }
+            schrift: { de: "ca. 3000 v. Chr.", en: "about 3000 BC" }
+            christi: { de: "Christi Geburt", en: "Birth of Christ" }
+            heute: { de: "heute", en: "today" }
+            vChr: { de: "v. Chr.", en: "BC" }
+            ereignisse: { de: "Eingetragen:", en: "Marked:" }
+            davor: { de: "Davor schon eingetragen:", en: "Already marked before:" }
+        nojs:
+          de: "Zeitstrahl der Neuzeit. Hervorgehoben ist der Imperialismus von 1880 bis 1914. Davor: Industrialisierung um 1850 und Reichsgründung 1871. Im Abschnitt: die Berliner Konferenz 1884."
+          en: "Timeline of modern times. Highlighted is imperialism from 1880 to 1914. Before it: industrialisation about 1850 and the German Empire in 1871. Inside: the Berlin Conference in 1884."
       - type: single-choice
         id: schaetzung
         text:
@@ -70,39 +100,9 @@ blocks:
       - type: text
         text:
           de: |
-            Schalte zwischen **um 1880** und **um 1914** um. Dicke Ränder zeigen, was neu dazukam. Die Gebiete sind grob gezeichnet. Die Karte zeigt, wer ein Gebiet **beherrschte**, nicht, wer dort lebte.
+            Die Karte beantwortet die Frage: Wer beherrschte welches Gebiet, erst um 1880 und dann um 1914? Schalte zwischen den beiden Ständen um. Dicke Ränder zeigen, was neu dazukam. Die Gebiete sind grob gezeichnet. Die Karte zeigt, wer ein Gebiet **beherrschte**, nicht, wer dort lebte.
           en: |
-            Switch between **about 1880** and **about 1914**. Thick borders show what is new. The areas are drawn roughly. The map shows who **ruled** an area, not who lived there.
-      - type: vue-component
-        component: ZeitstrahlAnzeige
-        props:
-          massstab: gross
-          abschnitt: { von: 1880, bis: 1914, name: { de: Kolonien, en: Colonies } }
-          frueher:
-            - { name: { de: Industrialisierung, en: Industrialisation }, jahr: 1850 }
-            - { name: { de: Reichsgründung, en: German Empire }, jahr: 1871 }
-          ereignisse:
-            - { name: { de: Berliner Konferenz, en: Berlin Conference }, jahr: 1884 }
-          texte:
-            massstab: { de: "Maßstab: die Neuzeit", en: "Scale: modern times" }
-            ausschnitt: { de: "Ausschnitt", en: "Close-up" }
-            kaestchen: { de: "Maßstab: Epochen.", en: "Scale: periods." }
-            satz:
-              de: "Zeitstrahl der Neuzeit. Hervorgehoben ist der Imperialismus von 1880 bis 1914. Davor liegen die deutsche Reichsgründung 1871 und die Industrialisierung."
-              en: "Timeline of modern times. Highlighted is imperialism from 1880 to 1914. Before it come the founding of the German Empire in 1871 and industrialisation."
-            ur: { de: "Ur­ge­schich­te", en: "Pre­his­tory" }
-            antike: { de: "Antike", en: "Ancient times" }
-            mittelalter: { de: "Mittel­alter", en: "Middle Ages" }
-            neuzeit: { de: "Neuzeit", en: "Modern times" }
-            schrift: { de: "ca. 3000 v. Chr.", en: "about 3000 BC" }
-            christi: { de: "Christi Geburt", en: "Birth of Christ" }
-            heute: { de: "heute", en: "today" }
-            vChr: { de: "v. Chr.", en: "BC" }
-            ereignisse: { de: "Eingetragen:", en: "Marked:" }
-            davor: { de: "Davor schon eingetragen:", en: "Already marked before:" }
-        nojs:
-          de: "Zeitstrahl der Neuzeit. Hervorgehoben ist der Imperialismus von 1880 bis 1914. Davor: Industrialisierung um 1850 und Reichsgründung 1871. Im Abschnitt: die Berliner Konferenz 1884."
-          en: "Timeline of modern times. Highlighted is imperialism from 1880 to 1914. Before it: industrialisation about 1850 and the German Empire in 1871. Inside: the Berlin Conference in 1884."
+            The map answers the question: who ruled which area, first about 1880 and then about 1914? Switch between the two stages. Thick borders show what is new. The areas are drawn roughly. The map shows who **ruled** an area, not who lived there.
       - type: vue-component
         component: KarteAnzeige
         props:
@@ -123,8 +123,8 @@ blocks:
               ausschnitt: { west: -25, ost: 150, sued: -40, nord: 62 }
               gebiete: [gb-alt, gb-neu, fr-alt, fr-neu, de-neu, be-neu, pt-alt, it-neu, nl-alt]
               satz:
-                de: "Um 1914: dazu Deutschland, Belgien und Italien. Großbritannien und Frankreich haben große Teile Afrikas und Südostasiens dazugewonnen."
-                en: "About 1914: Germany, Belgium and Italy have joined. Britain and France have gained large parts of Africa and Southeast Asia."
+                de: "Um 1914: Dazu kommen das Deutsche Reich, Belgien und Italien. Großbritannien und Frankreich haben große Teile Afrikas und Südostasiens dazugewonnen."
+                en: "About 1914: the German Empire, Belgium and Italy have joined. Britain and France have gained large parts of Africa and Southeast Asia."
           texte:
             staende: { de: "Stand der Karte", en: "Stage of the map" }
             gebiete: { de: "Gebiete:", en: "Areas:" }
@@ -136,8 +136,8 @@ blocks:
               en: "The letters are in the map, the names in the list."
             karte: { de: "Karte der Kolonialreiche.", en: "Map of the colonial empires." }
         nojs:
-          de: "Karte der Welt mit den Kolonialreichen um 1880 und um 1914. Um 1880 gehören Gebiete in Indien, Kanada, Australien, Algerien und an den Küsten Afrikas zu Großbritannien, Frankreich, Portugal und den Niederlanden. Um 1914 ist fast ganz Afrika aufgeteilt: Großbritannien, Frankreich, Deutschland, Belgien, Italien und Portugal. Nur Äthiopien und Liberia sind unabhängig."
-          en: "Map of the world with the colonial empires about 1880 and about 1914. About 1880 areas in India, Canada, Australia, Algeria and on the coasts of Africa belong to Britain, France, Portugal and the Netherlands. About 1914 nearly all of Africa is divided up: Britain, France, Germany, Belgium, Italy and Portugal. Only Ethiopia and Liberia are independent."
+          de: "Karte der Welt mit den Kolonialreichen um 1880 und um 1914. Um 1880 gehören Gebiete in Indien, Kanada, Australien, Algerien und an den Küsten Afrikas zu Großbritannien, Frankreich, Portugal und den Niederlanden. Um 1914 ist fast ganz Afrika aufgeteilt: Es gehört Großbritannien, Frankreich, dem Deutschen Reich, Belgien, Italien und Portugal. Nur Äthiopien und Liberia sind unabhängig."
+          en: "Map of the world with the colonial empires about 1880 and about 1914. About 1880 areas in India, Canada, Australia, Algeria and on the coasts of Africa belong to Britain, France, Portugal and the Netherlands. About 1914 nearly all of Africa is divided up: It belongs to Britain, France, the German Empire, Belgium, Italy and Portugal. Only Ethiopia and Liberia are independent."
   - type: section
     id: erklaerung
     title:
@@ -157,13 +157,17 @@ blocks:
       - type: text
         text:
           de: |
-            Eine **Kolonie** ist ein Gebiet, das ein fremder Staat beherrscht. **Imperialismus** nennen wir die Zeit, vor allem von etwa 1880 bis 1914, in der Staaten wie Großbritannien, Frankreich und das Deutsche Reich ihre Herrschaft über andere Länder stark ausdehnten. Die Staaten waren auch Rivalen (Gegner im Wettstreit): Jeder wollte nicht hinter den anderen zurückbleiben.
+            **Warum sprechen wir von einer Zeit des Imperialismus?** Vor allem von etwa 1880 bis 1914 dehnten Staaten wie Großbritannien, Frankreich und das Deutsche Reich ihre Herrschaft über andere Länder stark aus. Dabei waren sie Rivalen, also Gegner im Wettstreit. Keiner wollte hinter den anderen zurückbleiben.
 
-            Kolonien gab es schon früher, etwa nach 1492 in Amerika. Neu war um 1880 das Tempo und dass ein Kontinent fast ganz aufgeteilt wurde.
+            **Was war neu?** Kolonien gab es schon früher, etwa nach 1492 in Amerika. Neu waren um 1880 das Tempo und dass ein Kontinent fast ganz aufgeteilt wurde.
+
+            Welche Staaten hatten um 1914 welche Kolonien? Die Tabelle zeigt Beispiele.
           en: |
-            A **colony** is an area ruled by a foreign state. **Imperialism** is the name for the time, mainly from about 1880 to 1914, when states such as Britain, France and the German Empire greatly extended their rule over other countries. The states were also rivals: none wanted to fall behind the others.
+            **Why do we speak of a time of imperialism?** Mainly from about 1880 to 1914, states such as Britain, France and the German Empire greatly extended their rule over other countries. They were rivals, competing with each other. None wanted to fall behind the others.
 
-            Colonies existed earlier, for example in America after 1492. What was new about 1880 was the speed, and that a whole continent was almost entirely divided up.
+            **What was new?** Colonies existed earlier, for example in America after 1492. What was new about 1880 was the speed, and that a whole continent was almost entirely divided up.
+
+            Which states had which colonies about 1914? The table shows examples.
       - type: table
         caption:
           { de: "Einige Kolonialmächte und Kolonien um 1914", en: "Some colonial powers and colonies about 1914" }
@@ -221,8 +225,8 @@ blocks:
             correct: true
             info:
               {
-                de: "Der belgische König Leopold II. erhielt das Kongobecken, später übernahm der belgische Staat es.",
-                en: "The Belgian king Leopold II obtained the Congo basin, and later the Belgian state took it over.",
+                de: "Zuerst erhielt der belgische König Leopold II. das Gebiet am Fluss Kongo. Später übernahm der belgische Staat es.",
+                en: "First the Belgian king Leopold II obtained the area around the river Congo. Later the Belgian state took it over.",
               }
           - text: { de: Italien, en: Italy }
             correct: true
@@ -243,8 +247,8 @@ blocks:
             info:
               { de: "Frankreich herrschte schon um 1880 in Algerien.", en: "France already ruled Algeria about 1880." }
         explanation:
-          de: "Staaten, die erst spät dabei waren, drängten nach 1880 besonders. So wuchs die Rivalität."
-          en: "States that joined late pushed especially hard after 1880. That raised the rivalry."
+          de: "Manche Staaten bekamen erst spät Kolonien. Deshalb drängten sie nach 1880 besonders, und die Rivalität wuchs."
+          en: "Some states gained colonies only late. So they pushed especially hard after 1880, and the rivalry grew."
       - type: single-choice
         id: kolonie-frei
         text:
@@ -270,7 +274,7 @@ blocks:
             correct: false
             info:
               {
-                de: "Das beschreibt ein Bündnis. Eine Kolonie wurde beherrscht, oft gegen den Willen.",
+                de: "Das beschreibt ein Bündnis. Eine Kolonie wurde beherrscht, oft gegen den Willen der Menschen.",
                 en: "That describes an alliance. A colony was ruled, often against the people's will.",
               }
           - text:
@@ -285,7 +289,7 @@ blocks:
                 en: "Even then the government would be independent. In a colony it was not.",
               }
         explanation:
-          de: "Entscheidend ist, wer regiert: In der Kolonie ein fremder Staat."
+          de: "Entscheidend ist, wer regiert. In einer Kolonie regiert ein fremder Staat."
           en: "What matters is who governs: in a colony a foreign state."
       - type: ordering
         id: reihenfolge

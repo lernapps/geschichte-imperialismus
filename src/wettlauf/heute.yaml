@@ -14,21 +14,21 @@ blocks:
       - type: text
         text:
           de: |
-            Nach dieser Seite kannst du Folgen der Kolonialzeit heute nennen und die Leitfrage des Kapitels beantworten. Die Seite davor handelte vom Alltag im Kongo. Jetzt fragst du: Was davon spüren wir bis heute?
+            Die Kolonialherrschaft brachte den Menschen Gewalt und Zwang, und sie hinterließ Spuren. Nach dieser Seite kannst du Folgen der Kolonialzeit von heute nennen und die Leitfrage des Kapitels beantworten.
 
             **Grenzen.** Viele Staatsgrenzen in Afrika gehen auf Linien zurück, die Europäer um 1900 zogen.
 
-            **Straßennamen.** In vielen deutschen Städten tragen Straßen die Namen von Männern, die Kolonien eroberten. Menschen streiten darüber, ob das so bleiben soll.
+            **Straßennamen.** In vielen deutschen Städten sind Straßen nach Männern benannt, die Kolonien eroberten. Weil ein Straßenname jemanden ehrt, streiten Menschen darüber, ob das so bleiben soll.
 
-            **Museumsobjekte.** 1897 plünderten britische Soldaten die Stadt Benin im heutigen Nigeria (nicht der heutige Staat Benin). Tausende Kunstwerke aus Messing (einem Metall), die **Benin-Bronzen**, kamen nach Europa, auch in deutsche Museen. 2022 gab Deutschland das Eigentum an diesen Stücken an Nigeria zurück, und erste Stücke wurden zurückgegeben.
+            **Kunstwerke in Museen.** 1897 plünderten britische Soldaten die Stadt Benin im heutigen Nigeria (nicht der heutige Staat Benin). So kamen Tausende Kunstwerke aus Messing (einem Metall), die **Benin-Bronzen**, nach Europa, auch in deutsche Museen. 2022 gab Deutschland das Eigentum an seinen Stücken an Nigeria zurück und übergab die ersten.
           en: |
-            After this page you can name effects of colonial times today and answer the key question of the chapter. The page before was about everyday life in the Congo. Now you ask: what do we still feel today?
+            Colonial rule brought people violence and force, and it left traces. After this page you can name effects of colonial times that we see today and answer the key question of the chapter.
 
             **Borders.** Many state borders in Africa go back to lines that Europeans drew around 1900.
 
-            **Street names.** In many German cities streets bear the names of men who conquered colonies. People argue about whether this should stay.
+            **Street names.** In many German cities streets are named after men who conquered colonies. A street name honours a person, so people argue about whether this should stay.
 
-            **Museum objects.** In 1897 British soldiers looted the city of Benin in today's Nigeria (not today's state of Benin). Thousands of brass works of art, the **Benin Bronzes**, came to Europe, also to German museums. In 2022 Germany returned the ownership to Nigeria, and the first pieces were handed back.
+            **Works of art in museums.** In 1897 British soldiers looted the city of Benin in today's Nigeria (not today's state of Benin). This is how thousands of brass works of art, the **Benin Bronzes**, came to Europe, also to German museums. In 2022 Germany returned the ownership of its pieces to Nigeria and handed over the first ones.
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
@@ -44,8 +44,8 @@ blocks:
             ausschnitt: { de: "Ausschnitt", en: "Close-up" }
             kaestchen: { de: "Maßstab: Epochen.", en: "Scale: periods." }
             satz:
-              de: "Zeitstrahl der Neuzeit. Hervorgehoben ist der Imperialismus von 1880 bis 1914. Davor liegen die deutsche Reichsgründung 1871 und die Industrialisierung."
-              en: "Timeline of modern times. Highlighted is imperialism from 1880 to 1914. Before it come the founding of the German Empire in 1871 and industrialisation."
+              de: "Zeitstrahl der Neuzeit. Hervorgehoben ist der Imperialismus von 1880 bis 1914. Davor liegen die Industrialisierung und die Gründung des Deutschen Reichs 1871."
+              en: "Timeline of modern times. Highlighted is imperialism from 1880 to 1914. Before it come industrialisation and the founding of the German Empire in 1871."
             ur: { de: "Ur­ge­schich­te", en: "Pre­his­tory" }
             antike: { de: "Antike", en: "Ancient times" }
             mittelalter: { de: "Mittel­alter", en: "Middle Ages" }
@@ -96,8 +96,8 @@ blocks:
         distractors:
           - { de: "Ein Beschluss afrikanischer Dorfgemeinschaften", en: "A decision of African village communities" }
         explanation:
-          de: "Alle drei Spuren führen zu Entscheidungen von Europäern in der Kolonialzeit."
-          en: "All three traces lead to decisions of Europeans in colonial times."
+          de: "Alle drei Spuren gehen darauf zurück, was Europäer in der Kolonialzeit entschieden und taten."
+          en: "All three traces go back to what Europeans decided and did in colonial times."
   - type: section
     id: urteil
     title: { de: "Mein Urteil zur Leitfrage", en: "My judgement on the key question" }
@@ -107,11 +107,11 @@ blocks:
           de: |
             **Leitfrage: Warum teilten europäische Staaten um 1900 die Welt unter sich auf, und was bedeutete das für die Menschen dort?**
 
-            Nutze, was du im Kapitel gelesen hast: Quellen von Kolonialherren, Stimmen aus Afrika und Indien und Spuren von heute.
+            Für deine Antwort nutzt du, was du im Kapitel gelesen hast: Quellen der Kolonialmächte, Stimmen aus Afrika und Indien und Spuren von heute. Zuerst prüfst du Belege. Dann beschreibst du die Lage in eigenen Worten.
           en: |
             **Key question: Why did European states divide the world up among themselves around 1900, and what did this mean for the people living there?**
 
-            Use what you read in the chapter: sources of colonial rulers, voices from Africa and India, and traces of today.
+            For your answer, use what you read in the chapter: sources from the colonial powers, voices from Africa and India, and traces of today. First you check evidence. Then you describe the situation in your own words.
   - type: section
     id: uebung
     title: { de: Übung, en: Practice }
@@ -139,7 +139,11 @@ blocks:
                 en: "In the Congo guards held women so that men delivered rubber.",
               }
             correct: true
-            info: { de: "Gewalt sicherte den Gewinn der Firmen.", en: "Violence secured the companies' profits." }
+            info:
+              {
+                de: "Die Firmen verdienten, weil Gewalt die Menschen zur Arbeit zwang.",
+                en: "The companies made money because violence forced people to work.",
+              }
           - text:
               {
                 de: "Ferry sagte, Kolonien seien eine gute Geldanlage für reiche Länder.",
@@ -163,8 +167,8 @@ blocks:
                 en: "Italy attacked Ethiopia and lost at Adwa in 1896.",
               }
         explanation:
-          de: "Gute Belege sind Quellen, die zeigen, wer entschied und wer die Folgen trug."
-          en: "Good evidence is sources that show who decided and who bore the consequences."
+          de: "Gute Belege zeigen, wer entschied, wem es nützte und wer die Folgen trug."
+          en: "Good evidence shows who decided, who gained and who bore the consequences."
       - type: single-choice
         id: urteilsart
         text:
@@ -197,11 +201,11 @@ blocks:
             correct: false
             info:
               {
-                de: "Ein Urteil gewichtet Belege und nennt die Sicht.",
-                en: "A judgement weighs evidence and names the view.",
+                de: "Belege sind nicht für jede Meinung gleich stark. Ein Urteil wägt sie ab und nennt die eigene Sicht.",
+                en: "Evidence does not support every opinion equally. A judgement weighs it and names its point of view.",
               }
         explanation:
-          de: "In Geschichte begründest du dein Urteil mit Quellen."
+          de: "Im Fach Geschichte begründest du dein Urteil mit Quellen."
           en: "In history you justify your judgement with sources."
       - type: single-choice
         id: heute-folgen
@@ -239,5 +243,40 @@ blocks:
                 en: "Borders and disputes over returns still have an effect.",
               }
         explanation:
-          de: "Die Folgen reichen bis heute."
-          en: "The effects reach to today."
+          de: "Was in der Kolonialzeit geschah, wirkt bis heute."
+          en: "What happened in colonial times still has an effect today."
+      - type: open-task
+        id: lage-und-gruende
+        task:
+          de: "Beschreibe in eigenen Worten, wie die Lage beim Wettlauf um die Welt um 1900 war und was die Menschen dazu brachte, Kolonien zu erobern oder sich dagegen zu wehren."
+          en: "Describe in your own words what the situation was in the race for the world around 1900, and what made people conquer colonies or fight against this."
+        points:
+          - text:
+              de: "Die europäischen Staaten waren Rivalen und wollten Rohstoffe, Märkte, Macht und Ansehen."
+              en: "The European states were rivals and wanted raw materials, markets, power and prestige."
+            source: /wettlauf/motive/#motive
+          - text:
+              de: "Viele Europäer rechtfertigten die Herrschaft mit Rassismus."
+              en: "Many Europeans used racism to justify their rule."
+            source: /wettlauf/motive/#motive
+          - text:
+              de: "Die Menschen in den Kolonien wurden nicht gefragt und litten unter Zwang und Gewalt."
+              en: "The people in the colonies were not asked and suffered force and violence."
+            source: /wettlauf/leben-unter-herrschaft/#erklaerung
+          - text:
+              de: "Manche wehrten sich, weil sie keine fremde Herrschaft wollten, etwa Äthiopien."
+              en: "Some fought back because they did not want foreign rule, for example Ethiopia."
+            source: /wettlauf/berliner-konferenz/#stimme
+          - text:
+              de: "Du schreibst ganze Sätze und verbindest sie mit weil oder deshalb."
+              en: "You write full sentences and link them with because or so."
+            kind: form
+        solution:
+          de: |
+            Um 1900 waren europäische Staaten Rivalen. Ihre Fabriken brauchten Rohstoffe und Käufer, und Kolonien galten als Zeichen von Macht. Deshalb wollte kein Staat zurückbleiben. Politiker hofften auch, Probleme zu Hause zu lösen. Viele Europäer behaupteten außerdem, sie seien anderen überlegen. So rechtfertigten sie die Herrschaft.
+
+            Die Menschen in den Kolonien wurden nicht gefragt. Viele mussten unter Zwang und Gewalt arbeiten, und Geld floss aus Ländern wie Indien ab. Manche wehrten sich, weil sie frei bleiben wollten. Äthiopien siegte 1896 gegen Italien, und in Deutsch-Ostafrika kam es zum Maji-Maji-Aufstand.
+          en: |
+            Around 1900 European states were rivals. Their factories needed raw materials and buyers, and colonies were seen as a sign of power. So no state wanted to fall behind. Politicians also hoped to solve problems at home. Many Europeans also claimed they were better than others. In this way they justified their rule.
+
+            The people in the colonies were not asked. Many had to work under force and violence, and money flowed out of countries like India. Some fought back because they wanted to stay free. Ethiopia defeated Italy in 1896, and in German East Africa there was the Maji Maji uprising.
