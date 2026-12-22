@@ -39,15 +39,19 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 ## Context: the page “Why did states want colonies? The motives”
 
-Find four motives of imperialism in voices of the time and compare them with the view of the people in the colonies.
+Find four motives for colonies in voices of the time and compare them with a view from a colony.
 
 ### Three men, three reasons
 
-After this page you can name motives of imperialism and back them with sources. On the page before you saw who had which colonies. Now you ask: **Why?** Three politicians said it themselves. Note: they wanted to justify their policy well. Their words are a source for their view, not for the truth.
+But **why** did states want colonies? After this page you can name motives (reasons for acting) for **imperialism** and back them with sources. Imperialism is a state's drive to extend its power over other countries.
 
-Interactive: Timeline of modern times. Highlighted is imperialism from 1880 to 1914. Before it: industrialisation about 1850 and the German Empire in 1871. Inside: the Berlin Conference in 1884.
+Three politicians said themselves why their country needed colonies. They wanted to convince others. So their words are a source for their view, not for the truth.
 
-**Warning:** The first quotation contains racist sentences. They are false. We show them because they show how Ferry thought.
+**Warning:** The first quotation contains racist sentences, which rank people by their origin. They are false. You still read them because they reveal how Ferry thought.
+
+**Words in the quotations:** Ferry calls colonial policy the “daughter of industrial policy”. He means that it follows from the policy for factories. The Briton Cecil Rhodes means by “the Empire” the British Empire, his country's world-wide realm. “A bread and butter question” means that it is about whether people have enough to live on. The German Bernhard von Bülow demands a “place in the sun”, that is colonies too. But he does not want to put anyone “in the shade”, which means pushing them aside.
+
+Interactive: Timeline of modern times. Highlighted are the colonies in the age of imperialism from 1880 to 1914. Before it: industrialisation about 1850 and the German Empire in 1871. Inside: the Berlin Conference in 1884.
 
 > Colonial policy is the daughter of industrial policy. […] For rich countries a colony is one of the best ways to invest money. […] The so-called superior races have a right over the so-called inferior races. They have the duty to civilise them.
 >
@@ -61,19 +65,29 @@ Interactive: Timeline of modern times. Highlighted is imperialism from 1880 to 1
 >
 > – Bernhard von Bülow, Speech in the Reichstag, 1897
 
-Source card for the three speeches:
+Who spoke when to whom, and what did he want to achieve?
+
+Source card for the three quotations:
 - Source | Who, when, for whom, why?
-- Ferry | French politician, 1885, for the deputies. He wanted to win money for colonies.
-- Rhodes | Businessman and politician, 1895, for listeners. He promoted the Empire.
-- Bülow | German secretary of state, 1897, for the Reichstag. He defended the occupation of Kiautschou and promoted a fleet and colonies.
+- Ferry | French politician, 1885, for the deputies (the parliament). He wanted them to grant money for colonies.
+- Rhodes | British businessman and politician, 1895, in a conversation passed on by a listener. He spoke up for the Empire, Britain's world-wide realm.
+- Bülow | German secretary of state (similar to a minister), 1897, for the Reichstag (the parliament). The Empire had occupied Kiautschou in China. He defended this and called for a fleet and colonies.
 
 ### Four motives
 
-From such voices historians read four motives. **Economy:** factories needed raw materials such as rubber, and markets on which to sell. **Power and prestige:** a strong state owned colonies. **Belief in superiority:** many Europeans claimed they were better than other people and had to “civilise” them. There are no “races” among humans; that is a false idea. We call this **racism**. It has no scientific basis. It served to justify rule. **Settlement and mission:** people wanted to gain land, or to convert people to Christianity.
+Historians read four motives from these and other voices.
+
+**Economy:** factories needed raw materials such as rubber. They also needed markets for their goods. Rhodes hoped that this would also prevent unemployment and civil war.
+
+**Power and prestige (standing):** a state with colonies was seen as strong. So no rival wanted to fall behind.
+
+**Belief in superiority:** many Europeans claimed they were better than other people and had to “civilise” them. But there are no “races” among humans. This claim is **racism**. It was meant to justify rule.
+
+**Settlement and mission:** some wanted to gain land to settle, others wanted to convert people to Christianity.
 
 - **Racism**: The false view that people are worth more or less because of their origin or looks. It has no scientific basis.
 
-**The other side:** Dadabhai Naoroji, an Indian who sat in the British Parliament, wrote a book in 1901. In it he worked out that each year much money flowed out of India to Britain, for officials' salaries, pensions and interest. He called it the “drain”. India received too little in return. (Retelling, not his exact words.)
+**The view from a colony:** Britain ruled India. Dadabhai Naoroji, an Indian, sat in the British Parliament. He wanted to show that India paid dearly for this rule. So in a book of 1901 he worked out that each year much money flowed out of India to Britain, for officials' salaries, pensions and interest. He called it the “drain”. India received too little in return. (Retelling, not his exact words.)
 
 ### Practice
 
@@ -90,7 +104,7 @@ From such voices historians read four motives. **Economy:** factories needed raw
 - Task: Which motive is mainly in each statement?
 - Answer format: match each item on the left with one on the right
 - Solution: “For rich countries a colony is one of the best ways to invest money.” (Ferry 1885) – Economy; “We also demand our place in the sun.” (Bülow 1897) – Power and prestige; Ferry 1885: the so-called superior races had the duty to civilise the so-called inferior. – Belief in superiority
-- Explanation: Ferry names money and racist ideas in one speech. One source can hold several motives.
+- Explanation: In one speech Ferry names both money and racist ideas. So one source can hold several motives.
 - Link: [../?via=tutor#zitat-motiv](../?via=tutor#zitat-motiv)
 
 ### Exercise rhodes-bote
@@ -102,19 +116,19 @@ From such voices historians read four motives. **Economy:** factories needed raw
   - ✗ The colonies should bring work and prosperity to the people there – Rhodes does not say this. The people in the colonies do not appear in his words.
   - ✗ The unemployed should serve as soldiers so that the state pays less – He names markets and land, not the army.
 - Solution: New markets and land to settle should reduce unrest at home
-- Explanation: Rhodes speaks to his own countrymen and names their benefit.
+- Explanation: Rhodes is British and thinks of his own countrymen. So he names what helps them.
 - Link: [../?via=tutor#rhodes-bote](../?via=tutor#rhodes-bote)
 
 ### Exercise sicht-naoroji
 
-- Task: What is missing in the speeches of Ferry and Rhodes, if you know Naoroji's view? More than one answer can be right.
+- Task: What is missing in the statements of Ferry and Rhodes, if you know Naoroji's view? More than one answer can be right.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ They leave out that the land and people in the colonies paid for it. – Naoroji worked out that money flowed out of India.
-  - ✓ The reasons show only the view of the colonial rulers. – Ferry, Rhodes and Bülow spoke to Europeans.
-  - ✗ All three reasons are correct and independently checked. – They are speeches by politicians who wanted to justify their policy.
-- Solution: They leave out that the land and people in the colonies paid for it.; The reasons show only the view of the colonial rulers.
-- Explanation: Sources of the rulers show their view. For the whole picture you also need voices of the ruled.
+  - ✓ The reasons show only the view of the colonial powers. – Ferry, Rhodes and Bülow were Europeans and thought of their own countries.
+  - ✗ All three reasons are correct and independently checked. – They are statements by politicians who wanted to justify their policy.
+- Solution: They leave out that the land and people in the colonies paid for it.; The reasons show only the view of the colonial powers.
+- Explanation: Sources from the colonial powers show only their view. For the whole picture you also need voices of the people in the colonies.
 - Link: [../?via=tutor#sicht-naoroji](../?via=tutor#sicht-naoroji)
 
 ### Exercise rassismus-stimmt

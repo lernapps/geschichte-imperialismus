@@ -41,11 +41,11 @@ This page is a recap: it goes over something the child should already know, and 
 
 A short recap: industrialisation in Germany, liberalism and nationalism.
 
-Can you do this already? **Industrialisation in Germany:** I can explain how industrialisation went in Germany and what role the railway and the customs union played. Factories made far more goods than craftspeople. They needed raw materials and buyers.
+Can you do this already? **Industrialisation in Germany:** I can explain how industrialisation went in Germany. I also know why the railway and the customs union mattered: the railway carried goods faster and more cheaply. In the customs union, German states had joined together so that they charged each other no customs duties (fees at the border). This made goods easier to sell. Factories made far more goods than craftspeople. So they needed many raw materials and many buyers.
 
-**Liberalism and nationalism:** I can explain what liberals and nationalists demanded in the 19th century. Many people wanted a nation state of their own and were proud of their nation. The German Empire was founded in 1871.
+**Liberalism and nationalism:** I can explain what liberals and nationalists demanded in the 19th century. Liberals wanted freedom and rights, nationalists wanted one shared state. Many people were proud of their nation and therefore wanted a nation state of their own. The German Empire was founded in 1871.
 
 Short test: What did factories especially need in order to make and sell many goods?
-- Raw materials and markets on which to sell the goods ✓: Exactly, and that becomes important in imperialism.
-- More craftspeople who make each good by hand: Factories replaced much handwork.
+- Raw materials and markets on which to sell the goods ✓: Exactly. This becomes important when states conquer colonies.
+- More craftspeople who make each good by hand: Factories replaced much handwork with machines.
 - Fewer railways, so that goods do not travel so far: Railways made transport faster and cheaper.

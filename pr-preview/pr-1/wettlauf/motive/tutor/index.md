@@ -39,15 +39,19 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Warum wollten Staaten Kolonien? Die Motive“
 
-Vier Motive des Imperialismus aus Stimmen der Zeit herauslesen und mit der Sicht der Menschen in den Kolonien vergleichen.
+Vier Motive (Beweggründe) für Kolonien aus Stimmen der Zeit herauslesen und mit einer Sicht aus einer Kolonie vergleichen.
 
 ### Drei Männer, drei Begründungen
 
-Nach dieser Seite kannst du Motive des Imperialismus nennen und an Quellen belegen. Auf der Seite davor hast du gesehen, wer welche Kolonien hatte. Jetzt fragst du: **Warum?** Drei Politiker sagten es selbst. Beachte: Sie wollten ihre Politik gut begründen. Ihre Worte sind eine Quelle für ihre Sicht, nicht für die Wahrheit.
+Doch **warum** wollten Staaten Kolonien? Nach dieser Seite kannst du Motive (Beweggründe) für den **Imperialismus** nennen und an Quellen belegen. Imperialismus ist das Streben eines Staates, seine Macht über andere Länder auszudehnen.
 
-Interaktiv: Zeitstrahl der Neuzeit. Hervorgehoben ist der Imperialismus von 1880 bis 1914. Davor: Industrialisierung um 1850 und Reichsgründung 1871. Im Abschnitt: die Berliner Konferenz 1884.
+Drei Politiker begründeten selbst, warum ihr Land Kolonien brauche. Weil sie andere überzeugen wollten, sind ihre Worte eine Quelle für ihre Sicht, nicht für die Wahrheit.
 
-**Achtung:** Das erste Zitat enthält rassistische Sätze. Sie sind falsch. Wir zeigen sie, weil sie zeigen, wie Ferry dachte.
+**Achtung:** Das erste Zitat enthält rassistische Sätze, also Sätze, die Menschen nach ihrer Herkunft abwerten. Sie sind falsch. Du liest sie trotzdem, weil sie verraten, wie Ferry dachte.
+
+**Worte aus den Zitaten:** Ferry nennt die Kolonialpolitik „Tochter der Industriepolitik“. Er meint: Sie folgt aus der Politik für die Fabriken. Der Brite Cecil Rhodes meint mit dem „Reich“ das britische Empire, das Weltreich seines Landes. „Brotfrage“ heißt: Es geht darum, ob die Menschen genug zum Leben haben. Der Deutsche Bernhard von Bülow verlangt einen „Platz an der Sonne“, also auch Kolonien. Dabei will er niemanden „in den Schatten stellen“, das heißt verdrängen.
+
+Interaktiv: Zeitstrahl der Neuzeit. Hervorgehoben sind die Kolonien in der Zeit des Imperialismus von 1880 bis 1914. Davor: Industrialisierung um 1850 und Reichsgründung 1871. Im Abschnitt: die Berliner Konferenz 1884.
 
 > Die Kolonialpolitik ist die Tochter der Industriepolitik. […] Für die reichen Länder ist die Kolonie eine der besten Geldanlagen. […] Die sogenannten höheren Rassen haben ein Recht gegenüber den sogenannten niederen Rassen. Sie haben die Pflicht, diese zu zivilisieren.
 >
@@ -61,19 +65,29 @@ Interaktiv: Zeitstrahl der Neuzeit. Hervorgehoben ist der Imperialismus von 1880
 >
 > – Bernhard von Bülow, Rede im Reichstag, 1897
 
-Quellenkärtchen zu den drei Reden:
+Wer sprach wann zu wem, und was wollte er erreichen?
+
+Quellenkärtchen zu den drei Zitaten:
 - Quelle | Wer, wann, für wen, warum?
-- Ferry | Französischer Politiker, 1885, für die Abgeordneten. Er wollte Geld für Kolonien bekommen.
-- Rhodes | Unternehmer und Politiker, 1895, für Zuhörer. Er warb für das Empire.
-- Bülow | Deutscher Staatssekretär, 1897, für den Reichstag. Er verteidigte die Besetzung von Kiautschou und warb für Flotte und Kolonien.
+- Ferry | Französischer Politiker, 1885, für die Abgeordneten (das Parlament). Er wollte, dass sie Geld für Kolonien geben.
+- Rhodes | Britischer Unternehmer und Politiker, 1895, in einem Gespräch, das ein Zuhörer weitergab. Er warb für das „Empire“, das britische Weltreich.
+- Bülow | Deutscher Staatssekretär (ähnlich einem Minister), 1897, für den Reichstag (das Parlament). Das Reich hatte Kiautschou in China besetzt. Er verteidigte das und warb für Flotte und Kolonien.
 
 ### Vier Motive
 
-Aus solchen Stimmen lesen Historikerinnen und Historiker vier Motive heraus. **Wirtschaft:** Fabriken brauchten Rohstoffe wie Kautschuk und Märkte, auf denen sie verkaufen konnten. **Macht und Prestige:** Ein starker Staat besaß Kolonien. **Überlegenheitsdenken:** Viele Europäer behaupteten, sie seien anderen Menschen überlegen und müssten sie „zivilisieren“. Es gibt keine „Rassen“ unter Menschen, das ist eine falsche Idee. Wir nennen so etwas **Rassismus**. Er hat keine wissenschaftliche Grundlage. Er diente dazu, Herrschaft zu rechtfertigen. **Siedlung und Mission:** Menschen wollten Land gewinnen oder Menschen zum Christentum bekehren.
+Historikerinnen und Historiker lesen aus solchen und anderen Stimmen vier Motive heraus.
+
+**Wirtschaft:** Fabriken brauchten Rohstoffe wie Kautschuk. Außerdem brauchten sie Märkte für ihre Waren. Rhodes hoffte, so auch Arbeitslosigkeit und Bürgerkrieg zu verhindern.
+
+**Macht und Prestige (Ansehen):** Wer Kolonien besaß, galt als starker Staat. Deshalb wollte kein Rivale zurückstehen.
+
+**Überlegenheitsdenken:** Viele Europäer behaupteten, sie seien anderen Menschen überlegen und müssten sie „zivilisieren“. Unter Menschen gibt es aber keine „Rassen“. Die Behauptung ist **Rassismus**. Sie sollte die Herrschaft rechtfertigen.
+
+**Siedlung und Mission:** Manche wollten Land zum Siedeln gewinnen, andere Menschen zum Christentum bekehren.
 
 - **Rassismus**: Die falsche Ansicht, Menschen seien wegen ihrer Herkunft oder ihres Aussehens mehr oder weniger wert. Sie hat keine wissenschaftliche Grundlage.
 
-**Die andere Seite:** Dadabhai Naoroji, ein Inder, der im britischen Parlament saß, schrieb 1901 ein Buch. Darin rechnete er vor: Jedes Jahr floss viel Geld aus Indien nach Großbritannien, für Gehälter von Beamten, Pensionen und Zinsen. Er nannte das „Abfluss“ („drain“). Indien bekomme dafür zu wenig zurück. (Nacherzählung, kein Wortlaut.)
+**Die Sicht aus einer Kolonie:** Indien wurde von Großbritannien beherrscht. Der Inder Dadabhai Naoroji saß im britischen Parlament. Er wollte zeigen, dass Indien für diese Herrschaft teuer bezahlte. Deshalb rechnete er 1901 in einem Buch vor: Jedes Jahr floss viel Geld aus Indien nach Großbritannien, für Gehälter von Beamten, Pensionen und Zinsen. Er nannte das „Abfluss“ („drain“). Indien bekomme dafür zu wenig zurück. (Nacherzählung, kein Wortlaut.)
 
 ### Übung
 
@@ -90,7 +104,7 @@ Aus solchen Stimmen lesen Historikerinnen und Historiker vier Motive heraus. **W
 - Aufgabe: Welches Motiv steckt vor allem in jeder Aussage?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
 - Lösung: „Für die reichen Länder ist die Kolonie eine der besten Geldanlagen.“ (Ferry 1885) – Wirtschaft; „Wir verlangen auch unseren Platz an der Sonne.“ (Bülow 1897) – Macht und Prestige; Ferry 1885: Die sogenannten höheren Rassen hätten die Pflicht, die sogenannten niederen zu zivilisieren. – Überlegenheitsdenken
-- Erklärung: Ferry nennt Geld und falsche Ideen über „Rassen“ in einer Rede. Eine Quelle kann mehrere Motive enthalten.
+- Erklärung: Ferry nennt in einer Rede sowohl Geld als auch falsche Ideen über „Rassen“. Eine Quelle kann also mehrere Motive enthalten.
 - Link: [../?via=tutor#zitat-motiv](../?via=tutor#zitat-motiv)
 
 ### Aufgabe rhodes-bote
@@ -99,22 +113,22 @@ Aus solchen Stimmen lesen Historikerinnen und Historiker vier Motive heraus. **W
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Neue Märkte und Siedlungsland sollen die Unruhe im eigenen Land verringern – Genau: Kolonien sollen Probleme zu Hause lösen.
-  - ✗ Die Kolonien sollen den Menschen dort Arbeit und Wohlstand bringen – Davon spricht Rhodes nicht. Die Menschen in den Kolonien kommen bei ihm nicht vor.
+  - ✗ Die Kolonien sollen den Menschen dort Arbeit und Wohlstand bringen – Davon spricht Rhodes nicht. Die Menschen in den Kolonien kommen in seinen Worten nicht vor.
   - ✗ Arbeitslose sollen als Soldaten dienen, damit der Staat weniger zahlen muss – Er nennt Märkte und Land, nicht das Heer.
 - Lösung: Neue Märkte und Siedlungsland sollen die Unruhe im eigenen Land verringern
-- Erklärung: Rhodes spricht zu seinen Landsleuten und nennt ihren Nutzen.
+- Erklärung: Rhodes ist Brite und denkt an seine Landsleute. Deshalb nennt er, was ihnen nützt.
 - Link: [../?via=tutor#rhodes-bote](../?via=tutor#rhodes-bote)
 
 ### Aufgabe sicht-naoroji
 
-- Aufgabe: Was fehlt in den Reden von Ferry und Rhodes, wenn man Naorojis Sicht kennt? Es können mehrere Antworten richtig sein.
+- Aufgabe: Was fehlt in den Aussagen von Ferry und Rhodes, wenn man Naorojis Sicht kennt? Es können mehrere Antworten richtig sein.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Sie lassen weg, dass das Land und die Menschen in den Kolonien dafür zahlten. – Naoroji rechnete vor, dass Geld aus Indien abfloss.
-  - ✓ Die Begründungen zeigen nur die Sicht der Kolonialherren. – Ferry, Rhodes und Bülow sprachen zu Europäern.
-  - ✗ Alle drei Begründungen stimmen und sind unabhängig geprüft. – Es sind Reden von Politikern, die ihre Politik rechtfertigen wollten.
-- Lösung: Sie lassen weg, dass das Land und die Menschen in den Kolonien dafür zahlten.; Die Begründungen zeigen nur die Sicht der Kolonialherren.
-- Erklärung: Quellen der Herrschenden zeigen ihre Sicht. Für ein ganzes Bild braucht man auch Stimmen der Beherrschten.
+  - ✓ Die Begründungen zeigen nur die Sicht der Kolonialmächte. – Ferry, Rhodes und Bülow waren Europäer und dachten an ihre eigenen Länder.
+  - ✗ Alle drei Begründungen stimmen und sind unabhängig geprüft. – Es sind Aussagen von Politikern, die ihre Politik rechtfertigen wollten.
+- Lösung: Sie lassen weg, dass das Land und die Menschen in den Kolonien dafür zahlten.; Die Begründungen zeigen nur die Sicht der Kolonialmächte.
+- Erklärung: Quellen der Kolonialmächte zeigen nur deren Sicht. Für ein ganzes Bild braucht man auch Stimmen der Menschen in den Kolonien.
 - Link: [../?via=tutor#sicht-naoroji](../?via=tutor#sicht-naoroji)
 
 ### Aufgabe rassismus-stimmt
@@ -122,7 +136,7 @@ Aus solchen Stimmen lesen Historikerinnen und Historiker vier Motive heraus. **W
 - Aufgabe: Ferry behauptet, „höhere Rassen“ hätten ein Recht über „niedere“. Wozu diente diese Behauptung vor allem?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Sie ließ Herrschaft und Gewinn wie eine Pflicht zur Zivilisierung aussehen – So wurde Herrschaft gerechtfertigt. Die Idee hat keine wissenschaftliche Grundlage.
+  - ✓ Sie ließ Herrschaft und Gewinn wie eine Pflicht zur Zivilisierung aussehen – So rechtfertigte man die Herrschaft. Die Idee hat keine wissenschaftliche Grundlage.
   - ✗ Sie war das Ergebnis von Forschung, die Politiker nur weitergaben – Rassismus ist keine Wissenschaft. Er wurde auch von Politikern benutzt.
   - ✗ Sie sollte die Menschen in den Kolonien vor Ausbeutung schützen – Im Gegenteil: Sie sollte die Ausbeutung erlauben.
 - Lösung: Sie ließ Herrschaft und Gewinn wie eine Pflicht zur Zivilisierung aussehen

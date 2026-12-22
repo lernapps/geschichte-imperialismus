@@ -39,29 +39,31 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Afrika wird aufgeteilt: Grenzen mit dem Lineal“
 
-Auf einer Karte zeigen, wie Afrika zwischen 1880 und 1914 aufgeteilt wurde, und die Folgen für die Grenzen heute nennen.
+Beschreiben, wie Afrika zwischen 1880 und 1914 aufgeteilt wurde, und die Folgen für die Grenzen von heute nennen.
 
 ### Ein Kontinent wird verteilt
 
-Nach dieser Seite kannst du beschreiben, wie Afrika zwischen 1880 und 1914 aufgeteilt wurde. Auf der Seite davor hast du die Berliner Konferenz kennengelernt. Hier siehst du, was danach geschah.
+Auf der Berliner Konferenz 1884/85 vereinbarten die Kolonialmächte (Staaten mit Kolonien) Regeln. Danach begann der Wettlauf um Afrika. Nach dieser Seite kannst du beschreiben, wie Afrika zwischen 1880 und 1914 aufgeteilt wurde.
 
 - Aufgabe `unabhaengig` (unten)
 
-### Das Lineal im Kopf
+### Grenzen wie mit dem Lineal
 
-Schalte auf **um 1914**. Großbritannien und Frankreich haben die größten Gebiete, dazu kommen Belgien (Kongo), das Deutsche Reich, Portugal und Italien (zum Beispiel Libyen). Äthiopien und Liberia sind nicht gefärbt: Sie blieben unabhängig.
+**Wer bekam was?** Großbritannien und Frankreich hatten um 1914 die größten Gebiete. Auch Belgien (Kongo), das Deutsche Reich, Portugal und Italien (zum Beispiel Libyen) hatten Kolonien. Nur Äthiopien und Liberia blieben unabhängig.
 
-Viele Grenzen wurden in Europa am Schreibtisch gezogen, oft **gerade wie mit dem Lineal**. Der britische Premierminister Lord Salisbury sagte 1890 selbst darüber. Beachte: Dort lebten viele Menschen, nur kannte er sie und ihr Land nicht.
+**Grenzen vom Schreibtisch.** Viele Grenzen zogen Europäer in Europa am Schreibtisch, oft **gerade wie mit dem Lineal**. Die Kolonialmächte schlossen darüber Verträge miteinander, oft ohne das Land zu kennen. Wer ein Land nicht kennt, zieht auf der Karte leicht einfach eine gerade Linie. Darüber sprach der britische Premierminister (Regierungschef) Lord Salisbury 1890 selbst:
 
 > Wir haben Linien auf Karten gezogen, in Gegenden, in die noch nie ein weißer Mensch seinen Fuß gesetzt hat. Wir haben einander Berge, Flüsse und Seen geschenkt. Nur wussten wir nicht genau, wo diese Berge, Flüsse und Seen lagen.
 >
 > – Lord Salisbury, Rede in London, überliefert; Wortlaut nicht am Original geprüft, 1890
 
-Wer ist hier nicht gefragt? Die Menschen, die dort lebten. Gemeinschaften wurden durch neue Grenzen getrennt, andere wurden in einer Kolonie zusammengefasst, obwohl sie wenig verband.
+**Niemand fragte die Menschen, die dort lebten.** Deshalb zerschnitten neue Grenzen manche Gemeinschaften. Andere kamen in dieselbe Kolonie, obwohl sie wenig verband.
 
 ### Folgen bis heute
 
-Heute gibt es in Afrika über 50 Staaten. Viele Grenzen gehen auf die Kolonialzeit zurück. Als die Staaten unabhängig wurden, standen sie vor einer Wahl: Sie konnten neue Grenzen ziehen, das hätte Streit gebracht, oder die alten behalten. 1964 beschlossen die Staaten Afrikas in der Organisation für Afrikanische Einheit, die Grenzen aus der Kolonialzeit zu behalten. Konflikte heute haben viele Gründe, die Grenzen sind nur einer davon.
+**Warum gibt es die Grenzen noch?** Heute gibt es in Afrika über 50 Staaten. Viele ihrer Grenzen stammen aus der Kolonialzeit. Als die Staaten unabhängig wurden, mussten sie wählen: neue Grenzen ziehen oder die alten behalten. Neue Grenzen hätten Streit gebracht. Deshalb beschlossen die Staaten Afrikas 1964 in der Organisation für Afrikanische Einheit (einem Zusammenschluss dieser Staaten), die alten Grenzen zu behalten.
+
+Konflikte von heute haben viele Gründe. Die Grenzen sind nur einer davon.
 
 ### Übung
 
@@ -77,14 +79,14 @@ Heute gibt es in Afrika über 50 Staaten. Viele Grenzen gehen auf die Kolonialze
 
 ### Aufgabe unabhaengig
 
-- Aufgabe: Verglichen mit der Karte um 1880: Was zeigt die Karte um 1914 vor allem?
+- Aufgabe: Um 1880 hielten europäische Staaten in Afrika vor allem Küstenstreifen. Um 1914 waren dort nur noch Äthiopien und Liberia unabhängig. Wie kam es dazu?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Der größte Teil Afrikas wurde in gut dreißig Jahren aufgeteilt – So schnell geschah das, nach der Berliner Konferenz.
-  - ✗ Die Aufteilung verlief seit dem Mittelalter in kleinen gleichmäßigen Schritten – Bis 1880 war es nur ein Bruchteil.
-  - ✗ Die Kolonialmächte gaben zwischen 1880 und 1914 große Gebiete wieder auf – Die Gebiete wurden mehr, nicht weniger.
-- Lösung: Der größte Teil Afrikas wurde in gut dreißig Jahren aufgeteilt
-- Erklärung: Zwischen 1880 und 1914 wurde Afrika fast ganz aufgeteilt.
+  - ✓ Die Staaten drängten nach der Konferenz von den Küsten ins Landesinnere – Jeder Staat wollte sich Land sichern, bevor ein Rivale es tat.
+  - ✗ Die Konferenz verteilte 1884/85 das Landesinnere auf einer Karte – Die Konferenz legte nur Regeln fest und teilte Afrika nicht auf.
+  - ✗ Die afrikanischen Herrscher gaben ihre Länder nach der Konferenz freiwillig ab – Die Menschen dort wurden nicht gefragt, und manche wehrten sich.
+- Lösung: Die Staaten drängten nach der Konferenz von den Küsten ins Landesinnere
+- Erklärung: In gut dreißig Jahren wurde Afrika fast ganz aufgeteilt.
 - Link: [../?via=tutor#unabhaengig](../?via=tutor#unabhaengig)
 
 ### Aufgabe groesste
@@ -112,11 +114,11 @@ Heute gibt es in Afrika über 50 Staaten. Viele Grenzen gehen auf die Kolonialze
 - Aufgabe: Warum verlaufen viele Grenzen in Afrika fast gerade?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Sie entstanden in Europa nach Karten, nicht nach den Gebieten der Menschen – Salisbury sagte selbst, man habe Linien auf Karten gezogen.
+  - ✓ Europäer zogen sie nach Karten, nicht nach den Gebieten der Menschen dort – Salisbury sagte selbst, man habe Linien auf Karten gezogen.
   - ✗ Sie folgten den Grenzen alter afrikanischer Reiche, die man nur begradigte – Alte Reiche wurden oft zerschnitten.
   - ✗ Sie wurden von afrikanischen Herrschern mit den Europäern ausgehandelt – Afrikanische Herrscher saßen nicht am Tisch.
-- Lösung: Sie entstanden in Europa nach Karten, nicht nach den Gebieten der Menschen
-- Erklärung: Die Grenzen entstanden aus Verträgen der Kolonialmächte.
+- Lösung: Europäer zogen sie nach Karten, nicht nach den Gebieten der Menschen dort
+- Erklärung: Die Grenzen entstanden, weil die Kolonialmächte Verträge miteinander schlossen.
 - Link: [../?via=tutor#lineal](../?via=tutor#lineal)
 
 ### Aufgabe grenzen-aendern
@@ -128,7 +130,7 @@ Heute gibt es in Afrika über 50 Staaten. Viele Grenzen gehen auf die Kolonialze
   - ✗ Sie hielten die Grenzen für gerecht, weil sie alte Gemeinschaften abbildeten – Die Grenzen trennten oft Gemeinschaften.
   - ✗ Die früheren Kolonialmächte verlangten das als Bedingung der Unabhängigkeit – Es war ein Beschluss der afrikanischen Staaten selbst.
 - Lösung: Sie wollten Streit und Kriege um neue Grenzen vermeiden
-- Erklärung: Sie entschieden selbst, wie sie mit diesem Erbe umgehen.
+- Erklärung: Die Staaten Afrikas entschieden selbst, wie sie mit diesem Erbe der Kolonialzeit umgehen.
 - Link: [../?via=tutor#grenzen-aendern](../?via=tutor#grenzen-aendern)
 
 ### Aufgabe afrika-reihenfolge
@@ -136,5 +138,5 @@ Heute gibt es in Afrika über 50 Staaten. Viele Grenzen gehen auf die Kolonialze
 - Aufgabe: Bringe diese Ereignisse in die richtige Reihenfolge, das früheste zuerst.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
 - Lösung: 1. Die Berliner Konferenz legt Regeln für den Wettlauf um Afrika fest, 2. Äthiopien besiegt die Truppen Italiens, 3. Italien erobert Libyen, 4. Die Staaten Afrikas beschließen, die Grenzen zu behalten
-- Erklärung: Berlin 1884/85, Adwa 1896, Libyen 1911/12, Beschluss der Staaten Afrikas 1964.
+- Erklärung: Die Berliner Konferenz tagte 1884/85. Die Schlacht bei Adwa war 1896. Italien eroberte Libyen 1911/12. Die Staaten Afrikas fassten ihren Beschluss 1964.
 - Link: [../?via=tutor#afrika-reihenfolge](../?via=tutor#afrika-reihenfolge)

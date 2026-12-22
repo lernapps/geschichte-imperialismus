@@ -43,11 +43,15 @@ Describe with the example of the Congo what colonial rule meant for the people, 
 
 ### A guard and women held prisoner
 
-After this page you can describe with one example what colonial rule meant for the people. **The colonised** is the name for the people who lived in a colony under foreign rule.
+**What did colonial rule mean for the people?** After this page you can describe it with the example of the Congo. **The colonised** is the name for the people who lived in a colony under foreign rule.
 
-The Congo became the “Congo Free State” in 1885. The name sounds free, but the land belonged personally to the Belgian king Leopold II. Casement presented his report in 1904, and in 1908 the Belgian state took the land over. The land supplied rubber for tyres. In 1903 the British consul Roger Casement travelled through the country. This is an exchange with a guard of a rubber company. The guard was himself a Congolese and worked for the company. We know his answer only through Casement:
+From 1885 the Congo was called the “Congo Free State”. The name sounds free, but the land belonged personally to the Belgian king Leopold II. Only in 1908 did the Belgian state take it over. Companies there made money from rubber, which was used for tyres, for example.
 
-Interactive: Timeline of modern times. Highlighted is imperialism from 1880 to 1914. Before it: industrialisation about 1850 and the German Empire in 1871. Inside: the Berlin Conference in 1884.
+**Forced to collect.** So they and the officials demanded a set quantity from each village. Whoever did not deliver it was punished or lost relatives as **hostages** (prisoners used to apply pressure).
+
+In 1903 the British consul (a representative of his state abroad) Roger Casement travelled through the Congo. He talked to a guard of a rubber company, who was Congolese himself. We know his answers only from Casement's report:
+
+Interactive: Timeline of modern times. Highlighted are the colonies in the age of imperialism from 1880 to 1914. Before it: industrialisation about 1850 and the German Empire in 1871. Inside: the Berlin Conference in 1884.
 
 > “Then why do you catch the women and not the men?” – “Don't you see,” was the answer, “if I caught and kept the men, who would work the rubber? But if I catch their wives, the husbands are anxious to have them home again, and so the rubber is brought in quickly and quite up to the mark.”
 >
@@ -57,9 +61,9 @@ Interactive: Timeline of modern times. Highlighted is imperialism from 1880 to 1
 
 ### What it meant for the people
 
-The companies and officials demanded a quantity of rubber from each village. Whoever did not deliver was punished or lost relatives as **hostages**. **Warning, brutal:** Casement also reports on people whose hands had been cut off by soldiers. A boy told him he had lain quite still, afraid of being killed. Today historians agree: there was a great deal of violence. How many people died is **disputed** among them; the estimates run from about one to over ten million dead. Only this is certain: it was very many.
+**Warning, brutal:** Casement also reports on people whose hands had been cut off by soldiers. A boy who had survived violence told him: he had not moved because he was afraid of being killed. Historians agree that there was a great deal of violence. But how many people died is **disputed**. The estimates run from about one to over ten million dead.
 
-In other colonies too people suffered from **forced labour** and taxes. The British colonial secretary Joseph Chamberlain said in 1901 that people in Africa must be taught to work:
+**Elsewhere too** people suffered from **forced labour** and taxes. The colonial powers wanted the people to work for them. In 1901 the British colonial secretary Joseph Chamberlain justified this as if it were good for the people:
 
 - **Forced labour**: Work that people have to do under threat or violence and cannot freely choose.
 
@@ -67,7 +71,9 @@ In other colonies too people suffered from **forced labour** and taxes. The Brit
 >
 > – Joseph Chamberlain, Speech in the British House of Commons, 1901
 
-With a tax that could only be paid in money, they were forced to work for companies. But people resisted: Ethiopia defeated Italy. In German East Africa many rose up between 1905 and 1907 in the Maji Maji uprising.
+**Tax as a means of force.** People could pay some taxes only in money. To get this money, they had to work for companies.
+
+**Resistance.** Many would not accept foreign rule. In German East Africa, a colony of the German Empire, they fought against German rule between 1905 and 1907: in the Maji Maji war. Ethiopia had already defeated Italy's troops in 1896 and did not become a colony then.
 
 - Exercise `sicht` (below)
 
@@ -75,12 +81,14 @@ Picture: Black-and-white cartoon of a giant snake with the head of a crowned kin
 
 ### Whose view is this?
 
-Card for the exchange with the guard:
+The government of the Congo Free State denied parts of Casement's report. But many details are backed by other sources. How do we know what the guard said, and why was it written down?
+
+Source card for the exchange with the guard:
 - Question | Answer
 - What? | An exchange with a guard, written down in the report
 - Who? | Roger Casement, British consul, journey 1903, report 1904
 - For whom? | For the British government and the public
-- Why? | He wanted to prove abuses. The report helped to change the Congo.
+- Why? | He wanted to prove abuses (terrible wrongs). The report helped to change the Congo.
 - Unintentional or intentional? | Intentional: he wrote the report to be read.
 
 ### Practice
@@ -94,19 +102,19 @@ Card for the exchange with the guard:
 - Task: In the Congo guards seized women. Why did they do it, in the words of the guard?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Men should deliver rubber faster out of worry for their wives – He says so plainly: the men wanted their wives back.
+  - ✓ Men should deliver rubber faster out of worry for their wives – He says so plainly: the men wanted their wives back, so they collected rubber.
   - ✗ Women should collect the rubber themselves because men were missing – He says collecting rubber was men's work.
   - ✗ The company wanted to win the women as workers for the station – He says nothing of this in this exchange.
 - Solution: Men should deliver rubber faster out of worry for their wives
-- Explanation: Holding relatives forced people to work.
+- Explanation: Because the company held relatives, people had to work.
 - Link: [../?via=tutor#geiseln](../?via=tutor#geiseln)
 
 ### Exercise sicht
 
 - Task: Whose view does each statement give?
 - Answer format: match each item on the left with one on the right
-- Solution: “We have to teach them to work.” – A British colonial secretary; “Who would work the rubber otherwise?” – A guard of a rubber company; He lay still hoping not to be killed. – A boy who survived violence
-- Explanation: Every statement has a speaker and a purpose. That is part of reading sources.
+- Solution: “… we have to teach them to work.” – A British colonial secretary; “… who would work the rubber?” – A guard of a rubber company; He did not move because he was afraid of being killed. – A boy who survived violence
+- Explanation: Every statement has a speaker and a purpose. You look for both when you read sources.
 - Link: [../?via=tutor#sicht](../?via=tutor#sicht)
 
 ### Exercise kongo-reihenfolge
@@ -114,7 +122,7 @@ Card for the exchange with the guard:
 - Task: Put the events about the Congo in the right order, the earliest first.
 - Answer format: put the items in the right order (the app shows them shuffled)
 - Solution: 1. Leopold II obtains the Congo as his own property, 2. Casement presents his report, 3. The Belgian state takes over the Congo
-- Explanation: 1885 Leopold II, 1904 the report, 1908 the Belgian state.
+- Explanation: Leopold II obtained the Congo in 1885. Casement presented his report in 1904. In 1908 the Belgian state took the country over.
 - Link: [../?via=tutor#kongo-reihenfolge](../?via=tutor#kongo-reihenfolge)
 
 ### Exercise kritik
@@ -127,5 +135,5 @@ Card for the exchange with the guard:
   - ✗ A consul's report is always completely neutral. – Every report has an author and a purpose.
   - ✗ Because he was British, nothing he says can be believed. – Many details are backed by other sources.
 - Solution: He wrote it for the British government to prove abuses.; The government of the Congo Free State (King Leopold II) denied parts of it.
-- Explanation: Source criticism means checking author, purpose and other sources, without believing everything or rejecting everything.
+- Explanation: Source criticism means that you check author, purpose and other sources. You neither believe everything nor reject everything.
 - Link: [../?via=tutor#kritik](../?via=tutor#kritik)
