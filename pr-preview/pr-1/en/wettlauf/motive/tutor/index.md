@@ -47,11 +47,13 @@ Find four motives for colonies in voices of the time and compare them with a vie
 
 But **why** did states want colonies? After this page you can name motives (reasons for acting) for **imperialism** and back them with sources. Imperialism is a state's drive to extend its power over other countries.
 
-Three politicians said themselves why their country needed colonies. They wanted to convince others. So their words are a source for their view, not for the truth.
+Three politicians said themselves why their country needed colonies. They wanted to convince: their words show their view, not the truth.
 
-**Warning:** The first quotation contains racist sentences, which rank people by their origin. They are false. You still read them because they reveal how Ferry thought.
+**Warning:** The first quotation contains racist sentences, which rank people by their origin. They are false. But they reveal how Ferry thought.
 
 **Words in the quotations:** Ferry calls colonial policy the “daughter of industrial policy”. He means that it follows from the policy for factories. The Briton Cecil Rhodes means by “the Empire” the British Empire, his country's world-wide realm. “A bread and butter question” means that it is about whether people have enough to live on. The German Bernhard von Bülow demands a “place in the sun”, that is colonies too. But he does not want to put anyone “in the shade”, which means pushing them aside.
+
+Timeline: when was the Berlin Conference?
 
 Interactive: Timeline of modern times. Highlighted are the colonies in the age of imperialism from 1880 to 1914. Before it: industrialisation about 1850 and the German Empire in 1871. Inside: the Berlin Conference in 1884.
 

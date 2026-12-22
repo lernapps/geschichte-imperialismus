@@ -49,7 +49,9 @@ Read on a world map how European states gained colonies, and explain what imperi
 
 On this page you first find out **who** had colonies about 1914. A colony is an area ruled by a foreign state. You also learn what **imperialism** means: a state's drive to extend its power over other countries.
 
-You already know that factories grew in Europe and that nation states formed. This has to do with colonies: factories needed raw materials and buyers, and many people were proud of their nation and wanted it to be strong. States with colonies are called **colonial powers**. The timeline shows when all this happened.
+You already know that factories grew in Europe and that nation states formed. This has to do with colonies: factories needed raw materials and buyers, and many people were proud of their nation and wanted it to be strong. States with colonies are called **colonial powers**.
+
+**The timeline:** the bar “Colonies” marks the time this is about; the “Close-up” enlarges it. The number in the circle is listed under “Marked”: the Berlin Conference, a meeting of European states about Africa. You only read, there is nothing to click.
 
 Interactive: Timeline of modern times. Highlighted are the colonies in the age of imperialism from 1880 to 1914. Before it: industrialisation about 1850 and the German Empire in 1871. Inside: the Berlin Conference in 1884.
 
@@ -57,7 +59,7 @@ Interactive: Timeline of modern times. Highlighted are the colonies in the age o
 
 ### The map fills up
 
-The map answers the question: who ruled which area, first about 1880 and then about 1914? Switch between the two stages. Thick borders show what is new. The areas are drawn roughly. The map shows who **ruled** an area, not who lived there.
+**The map:** who ruled which area? Each state has a colour with a pattern, and the list below names it. With the buttons “About 1880” and “About 1914” you choose the stage. Thick borders and “(new)” show what was added. The areas are drawn roughly. The map shows who **ruled** an area, not who lived there.
 
 Interactive: Map of the world with the colonial empires about 1880 and about 1914. About 1880 areas in India, Canada, Australia, Algeria and on the coasts of Africa belong to Britain, France, Portugal and the Netherlands. About 1914 nearly all of Africa is divided up: It belongs to Britain, France, the German Empire, Belgium, Italy and Portugal. Only Ethiopia and Liberia are independent.
 
@@ -69,9 +71,9 @@ Interactive: Map of the world with the colonial empires about 1880 and about 191
 
 **Why do we speak of a time of imperialism?** Mainly from about 1880 to 1914, states such as Britain, France and the German Empire greatly extended their rule over other countries. They were rivals, competing with each other. None wanted to fall behind the others.
 
-**What was new?** Colonies existed earlier, for example in America after 1492. What was new about 1880 was the speed, and that a whole continent was almost entirely divided up.
+**What was new?** Colonies existed earlier, for example in America after 1492. What was new about 1880 was the speed, and that a whole continent was almost entirely divided up. In 1914 the First World War began.
 
-Which states had which colonies about 1914? The table shows examples.
+**Colony or alliance?** In an alliance two countries help each other, and each governs itself. A colony does not govern itself.
 
 Some colonial powers and colonies about 1914:
 - State | Colonies (examples)

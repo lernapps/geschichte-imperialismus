@@ -47,11 +47,13 @@ Folgen der Kolonialzeit heute nennen und die Leitfrage des Kapitels mit Belegen 
 
 Die Kolonialherrschaft brachte den Menschen Gewalt und Zwang, und sie hinterließ Spuren. Nach dieser Seite kannst du Folgen der Kolonialzeit von heute nennen und die Leitfrage des Kapitels beantworten.
 
-**Grenzen.** Viele Staatsgrenzen in Afrika gehen auf Linien zurück, die Europäer um 1900 zogen.
+**Grenzen.** Viele Staatsgrenzen in Afrika gehen auf Linien zurück, die Europäer um 1900 zogen, oft am Schreibtisch und ohne das Land zu kennen. Die Berliner Konferenz selbst hatte Afrika nicht aufgeteilt. Als die Staaten Afrikas unabhängig waren, beschlossen sie 1964, diese Grenzen zu behalten.
 
 **Straßennamen.** In vielen deutschen Städten sind Straßen nach Männern benannt, die Kolonien eroberten. Ein Straßenname ehrt einen Menschen. Beim Erobern gab es aber Gewalt. Deshalb streiten Menschen darüber, ob man diese Männer weiter so ehren soll.
 
 **Kunstwerke in Museen.** 1897 plünderten britische Soldaten die Stadt Benin im heutigen Nigeria (nicht der heutige Staat Benin). So kamen Tausende Kunstwerke aus Messing (einem Metall), die **Benin-Bronzen**, nach Europa, auch in deutsche Museen. Die Stücke waren also geraubt. Deshalb gab Deutschland 2022 das Eigentum an seinen Stücken an Nigeria zurück: Seitdem gehören sie wieder Nigeria. Die ersten wurden schon übergeben.
+
+Zeitstrahl: Wie lange liegt die Zeit der Kolonien zurück?
 
 Interaktiv: Zeitstrahl der Neuzeit. Hervorgehoben sind die Kolonien in der Zeit des Imperialismus von 1880 bis 1914. Davor: Industrialisierung um 1850 und Reichsgründung 1871. Im Abschnitt: die Berliner Konferenz 1884.
 

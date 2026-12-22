@@ -45,9 +45,11 @@ Read the Berlin Conference of 1884/85 by asking who took part in the decisions a
 
 ### A table in Berlin
 
-European states wanted colonies, and they were rivals. So they needed rules for their competition for Africa. A meeting in the winter of 1884/85 dealt with this. After this page you can explain how Europe divided Africa and who was not asked.
+European states wanted colonies, and they were rivals. So they needed rules for their competition for Africa. This was the topic in 1884/85. After this page you can explain how Europe divided Africa and who was not asked.
 
 The German chancellor (head of government) Otto von Bismarck led a conference in Berlin. Germany and France had issued the invitations. 14 states took part: European states, the Ottoman Empire (around today's Turkey) and the USA. The Berlin Conference met from 15 November 1884 to 26 February 1885.
+
+Timeline: what happened before the conference?
 
 Interactive: Timeline of modern times. Highlighted are the colonies in the age of imperialism from 1880 to 1914. Before it: industrialisation about 1850 and the German Empire in 1871. Inside: the Berlin Conference in 1884.
 
@@ -59,7 +61,7 @@ Picture: Black-and-white engraving of men in suits and uniforms at a long table 
 
 **Rules instead of a division.** The conference did **not** divide Africa up on a map. The states agreed rules. Trade on the rivers Congo and Niger should be free. A state could claim coastal land only if it **really occupied** it (“effective occupation”). The conference also recognised the Congo as the property of the Belgian king Leopold II.
 
-**The result: a race.** After that each state wanted to be first. The states also wanted the land behind the coasts. So they pushed inland to secure it for themselves.
+**The result: a race.** After that each state wanted to be first. So the states also pushed into the land behind the coasts. In 1914 the First World War then began.
 
 - Exercise `beschluesse` (below)
 

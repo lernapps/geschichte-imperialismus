@@ -47,13 +47,15 @@ Describe with the example of the Congo what colonial rule meant for the people, 
 
 **What did colonial rule mean for the people?** After this page you can describe it with the example of the Congo. **The colonised** is the name for the people who lived in a colony under foreign rule.
 
-From 1885 the Congo was called the “Congo Free State”. The name sounds free, but the land belonged personally to the Belgian king Leopold II. Only in 1908 did the Belgian state take it over. Companies there made money from rubber, which was used for tyres, for example.
+From 1885 the Congo was called the “Congo Free State”. But the land belonged personally to the Belgian king Leopold II. Only in 1908 did the Belgian state take it over. Companies there made money from rubber, for tyres for example.
 
 **Forced to collect.** So they and the officials demanded a set quantity from each village. Whoever did not deliver it was punished or lost relatives as **hostages** (prisoners used to apply pressure).
 
-In 1903 the British consul (a representative of his state abroad) Roger Casement travelled through the Congo. He talked to a guard of a rubber company, who was Congolese himself. We know his answers only from Casement's report:
+Timeline: at what time did this happen?
 
 Interactive: Timeline of modern times. Highlighted are the colonies in the age of imperialism from 1880 to 1914. Before it: industrialisation about 1850 and the German Empire in 1871. Inside: the Berlin Conference in 1884.
+
+In 1903 the British consul (a representative of his state abroad) Roger Casement travelled through the Congo. He talked to a guard of a rubber company, who was Congolese himself. We know his answers only from Casement's report:
 
 > “Then why do you catch the women and not the men?” – “Don't you see,” was the answer, “if I caught and kept the men, who would work the rubber? But if I catch their wives, the husbands are anxious to have them home again, and so the rubber is brought in quickly and quite up to the mark.”
 >

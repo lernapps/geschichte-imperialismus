@@ -45,13 +45,17 @@ Describe how Africa was divided up between 1880 and 1914, and name the effects o
 
 ### A continent is shared out
 
-At the Berlin Conference of 1884/85 the colonial powers (states with colonies) agreed rules. Then the race for Africa began. After this page you can describe how Africa was divided up between 1880 and 1914.
+At the Berlin Conference of 1884/85 the colonial powers (states with colonies) agreed rules. They did not yet divide up Africa there, and African rulers were not invited. One rule said: only a state that really occupies coastal land may claim it. Then the race for Africa began. After this page you can describe how Africa was divided up between 1880 and 1914.
+
+Timeline: how many years lay between the Berlin Conference and 1914?
+
+Interactive: Timeline of modern times. Highlighted are the colonies in the age of imperialism from 1880 to 1914. Before it: industrialisation about 1850 and the German Empire in 1871. Inside: the Berlin Conference in 1884.
 
 - Exercise `unabhaengig` (below)
 
 ### Borders as if drawn with a ruler
 
-**Who got what?** About 1914 Britain and France had the largest areas. Belgium (Congo), the German Empire, Portugal and Italy (for example Libya) had colonies too. Only Ethiopia and Liberia stayed independent.
+**Who got what?** About 1914 Britain and France had the largest areas. Belgium (Congo), the German Empire, Portugal and Italy (for example Libya) had colonies too. For example, Nigeria was British, Algeria French and Togo German. Spain had only small areas. Only Ethiopia and Liberia stayed independent. Ethiopia had defeated Italy's troops in 1896. Italy then conquered Libya in 1911/12.
 
 **Borders from a desk.** Europeans drew many borders at desks in Europe, often **straight as with a ruler**. The colonial powers made treaties about them with each other, often without knowing the land. Someone who does not know a land can easily just draw a straight line on the map. The British prime minister (head of government) Lord Salisbury spoke about this himself in 1890:
 

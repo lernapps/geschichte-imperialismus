@@ -45,9 +45,11 @@ Bei der Berliner Konferenz 1884/85 fragen, wer mitentschied und wer nicht, und e
 
 ### Ein Tisch in Berlin
 
-Europäische Staaten wollten Kolonien, und sie waren dabei Rivalen. Deshalb brauchten sie Regeln für ihren Wettstreit um Afrika. Darum ging es bei einem Treffen im Winter 1884/85. Nach dieser Seite kannst du erklären, wie Europa Afrika aufteilte und wer dabei nicht gefragt wurde.
+Europäische Staaten wollten Kolonien, und sie waren dabei Rivalen. Deshalb brauchten sie Regeln für ihren Wettstreit um Afrika. Darum ging es 1884/85. Nach dieser Seite kannst du erklären, wie Europa Afrika aufteilte und wer dabei nicht gefragt wurde.
 
 Der deutsche Reichskanzler (Chef der Regierung) Otto von Bismarck leitete in Berlin eine Konferenz. Deutschland und Frankreich hatten dazu eingeladen. 14 Staaten nahmen teil: europäische Staaten, das Osmanische Reich (um die heutige Türkei) und die USA. Die Berliner Konferenz tagte vom 15. November 1884 bis zum 26. Februar 1885.
+
+Zeitstrahl: Was geschah vor der Konferenz?
 
 Interaktiv: Zeitstrahl der Neuzeit. Hervorgehoben sind die Kolonien in der Zeit des Imperialismus von 1880 bis 1914. Davor: Industrialisierung um 1850 und Reichsgründung 1871. Im Abschnitt: die Berliner Konferenz 1884.
 
@@ -59,7 +61,7 @@ Bild: Schwarz-weißer Stich von Männern in Anzügen und Uniformen an einem lang
 
 **Spielregeln statt Aufteilung.** Die Konferenz teilte Afrika **nicht** auf einer Karte auf. Die Staaten vereinbarten Regeln. Der Handel auf den Flüssen Kongo und Niger sollte frei sein. Ein Staat durfte Küstengebiet nur beanspruchen, wenn er es **wirklich besetzte** („effektive Besetzung“). Außerdem erkannte die Konferenz den Kongo als Besitz des belgischen Königs Leopold II. an.
 
-**Die Folge: ein Wettlauf.** Danach wollte jeder Staat der erste sein. Auch das Land hinter den Küsten wollten die Staaten haben. Deshalb drängten sie ins Landesinnere, um es sich zu sichern.
+**Die Folge: ein Wettlauf.** Danach wollte jeder Staat der erste sein. Deshalb drängten die Staaten auch ins Land hinter den Küsten. 1914 begann dann der Erste Weltkrieg.
 
 - Aufgabe `beschluesse` (unten)
 

@@ -49,7 +49,9 @@ Auf einer Weltkarte lesen, wie europäische Staaten Kolonien gewannen, und erkl�
 
 Auf dieser Seite klärst du zuerst, **wer** um 1914 Kolonien hatte. Eine Kolonie ist ein Gebiet, das ein fremder Staat beherrscht. Du lernst auch, was **Imperialismus** heißt: das Streben eines Staates, seine Macht über andere Länder auszudehnen.
 
-Du weißt schon, dass in Europa Fabriken wuchsen und Nationalstaaten entstanden. Das hat mit Kolonien zu tun: Fabriken brauchten Rohstoffe und Käufer, und viele Menschen waren stolz auf ihre Nation und wollten, dass sie stark ist. Staaten mit Kolonien heißen **Kolonialmächte**. Der Zeitstrahl zeigt, wann das alles geschah.
+Du weißt schon, dass in Europa Fabriken wuchsen und Nationalstaaten entstanden. Das hat mit Kolonien zu tun: Fabriken brauchten Rohstoffe und Käufer, und viele Menschen waren stolz auf ihre Nation und wollten, dass sie stark ist. Staaten mit Kolonien heißen **Kolonialmächte**.
+
+**Der Zeitstrahl:** Der Balken „Kolonien“ markiert, um welche Zeit es geht; der „Ausschnitt“ vergrößert sie. Die Zahl im Kreis steht unter „Eingetragen“: die Berliner Konferenz, ein Treffen europäischer Staaten über Afrika. Du liest nur, anklicken kannst du nichts.
 
 Interaktiv: Zeitstrahl der Neuzeit. Hervorgehoben sind die Kolonien in der Zeit des Imperialismus von 1880 bis 1914. Davor: Industrialisierung um 1850 und Reichsgründung 1871. Im Abschnitt: die Berliner Konferenz 1884.
 
@@ -57,7 +59,7 @@ Interaktiv: Zeitstrahl der Neuzeit. Hervorgehoben sind die Kolonien in der Zeit 
 
 ### Die Karte füllt sich
 
-Die Karte beantwortet die Frage: Wer beherrschte welches Gebiet, erst um 1880 und dann um 1914? Schalte zwischen den beiden Ständen um. Dicke Ränder zeigen, was neu dazukam. Die Gebiete sind grob gezeichnet. Die Karte zeigt, wer ein Gebiet **beherrschte**, nicht, wer dort lebte.
+**Die Karte:** Wer beherrschte welches Gebiet? Jeder Staat hat eine Farbe mit Muster, die Liste darunter nennt ihn. Mit den Knöpfen „Um 1880“ und „Um 1914“ wählst du den Stand. Dicke Ränder und „(neu)“ zeigen, was dazukam. Die Gebiete sind grob gezeichnet. Die Karte zeigt, wer ein Gebiet **beherrschte**, nicht, wer dort lebte.
 
 Interaktiv: Karte der Welt mit den Kolonialreichen um 1880 und um 1914. Um 1880 gehören Gebiete in Indien, Kanada, Australien, Algerien und an den Küsten Afrikas zu Großbritannien, Frankreich, Portugal und den Niederlanden. Um 1914 ist fast ganz Afrika aufgeteilt: Es gehört Großbritannien, Frankreich, dem Deutschen Reich, Belgien, Italien und Portugal. Nur Äthiopien und Liberia sind unabhängig.
 
@@ -69,9 +71,9 @@ Interaktiv: Karte der Welt mit den Kolonialreichen um 1880 und um 1914. Um 1880 
 
 **Warum sprechen wir von einer Zeit des Imperialismus?** Vor allem von etwa 1880 bis 1914 dehnten Staaten wie Großbritannien, Frankreich und das Deutsche Reich ihre Herrschaft über andere Länder stark aus. Dabei waren sie Rivalen, also Gegner im Wettstreit. Keiner wollte hinter den anderen zurückbleiben.
 
-**Was war neu?** Kolonien gab es schon früher, etwa nach 1492 in Amerika. Neu waren um 1880 das Tempo und dass ein Kontinent fast ganz aufgeteilt wurde.
+**Was war neu?** Kolonien gab es schon früher, etwa nach 1492 in Amerika. Neu waren um 1880 das Tempo und dass ein Kontinent fast ganz aufgeteilt wurde. 1914 begann der Erste Weltkrieg.
 
-Welche Staaten hatten um 1914 welche Kolonien? Die Tabelle zeigt Beispiele.
+**Kolonie oder Bündnis?** In einem Bündnis helfen sich zwei Länder, und jedes regiert sich selbst. Eine Kolonie regiert sich nicht selbst.
 
 Einige Kolonialmächte und Kolonien um 1914:
 - Staat | Kolonien (Beispiele)

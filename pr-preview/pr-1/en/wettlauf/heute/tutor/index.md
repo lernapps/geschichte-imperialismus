@@ -47,11 +47,13 @@ Name effects of colonial times today and answer the key question of the chapter 
 
 Colonial rule brought people violence and force, and it left traces. After this page you can name effects of colonial times that we see today and answer the key question of the chapter.
 
-**Borders.** Many state borders in Africa go back to lines that Europeans drew around 1900.
+**Borders.** Many state borders in Africa go back to lines that Europeans drew around 1900, often at desks and without knowing the land. The Berlin Conference itself had not divided Africa. When the African states were independent, they decided in 1964 to keep these borders.
 
 **Street names.** In many German cities streets are named after men who conquered colonies. A street name honours a person. But conquest involved violence. So people argue about whether these men should still be honoured in this way.
 
 **Works of art in museums.** In 1897 British soldiers looted the city of Benin in today's Nigeria (not today's state of Benin). This is how thousands of brass works of art, the **Benin Bronzes**, came to Europe, also to German museums. So the pieces had been stolen. That is why in 2022 Germany returned the ownership of its pieces to Nigeria: since then they belong to Nigeria again. The first ones have already been handed over.
+
+Timeline: how long ago was the time of the colonies?
 
 Interactive: Timeline of modern times. Highlighted are the colonies in the age of imperialism from 1880 to 1914. Before it: industrialisation about 1850 and the German Empire in 1871. Inside: the Berlin Conference in 1884.
 

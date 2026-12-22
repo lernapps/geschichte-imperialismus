@@ -47,11 +47,13 @@ Vier Motive (Beweggründe) für Kolonien aus Stimmen der Zeit herauslesen und mi
 
 Doch **warum** wollten Staaten Kolonien? Nach dieser Seite kannst du Motive (Beweggründe) für den **Imperialismus** nennen und an Quellen belegen. Imperialismus ist das Streben eines Staates, seine Macht über andere Länder auszudehnen.
 
-Drei Politiker begründeten selbst, warum ihr Land Kolonien brauche. Weil sie andere überzeugen wollten, sind ihre Worte eine Quelle für ihre Sicht, nicht für die Wahrheit.
+Drei Politiker begründeten selbst, warum ihr Land Kolonien brauche. Sie wollten überzeugen: Ihre Worte zeigen ihre Sicht, nicht die Wahrheit.
 
-**Achtung:** Das erste Zitat enthält rassistische Sätze, also Sätze, die Menschen nach ihrer Herkunft abwerten. Sie sind falsch. Du liest sie trotzdem, weil sie verraten, wie Ferry dachte.
+**Achtung:** Das erste Zitat enthält rassistische Sätze, also Sätze, die Menschen nach ihrer Herkunft abwerten. Sie sind falsch. Sie verraten aber, wie Ferry dachte.
 
 **Worte aus den Zitaten:** Ferry nennt die Kolonialpolitik „Tochter der Industriepolitik“. Er meint: Sie folgt aus der Politik für die Fabriken. Der Brite Cecil Rhodes meint mit dem „Reich“ das britische Empire, das Weltreich seines Landes. „Brotfrage“ heißt: Es geht darum, ob die Menschen genug zum Leben haben. Der Deutsche Bernhard von Bülow verlangt einen „Platz an der Sonne“, also auch Kolonien. Dabei will er niemanden „in den Schatten stellen“, das heißt verdrängen.
+
+Zeitstrahl: Wann war die Berliner Konferenz?
 
 Interaktiv: Zeitstrahl der Neuzeit. Hervorgehoben sind die Kolonien in der Zeit des Imperialismus von 1880 bis 1914. Davor: Industrialisierung um 1850 und Reichsgründung 1871. Im Abschnitt: die Berliner Konferenz 1884.
 

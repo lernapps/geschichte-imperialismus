@@ -45,13 +45,17 @@ Beschreiben, wie Afrika zwischen 1880 und 1914 aufgeteilt wurde, und die Folgen 
 
 ### Ein Kontinent wird verteilt
 
-Auf der Berliner Konferenz 1884/85 vereinbarten die Kolonialmächte (Staaten mit Kolonien) Regeln. Danach begann der Wettlauf um Afrika. Nach dieser Seite kannst du beschreiben, wie Afrika zwischen 1880 und 1914 aufgeteilt wurde.
+Auf der Berliner Konferenz 1884/85 vereinbarten die Kolonialmächte (Staaten mit Kolonien) Regeln. Sie teilten Afrika dort noch nicht auf, und afrikanische Herrscher waren nicht eingeladen. Eine Regel lautete: Küstenland darf nur beanspruchen, wer es wirklich besetzt. Danach begann der Wettlauf um Afrika. Nach dieser Seite kannst du beschreiben, wie Afrika zwischen 1880 und 1914 aufgeteilt wurde.
+
+Zeitstrahl: Wie viele Jahre lagen zwischen der Berliner Konferenz und dem Jahr 1914?
+
+Interaktiv: Zeitstrahl der Neuzeit. Hervorgehoben sind die Kolonien in der Zeit des Imperialismus von 1880 bis 1914. Davor: Industrialisierung um 1850 und Reichsgründung 1871. Im Abschnitt: die Berliner Konferenz 1884.
 
 - Aufgabe `unabhaengig` (unten)
 
 ### Grenzen wie mit dem Lineal
 
-**Wer bekam was?** Großbritannien und Frankreich hatten um 1914 die größten Gebiete. Auch Belgien (Kongo), das Deutsche Reich, Portugal und Italien (zum Beispiel Libyen) hatten Kolonien. Nur Äthiopien und Liberia blieben unabhängig.
+**Wer bekam was?** Großbritannien und Frankreich hatten um 1914 die größten Gebiete. Auch Belgien (Kongo), das Deutsche Reich, Portugal und Italien (zum Beispiel Libyen) hatten Kolonien. Zum Beispiel war Nigeria britisch, Algerien französisch und Togo deutsch. Spanien hatte nur kleine Gebiete. Nur Äthiopien und Liberia blieben unabhängig. Äthiopien hatte 1896 die Truppen Italiens besiegt. Italien eroberte dann 1911/12 Libyen.
 
 **Grenzen vom Schreibtisch.** Viele Grenzen zogen Europäer in Europa am Schreibtisch, oft **gerade wie mit dem Lineal**. Die Kolonialmächte schlossen darüber Verträge miteinander, oft ohne das Land zu kennen. Wer ein Land nicht kennt, zieht auf der Karte leicht einfach eine gerade Linie. Darüber sprach der britische Premierminister (Regierungschef) Lord Salisbury 1890 selbst:
 
