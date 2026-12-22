@@ -63,13 +63,6 @@ blocks:
           de: "Schätze: Wie viel von Afrika wurde um 1880 von europäischen Staaten regiert?"
           en: "Estimate: How much of Africa was ruled by European states about 1880?"
         options:
-          - text: { de: "Etwa ein Zehntel, vor allem an den Küsten", en: "About a tenth, mostly on the coasts" }
-            correct: true
-            info:
-              {
-                de: "Richtig geschätzt. Das Innere regierten afrikanische Reiche und Gemeinschaften.",
-                en: "Well estimated. The inland was ruled by African kingdoms and communities.",
-              }
           - text:
               {
                 de: "Etwa ein Drittel, vor allem im Norden und Süden",
@@ -80,6 +73,13 @@ blocks:
               {
                 de: "Das wäre zu viel. Die Karte unten zeigt den Stand um 1880.",
                 en: "That would be too much. The map below shows the state about 1880.",
+              }
+          - text: { de: "Etwa ein Zehntel, vor allem an den Küsten", en: "About a tenth, mostly on the coasts" }
+            correct: true
+            info:
+              {
+                de: "Richtig geschätzt. Das Innere regierten afrikanische Reiche und Gemeinschaften.",
+                en: "Well estimated. The inland was ruled by African kingdoms and communities.",
               }
           - text:
               {
@@ -222,9 +222,20 @@ blocks:
           de: "Welche Staaten hatten um 1880 noch keine Kolonien in Afrika, aber um 1914? Es können mehrere Antworten richtig sein."
           en: "Which states had no colonies in Africa about 1880, but had some about 1914? More than one answer can be right."
         options:
+          - text: { de: Portugal, en: Portugal }
+            correct: false
+            info:
+              {
+                de: "Portugal hielt schon um 1880 Küstengebiete in Angola und Mosambik.",
+                en: "Portugal already held coastal areas in Angola and Mozambique about 1880.",
+              }
           - text: { de: Deutsches Reich, en: German Empire }
             correct: true
             info: { de: "Das Reich erwarb seine Kolonien ab 1884.", en: "The empire acquired its colonies from 1884." }
+          - text: { de: Frankreich, en: France }
+            correct: false
+            info:
+              { de: "Frankreich herrschte schon um 1880 in Algerien.", en: "France already ruled Algeria about 1880." }
           - text: { de: Belgien, en: Belgium }
             correct: true
             info:
@@ -239,17 +250,6 @@ blocks:
                 de: "Italien besetzte Eritrea und Somalia, später Libyen.",
                 en: "Italy occupied Eritrea and Somalia, later Libya.",
               }
-          - text: { de: Portugal, en: Portugal }
-            correct: false
-            info:
-              {
-                de: "Portugal hielt schon um 1880 Küstengebiete in Angola und Mosambik.",
-                en: "Portugal already held coastal areas in Angola and Mozambique about 1880.",
-              }
-          - text: { de: Frankreich, en: France }
-            correct: false
-            info:
-              { de: "Frankreich herrschte schon um 1880 in Algerien.", en: "France already ruled Algeria about 1880." }
         explanation:
           de: "Manche Staaten bekamen erst spät Kolonien. Deshalb drängten sie nach 1880 besonders, und die Rivalität wuchs."
           en: "Some states gained colonies only late. So they pushed especially hard after 1880, and the rivalry grew."
@@ -259,17 +259,6 @@ blocks:
           de: "Was unterscheidet eine Kolonie von einem Land, das sich mit einem europäischen Staat verbündet?"
           en: "What distinguishes a colony from a country allied with a European state?"
         options:
-          - text:
-              {
-                de: "Ein fremder Staat bestimmte die Regierung, die Menschen wurden nicht gefragt",
-                en: "A foreign state decided the government, the people were not asked",
-              }
-            correct: true
-            info:
-              {
-                de: "So ist Kolonie definiert: Herrschaft von außen.",
-                en: "That is how colony is defined: rule from outside.",
-              }
           - text:
               {
                 de: "Die Menschen stellten sich freiwillig unter den Schutz Europas und wählten ihre Regierung",
@@ -291,6 +280,17 @@ blocks:
               {
                 de: "Auch dann wäre die Regierung selbstständig. In einer Kolonie war sie es nicht.",
                 en: "Even then the government would be independent. In a colony it was not.",
+              }
+          - text:
+              {
+                de: "Ein fremder Staat bestimmte die Regierung, die Menschen wurden nicht gefragt",
+                en: "A foreign state decided the government, the people were not asked",
+              }
+            correct: true
+            info:
+              {
+                de: "So ist Kolonie definiert: Herrschaft von außen.",
+                en: "That is how colony is defined: rule from outside.",
               }
         explanation:
           de: "Entscheidend ist, wer regiert. In einer Kolonie regiert ein fremder Staat."

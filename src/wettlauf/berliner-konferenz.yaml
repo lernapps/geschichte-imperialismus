@@ -70,13 +70,6 @@ blocks:
         options:
           - text:
               {
-                de: "Europäische Staaten, die USA und das Osmanische Reich, aber keine afrikanischen Herrscher",
-                en: "European states, the USA and the Ottoman Empire, but no African rulers",
-              }
-            correct: true
-            info: { de: "Kein afrikanisches Reich war eingeladen.", en: "No African kingdom was invited." }
-          - text:
-              {
                 de: "Europäische Staaten und wichtige afrikanische Herrscher, aber ohne die USA",
                 en: "European states and important African rulers, but without the USA",
               }
@@ -86,6 +79,13 @@ blocks:
                 de: "Die USA waren dabei, afrikanische Herrscher nicht.",
                 en: "The USA took part, African rulers did not.",
               }
+          - text:
+              {
+                de: "Europäische Staaten, die USA und das Osmanische Reich, aber keine afrikanischen Herrscher",
+                en: "European states, the USA and the Ottoman Empire, but no African rulers",
+              }
+            correct: true
+            info: { de: "Kein afrikanisches Reich war eingeladen.", en: "No African kingdom was invited." }
           - text:
               {
                 de: "Nur Staaten mit Kolonien in Afrika, ohne USA und Osmanisches Reich",
@@ -120,6 +120,9 @@ blocks:
           de: "Was beschloss die Berliner Konferenz 1884/85? Es können mehrere Antworten richtig sein."
           en: "What did the Berlin Conference of 1884/85 decide? More than one answer can be right."
         options:
+          - text: { de: "Afrikanische Herrscher bekamen ein Mitspracherecht.", en: "African rulers got a say." }
+            correct: false
+            info: { de: "Sie waren nicht eingeladen.", en: "They were not invited." }
           - text:
               {
                 de: "Der Handel auf Kongo und Niger sollte frei sein.",
@@ -127,16 +130,6 @@ blocks:
               }
             correct: true
             info: { de: "Das war einer der Beschlüsse.", en: "That was one of the decisions." }
-          - text:
-              {
-                de: "Küstengebiet beanspruchen durfte nur, wer es wirklich besetzte.",
-                en: "Only a state that really occupied a coast could claim it.",
-              }
-            correct: true
-            info: { de: "Diese Regel löste den Wettlauf aus.", en: "This rule set off the race." }
-          - text: { de: "Afrikanische Herrscher bekamen ein Mitspracherecht.", en: "African rulers got a say." }
-            correct: false
-            info: { de: "Sie waren nicht eingeladen.", en: "They were not invited." }
           - text:
               {
                 de: "Afrika wurde Land für Land genau aufgeteilt.",
@@ -148,6 +141,13 @@ blocks:
                 de: "Die Aufteilung geschah erst danach, durch Verträge und Besetzung.",
                 en: "The division came afterwards, through treaties and occupation.",
               }
+          - text:
+              {
+                de: "Küstengebiet beanspruchen durfte nur, wer es wirklich besetzte.",
+                en: "Only a state that really occupied a coast could claim it.",
+              }
+            correct: true
+            info: { de: "Diese Regel löste den Wettlauf aus.", en: "This rule set off the race." }
         explanation:
           de: "Die Konferenz legte nur Spielregeln fest. Aufgeteilt wurde Afrika erst danach."
           en: "The conference set rules. The division followed afterwards."
@@ -306,6 +306,13 @@ blocks:
         options:
           - text:
               {
+                de: "Wie Menschen in Afrika die Pläne von Rhodes damals sahen und bewerteten",
+                en: "How people in Africa saw and judged the plans of Rhodes at the time",
+              }
+            correct: false
+            info: { de: "Ihre Sicht kommt im Bild nicht vor.", en: "Their view does not appear in the picture." }
+          - text:
+              {
                 de: "Wie ein Zeichner für britische Leser Afrika als Gebiet darstellte, das ein Mann überspannt",
                 en: "How a cartoonist showed Africa to British readers as an area one man could span",
               }
@@ -315,13 +322,6 @@ blocks:
                 de: "Es zeigt eine Sicht von außen und für Leser in Großbritannien.",
                 en: "It shows a view from outside, for readers in Britain.",
               }
-          - text:
-              {
-                de: "Wie Menschen in Afrika die Pläne von Rhodes damals sahen und bewerteten",
-                en: "How people in Africa saw and judged the plans of Rhodes at the time",
-              }
-            correct: false
-            info: { de: "Ihre Sicht kommt im Bild nicht vor.", en: "Their view does not appear in the picture." }
           - text:
               {
                 de: "Wie Afrika um 1892 aussah, weil der Zeichner es genau vermessen hatte",

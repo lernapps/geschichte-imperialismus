@@ -83,17 +83,6 @@ blocks:
         options:
           - text:
               {
-                de: "Männer sollten aus Sorge um ihre Frauen schneller Kautschuk liefern",
-                en: "Men should deliver rubber faster out of worry for their wives",
-              }
-            correct: true
-            info:
-              {
-                de: "Er sagt es ausdrücklich: Die Männer wollten ihre Frauen zurück und sammelten deshalb.",
-                en: "He says so plainly: the men wanted their wives back, so they collected rubber.",
-              }
-          - text:
-              {
                 de: "Frauen sollten den Kautschuk selbst sammeln, weil Männer fehlten",
                 en: "Women should collect the rubber themselves because men were missing",
               }
@@ -107,6 +96,17 @@ blocks:
               }
             correct: false
             info: { de: "Davon sagt er in diesem Wortwechsel nichts.", en: "He says nothing of this in this exchange." }
+          - text:
+              {
+                de: "Männer sollten aus Sorge um ihre Frauen schneller Kautschuk liefern",
+                en: "Men should deliver rubber faster out of worry for their wives",
+              }
+            correct: true
+            info:
+              {
+                de: "Er sagt es ausdrücklich: Die Männer wollten ihre Frauen zurück und sammelten deshalb.",
+                en: "He says so plainly: the men wanted their wives back, so they collected rubber.",
+              }
         explanation:
           de: "Weil die Firma Angehörige festhielt, mussten Menschen arbeiten."
           en: "Because the company held relatives, people had to work."
@@ -257,20 +257,6 @@ blocks:
         options:
           - text:
               {
-                de: "Er schrieb ihn für die britische Regierung, um Missstände zu belegen.",
-                en: "He wrote it for the British government to prove abuses.",
-              }
-            correct: true
-            info: { de: "Sein Zweck prägt, was er auswählt.", en: "His purpose shapes what he selects." }
-          - text:
-              {
-                de: "Die Regierung des Kongo-Freistaats (König Leopold II.) bestritt Teile davon.",
-                en: "The government of the Congo Free State (King Leopold II) denied parts of it.",
-              }
-            correct: true
-            info: { de: "Man liest beide Seiten und vergleicht.", en: "You read both sides and compare." }
-          - text:
-              {
                 de: "Ein Bericht eines Konsuls ist immer ganz neutral.",
                 en: "A consul's report is always completely neutral.",
               }
@@ -282,12 +268,26 @@ blocks:
               }
           - text:
               {
+                de: "Er schrieb ihn für die britische Regierung, um Missstände zu belegen.",
+                en: "He wrote it for the British government to prove abuses.",
+              }
+            correct: true
+            info: { de: "Sein Zweck prägt, was er auswählt.", en: "His purpose shapes what he selects." }
+          - text:
+              {
                 de: "Weil er Brite war, darf man ihm nichts glauben.",
                 en: "Because he was British, nothing he says can be believed.",
               }
             correct: false
             info:
               { de: "Viele Angaben sind durch andere Quellen belegt.", en: "Many details are backed by other sources." }
+          - text:
+              {
+                de: "Die Regierung des Kongo-Freistaats (König Leopold II.) bestritt Teile davon.",
+                en: "The government of the Congo Free State (King Leopold II) denied parts of it.",
+              }
+            correct: true
+            info: { de: "Man liest beide Seiten und vergleicht.", en: "You read both sides and compare." }
         explanation:
           de: "Quellenkritik heißt: Du prüfst Verfasser, Zweck und andere Quellen. Du glaubst nicht alles und lehnst nicht alles ab."
           en: "Source criticism means that you check author, purpose and other sources. You neither believe everything nor reject everything."

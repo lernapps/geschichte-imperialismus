@@ -163,6 +163,17 @@ blocks:
               }
           - text:
               {
+                de: "Äthiopien blieb unabhängig und wurde von keinem Staat angegriffen.",
+                en: "Ethiopia stayed independent and was attacked by no state.",
+              }
+            correct: false
+            info:
+              {
+                de: "Italien griff Äthiopien an und verlor 1896 bei Adwa.",
+                en: "Italy attacked Ethiopia and lost at Adwa in 1896.",
+              }
+          - text:
+              {
                 de: "Im Kongo hielten Wachposten Frauen fest, damit Männer Kautschuk lieferten.",
                 en: "In the Congo guards held women so that men delivered rubber.",
               }
@@ -183,17 +194,6 @@ blocks:
                 de: "Er nennt das Interesse seines Landes als Grund.",
                 en: "He names the interest of his own country as the reason.",
               }
-          - text:
-              {
-                de: "Äthiopien blieb unabhängig und wurde von keinem Staat angegriffen.",
-                en: "Ethiopia stayed independent and was attacked by no state.",
-              }
-            correct: false
-            info:
-              {
-                de: "Italien griff Äthiopien an und verlor 1896 bei Adwa.",
-                en: "Italy attacked Ethiopia and lost at Adwa in 1896.",
-              }
         explanation:
           de: "Gute Belege zeigen, wer entschied, wem es nützte und wer die Folgen trug."
           en: "Good evidence shows who decided, who gained and who bore the consequences."
@@ -203,17 +203,6 @@ blocks:
           de: "Welche Art Urteil ist diese Aussage: „Die Kolonialherrschaft war Unrecht, weil die Menschen nicht mitentscheiden durften.“"
           en: "What kind of judgement is this statement: “Colonial rule was unjust because the people were not allowed to take part in the decision.”"
         options:
-          - text:
-              {
-                de: "Ein Werturteil, das ich mit Quellen begründen muss",
-                en: "A value judgement that I have to back with sources",
-              }
-            correct: true
-            info:
-              {
-                de: "Es sagt, was richtig oder falsch war, und braucht Belege.",
-                en: "It says what was right or wrong and needs evidence.",
-              }
           - text:
               {
                 de: "Eine Tatsache, die man in jeder Quelle gleich nachlesen kann",
@@ -231,6 +220,17 @@ blocks:
               {
                 de: "Belege sind nicht für jede Meinung gleich stark. Ein Urteil wägt sie ab und nennt die eigene Sicht.",
                 en: "Evidence does not support every opinion equally. A judgement weighs it and names its point of view.",
+              }
+          - text:
+              {
+                de: "Ein Werturteil, das ich mit Quellen begründen muss",
+                en: "A value judgement that I have to back with sources",
+              }
+            correct: true
+            info:
+              {
+                de: "Es sagt, was richtig oder falsch war, und braucht Belege.",
+                en: "It says what was right or wrong and needs evidence.",
               }
         explanation:
           de: "Im Fach Geschichte begründest du dein Urteil mit Quellen."
