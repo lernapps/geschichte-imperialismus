@@ -16,13 +16,13 @@ blocks:
           de: |
             **Hinweis:** Diese Seite handelt auch von Krieg. Es gibt keine Bilder von Gewalt.
 
-            Nach dieser Seite kannst du an zwei Beispielen beschreiben, wie Menschen in den deutschen Kolonien Widerstand leisteten, sich also gegen die Herrschaft wehrten. Auf der Seite davor ging es um den Krieg gegen Herero und Nama.
+            Nach dieser Seite kannst du an zwei Beispielen beschreiben, wie Menschen in den deutschen Kolonien Widerstand leisteten, sich also gegen die Herrschaft wehrten.
 
             Der Zeitstrahl beantwortet die Frage: Wann gab es diese Kämpfe?
           en: |
             **Note:** This page is also about war. There are no pictures of violence.
 
-            After this page you can describe with two examples how people in the German colonies resisted, that is, fought against the rule. The page before was about the war against the Herero and Nama.
+            After this page you can describe with two examples how people in the German colonies resisted, that is, fought against the rule.
 
             The timeline answers the question: when did these struggles happen?
       - type: vue-component
@@ -71,17 +71,16 @@ blocks:
           }
         author: "Fotograf unbekannt, vor 1905"
         licence: gemeinfrei
-      # reading-text
       - type: text
         text:
           de: |
             **Das Angebot.** Hendrik Witbooi war Kaptein, das Oberhaupt einer Gruppe der Nama. 1892 bot ihm ein deutscher Vertreter „Schutz“ an. Das sollte heißen: Das Deutsche Reich herrscht über ihn. Witbooi schrieb seine Antwort in sein Tagebuch, auf Niederländisch (Kapholländisch).
 
-            Es folgt ein kurzer Auszug im Original, darunter unsere eigene Übersetzung. Fachleute haben sie nicht geprüft. „Darunter stehen“ meint: unter dem Schutz eines anderen stehen.
+            Unsere Übersetzung unter dem Original haben Fachleute nicht geprüft. „Darunter stehen“ meint: unter dem Schutz eines anderen stehen.
           en: |
             **The offer.** Hendrik Witbooi was a Kaptein, the chief of a Nama group. In 1892 a German representative offered him “protection”. That would have meant: the German Empire rules over him. Witbooi wrote his reply in his diary, in Dutch (Cape Dutch).
 
-            A short excerpt in the original follows, below it our own translation. Experts have not checked it. “Stand under” means: being under another's protection.
+            Experts have not checked our translation below the original. “Stand under” means: being under another's protection.
       # reading-text
       - type: quote
         text:
@@ -108,13 +107,13 @@ blocks:
 
             **Krieg und Unterwerfung.** Die Deutschen wollten, dass Witbooi ihre Herrschaft anerkennt. Deshalb bekämpften ihn die deutschen Truppen (sie hießen „Schutztruppe“) 1893 und 1894, zuerst unter Hauptmann von François, dann unter Leutwein. 1894 unterwarf sich Witbooi.
 
-            **Zehn Jahre später.** Im Oktober 1904 schrieb Witbooi an Leutwein, er habe zehn Jahre unter deutschem Gesetz gestanden. In dieser Zeit seien viele Menschen in Afrika ohne Schuld umgekommen. Dann griff er selbst zu den Waffen. Er starb 1905.
+            **Zehn Jahre später.** Im Oktober 1904 schrieb Witbooi an Leutwein, er habe zehn Jahre unter deutschem Gesetz gestanden. In dieser Zeit seien viele Menschen in Afrika ohne Schuld umgekommen. Dann griff er selbst zu den Waffen.
           en: |
             **Witbooi's reasons.** Witbooi says: whoever lets another protect him becomes that person's subject. He wanted to stay free, because Africa belongs to the chiefs of the Africans. He calls them “red chiefs”. That is why he refused in 1892.
 
             **War and submission.** The Germans wanted Witbooi to accept their rule. So the German troops (they were called the “Schutztruppe”, protection force) fought him in 1893 and 1894, first under Captain von François, then under Leutwein. In 1894 Witbooi submitted.
 
-            **Ten years later.** In October 1904 Witbooi wrote to Leutwein that he had stood ten years under German law. In that time many people in Africa had died without being guilty. Then he took up arms himself. He died in 1905.
+            **Ten years later.** In October 1904 Witbooi wrote to Leutwein that he had stood ten years under German law. In that time many people in Africa had died without being guilty. Then he took up arms himself.
   - type: section
     id: maji
     title: { de: "Der Maji-Maji-Krieg in Deutsch-Ostafrika", en: "The Maji Maji war in German East Africa" }
@@ -131,8 +130,6 @@ blocks:
             **Die Folgen.** Deutsche Truppen griffen nicht nur Kämpfer an, sondern auch Felder und Vorräte, also die Nahrung. Deshalb kam es zu einer Hungersnot. Die Forschung schätzt die Toten auf mindestens 75.000, nach höheren Schätzungen bis zu 300.000.
 
             **Eine Lücke.** Von Beteiligten gibt es Aussagen in Archiven und Büchern. Wir konnten aber keinen Wortlaut prüfen und zeigen deshalb keinen.
-
-            **Erinnern.** 2023 besuchte der Bundespräsident das Maji-Maji-Museum in Songea in Tansania. Davon handelt die nächste Seite.
           en: |
             **The situation.** German East Africa lies in today's Tanzania, Rwanda and Burundi. The people there had to pay taxes and grow cotton on fields, because the German administration ordered it.
 
@@ -143,8 +140,6 @@ blocks:
             **The results.** German troops attacked not only fighters but also fields and stores, that is, the food. That is why a famine followed. Research estimates the dead at at least 75,000, higher estimates up to 300,000.
 
             **A gap.** There are statements of participants in archives and books. But we could not check any wording and therefore show none.
-
-            **Remembering.** In 2023 the federal president visited the Maji Maji museum in Songea in Tanzania. The next page is about that.
   - type: section
     id: uebung
     title: { de: Übung, en: Practice }
