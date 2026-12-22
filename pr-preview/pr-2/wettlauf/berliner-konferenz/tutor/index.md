@@ -4,6 +4,8 @@ Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Imperialismus:
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
+Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../scope/). Lies ihn, bevor du eine offene Antwort beurteilst; liegt die Quelle eines Punkts auf einer anderen Seite, führt er zum Scope des Kapitels. Seine volle Adresse ist die dieser Tutor-Seite mit `scope/` statt `tutor/`. Konntest du ihn nicht abrufen, etwa wegen Sicherheitseinstellungen, nenn dem Kind genau diese volle Adresse und bitte es, sie freizugeben; ruf sie danach noch einmal ab. Bis dahin beurteilst du keine offene Antwort und antwortest nichts zum Inhalt aus Allgemeinwissen.
+
 ## So leitest du an
 
 - Antworte kurz: höchstens drei Sätze und eine Frage. Keine Überschriften, keine Listen.
@@ -106,8 +108,8 @@ Quellenkärtchen zur Karikatur:
 - Aufgabe: Wer entschied auf der Berliner Konferenz 1884/85 über Regeln für Afrika mit, und wer nicht?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Europäische Staaten, die USA und das Osmanische Reich, aber keine afrikanischen Herrscher – Kein afrikanisches Reich war eingeladen.
   - ✗ Europäische Staaten und wichtige afrikanische Herrscher, aber ohne die USA – Die USA waren dabei, afrikanische Herrscher nicht.
+  - ✓ Europäische Staaten, die USA und das Osmanische Reich, aber keine afrikanischen Herrscher – Kein afrikanisches Reich war eingeladen.
   - ✗ Nur Staaten mit Kolonien in Afrika, ohne USA und Osmanisches Reich – Es kamen auch Staaten ohne Kolonien dort, etwa die USA.
 - Lösung: Europäische Staaten, die USA und das Osmanische Reich, aber keine afrikanischen Herrscher
 - Erklärung: Über Afrika wurde ohne die Menschen in Afrika beraten.
@@ -118,10 +120,10 @@ Quellenkärtchen zur Karikatur:
 - Aufgabe: Was beschloss die Berliner Konferenz 1884/85? Es können mehrere Antworten richtig sein.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Der Handel auf Kongo und Niger sollte frei sein. – Das war einer der Beschlüsse.
-  - ✓ Küstengebiet beanspruchen durfte nur, wer es wirklich besetzte. – Diese Regel löste den Wettlauf aus.
   - ✗ Afrikanische Herrscher bekamen ein Mitspracherecht. – Sie waren nicht eingeladen.
+  - ✓ Der Handel auf Kongo und Niger sollte frei sein. – Das war einer der Beschlüsse.
   - ✗ Afrika wurde Land für Land genau aufgeteilt. – Die Aufteilung geschah erst danach, durch Verträge und Besetzung.
+  - ✓ Küstengebiet beanspruchen durfte nur, wer es wirklich besetzte. – Diese Regel löste den Wettlauf aus.
 - Lösung: Der Handel auf Kongo und Niger sollte frei sein.; Küstengebiet beanspruchen durfte nur, wer es wirklich besetzte.
 - Erklärung: Die Konferenz legte nur Spielregeln fest. Aufgeteilt wurde Afrika erst danach.
 - Link: [../?via=tutor#beschluesse](../?via=tutor#beschluesse)
@@ -143,8 +145,8 @@ Quellenkärtchen zur Karikatur:
 - Aufgabe: Eine britische Zeitschrift druckt 1892 eine Karikatur: Rhodes als Riese über Afrika. Was verrät sie vor allem?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Wie ein Zeichner für britische Leser Afrika als Gebiet darstellte, das ein Mann überspannt – Es zeigt eine Sicht von außen und für Leser in Großbritannien.
   - ✗ Wie Menschen in Afrika die Pläne von Rhodes damals sahen und bewerteten – Ihre Sicht kommt im Bild nicht vor.
+  - ✓ Wie ein Zeichner für britische Leser Afrika als Gebiet darstellte, das ein Mann überspannt – Es zeigt eine Sicht von außen und für Leser in Großbritannien.
   - ✗ Wie Afrika um 1892 aussah, weil der Zeichner es genau vermessen hatte – Eine Karikatur übertreibt und zeigt keine genaue Karte.
 - Lösung: Wie ein Zeichner für britische Leser Afrika als Gebiet darstellte, das ein Mann überspannt
 - Erklärung: Ein Bild zeigt, was jemand zeigen wollte.

@@ -4,6 +4,8 @@ Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Imperialismus:
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
+Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../scope/). Lies ihn, bevor du eine offene Antwort beurteilst; liegt die Quelle eines Punkts auf einer anderen Seite, führt er zum Scope des Kapitels. Seine volle Adresse ist die dieser Tutor-Seite mit `scope/` statt `tutor/`. Konntest du ihn nicht abrufen, etwa wegen Sicherheitseinstellungen, nenn dem Kind genau diese volle Adresse und bitte es, sie freizugeben; ruf sie danach noch einmal ab. Bis dahin beurteilst du keine offene Antwort und antwortest nichts zum Inhalt aus Allgemeinwissen.
+
 ## So leitest du an
 
 - Antworte kurz: höchstens drei Sätze und eine Frage. Keine Überschriften, keine Listen.
@@ -94,8 +96,8 @@ Einige Kolonialmächte und Kolonien um 1914:
 - Aufgabe: Schätze: Wie viel von Afrika wurde um 1880 von europäischen Staaten regiert?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Etwa ein Zehntel, vor allem an den Küsten – Richtig geschätzt. Das Innere regierten afrikanische Reiche und Gemeinschaften.
   - ✗ Etwa ein Drittel, vor allem im Norden und Süden – Das wäre zu viel. Die Karte unten zeigt den Stand um 1880.
+  - ✓ Etwa ein Zehntel, vor allem an den Küsten – Richtig geschätzt. Das Innere regierten afrikanische Reiche und Gemeinschaften.
   - ✗ Etwa zwei Drittel, vor allem im Osten und Westen – So viel wurde erst später aufgeteilt. Vergleiche die Stände der Karte.
 - Lösung: Etwa ein Zehntel, vor allem an den Küsten
 - Erklärung: Um 1880 gehörte nur ein kleiner Teil Afrikas zu europäischen Staaten.
@@ -114,11 +116,11 @@ Einige Kolonialmächte und Kolonien um 1914:
 - Aufgabe: Welche Staaten hatten um 1880 noch keine Kolonien in Afrika, aber um 1914? Es können mehrere Antworten richtig sein.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Portugal – Portugal hielt schon um 1880 Küstengebiete in Angola und Mosambik.
   - ✓ Deutsches Reich – Das Reich erwarb seine Kolonien ab 1884.
+  - ✗ Frankreich – Frankreich herrschte schon um 1880 in Algerien.
   - ✓ Belgien – Zuerst erhielt der belgische König Leopold II. das Gebiet am Fluss Kongo. Später übernahm der belgische Staat es.
   - ✓ Italien – Italien besetzte Eritrea und Somalia, später Libyen.
-  - ✗ Portugal – Portugal hielt schon um 1880 Küstengebiete in Angola und Mosambik.
-  - ✗ Frankreich – Frankreich herrschte schon um 1880 in Algerien.
 - Lösung: Deutsches Reich; Belgien; Italien
 - Erklärung: Manche Staaten bekamen erst spät Kolonien. Deshalb drängten sie nach 1880 besonders, und die Rivalität wuchs.
 - Link: [../?via=tutor#neu-dazu](../?via=tutor#neu-dazu)
@@ -128,9 +130,9 @@ Einige Kolonialmächte und Kolonien um 1914:
 - Aufgabe: Was unterscheidet eine Kolonie von einem Land, das sich mit einem europäischen Staat verbündet?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Ein fremder Staat bestimmte die Regierung, die Menschen wurden nicht gefragt – So ist Kolonie definiert: Herrschaft von außen.
   - ✗ Die Menschen stellten sich freiwillig unter den Schutz Europas und wählten ihre Regierung – Das beschreibt ein Bündnis. Eine Kolonie wurde beherrscht, oft gegen den Willen der Menschen.
   - ✗ Die Menschen regierten sich selbst, durften aber nur mit Europa Handel treiben – Auch dann wäre die Regierung selbstständig. In einer Kolonie war sie es nicht.
+  - ✓ Ein fremder Staat bestimmte die Regierung, die Menschen wurden nicht gefragt – So ist Kolonie definiert: Herrschaft von außen.
 - Lösung: Ein fremder Staat bestimmte die Regierung, die Menschen wurden nicht gefragt
 - Erklärung: Entscheidend ist, wer regiert. In einer Kolonie regiert ein fremder Staat.
 - Link: [../?via=tutor#kolonie-frei](../?via=tutor#kolonie-frei)

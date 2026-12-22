@@ -4,6 +4,8 @@ Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Imperialismus:
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
+Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../scope/). Lies ihn, bevor du eine offene Antwort beurteilst; liegt die Quelle eines Punkts auf einer anderen Seite, führt er zum Scope des Kapitels. Seine volle Adresse ist die dieser Tutor-Seite mit `scope/` statt `tutor/`. Konntest du ihn nicht abrufen, etwa wegen Sicherheitseinstellungen, nenn dem Kind genau diese volle Adresse und bitte es, sie freizugeben; ruf sie danach noch einmal ab. Bis dahin beurteilst du keine offene Antwort und antwortest nichts zum Inhalt aus Allgemeinwissen.
+
 ## So leitest du an
 
 - Antworte kurz: höchstens drei Sätze und eine Frage. Keine Überschriften, keine Listen.
@@ -125,10 +127,10 @@ Quellenkärtchen zu Kariko:
 - Aufgabe: Maharero und der Herero-Zeuge von 1907 erklären, wie es zum Krieg kam. Welche Ursachen nennen sie? Es können mehrere Antworten richtig sein.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Kaufleute, die Schulden mit überhöhten Zinsen eintrieben – Der Zeuge nennt den Wucher: Händler liehen Geld und forderten viel zu hohe Zinsen.
-  - ✓ Tötungen von Herero durch Weiße, besonders durch Händler – Maharero schreibt, dass Weiße viele Herero getötet haben.
   - ✗ Eine Dürre und eine Viehseuche, die die Herden vernichteten – Davon sprechen Maharero und der Zeuge nicht.
+  - ✓ Kaufleute, die Schulden mit überhöhten Zinsen eintrieben – Der Zeuge nennt den Wucher: Händler liehen Geld und forderten viel zu hohe Zinsen.
   - ✗ Neue Steuern, die die Verwaltung in Windhuk einzog – Davon sprechen Maharero und der Zeuge nicht.
+  - ✓ Tötungen von Herero durch Weiße, besonders durch Händler – Maharero schreibt, dass Weiße viele Herero getötet haben.
 - Lösung: Kaufleute, die Schulden mit überhöhten Zinsen eintrieben; Tötungen von Herero durch Weiße, besonders durch Händler
 - Erklärung: So erklären Herero selbst den Krieg. Die Forschung vergleicht ihre Worte mit anderen Quellen.
 - Link: [../?via=tutor#ursachen](../?via=tutor#ursachen)
@@ -138,9 +140,9 @@ Quellenkärtchen zu Kariko:
 - Aufgabe: Alle drei Aussagen über Trothas Aufruf vom Oktober 1904 treffen zu. Welche davon macht ihn zum Beleg für einen Völkermord?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Er droht allen Herero mit Vertreibung oder Tod, auch den Frauen und Kindern – Ein Völkermord richtet sich gegen ein ganzes Volk oder große Teile davon.
   - ✗ Er ist der Befehl eines Generals, der die deutschen Truppen in einem Krieg führt – Auch im Krieg gibt es viele Befehle. Entscheidend ist, gegen wen sich ein Befehl richtet.
   - ✗ Er nennt Frauen mit einem abwertenden Wort und zeigt damit seine Verachtung – Verachtung allein ist noch kein Völkermord. Entscheidend ist, was mit den Menschen geschehen soll.
+  - ✓ Er droht allen Herero mit Vertreibung oder Tod, auch den Frauen und Kindern – Ein Völkermord richtet sich gegen ein ganzes Volk oder große Teile davon.
 - Lösung: Er droht allen Herero mit Vertreibung oder Tod, auch den Frauen und Kindern
 - Erklärung: Ein Völkermord will ein Volk ganz oder zu großen Teilen vernichten. Trothas Befehl meinte ein ganzes Volk.
 - Link: [../?via=tutor#trotha](../?via=tutor#trotha)
