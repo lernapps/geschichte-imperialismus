@@ -18,11 +18,15 @@ blocks:
           de: |
             **Leitfrage des Kapitels: Warum teilten europäische Staaten um 1900 die Welt unter sich auf, und was bedeutete das für die Menschen dort?**
 
-            Auf dieser Seite klärst du zuerst, **wer** um 1914 Kolonien hatte. Eine Kolonie ist ein Gebiet, das ein fremder Staat beherrscht. Du lernst auch, was **Imperialismus** heißt: das Streben eines Staates, seine Macht über andere Länder auszudehnen. Du weißt schon, dass in Europa Fabriken wuchsen und Nationalstaaten entstanden. Daran knüpft diese Seite an. Der Zeitstrahl zeigt, wann das alles geschah.
+            Auf dieser Seite klärst du zuerst, **wer** um 1914 Kolonien hatte. Eine Kolonie ist ein Gebiet, das ein fremder Staat beherrscht. Du lernst auch, was **Imperialismus** heißt: das Streben eines Staates, seine Macht über andere Länder auszudehnen.
+
+            Du weißt schon, dass in Europa Fabriken wuchsen und Nationalstaaten entstanden. Das hat mit Kolonien zu tun: Fabriken brauchten Rohstoffe und Käufer, und viele Menschen waren stolz auf ihre Nation und wollten, dass sie stark ist. Staaten mit Kolonien heißen **Kolonialmächte**. Der Zeitstrahl zeigt, wann das alles geschah.
           en: |
             **Key question of the chapter: Why did European states divide the world up among themselves around 1900, and what did this mean for the people living there?**
 
-            On this page you first find out **who** had colonies about 1914. A colony is an area ruled by a foreign state. You also learn what **imperialism** means: a state's drive to extend its power over other countries. You already know that factories grew in Europe and that nation states formed. This page builds on that. The timeline shows when all this happened.
+            On this page you first find out **who** had colonies about 1914. A colony is an area ruled by a foreign state. You also learn what **imperialism** means: a state's drive to extend its power over other countries.
+
+            You already know that factories grew in Europe and that nation states formed. This has to do with colonies: factories needed raw materials and buyers, and many people were proud of their nation and wanted it to be strong. States with colonies are called **colonial powers**. The timeline shows when all this happened.
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
@@ -38,8 +42,8 @@ blocks:
             ausschnitt: { de: "Ausschnitt", en: "Close-up" }
             kaestchen: { de: "Maßstab: Epochen.", en: "Scale: periods." }
             satz:
-              de: "Zeitstrahl der Neuzeit. Hervorgehoben ist der Imperialismus von 1880 bis 1914. Davor liegen die Industrialisierung und die Gründung des Deutschen Reichs 1871."
-              en: "Timeline of modern times. Highlighted is imperialism from 1880 to 1914. Before it come industrialisation and the founding of the German Empire in 1871."
+              de: "Zeitstrahl der Neuzeit. Hervorgehoben sind die Kolonien in der Zeit des Imperialismus von 1880 bis 1914. Davor liegen die Industrialisierung und die Gründung des Deutschen Reichs 1871."
+              en: "Timeline of modern times. Highlighted are the colonies in the age of imperialism from 1880 to 1914. Before it come industrialisation and the founding of the German Empire in 1871."
             ur: { de: "Ur­ge­schich­te", en: "Pre­his­tory" }
             antike: { de: "Antike", en: "Ancient times" }
             mittelalter: { de: "Mittel­alter", en: "Middle Ages" }
@@ -51,8 +55,8 @@ blocks:
             ereignisse: { de: "Eingetragen:", en: "Marked:" }
             davor: { de: "Davor schon eingetragen:", en: "Already marked before:" }
         nojs:
-          de: "Zeitstrahl der Neuzeit. Hervorgehoben ist der Imperialismus von 1880 bis 1914. Davor: Industrialisierung um 1850 und Reichsgründung 1871. Im Abschnitt: die Berliner Konferenz 1884."
-          en: "Timeline of modern times. Highlighted is imperialism from 1880 to 1914. Before it: industrialisation about 1850 and the German Empire in 1871. Inside: the Berlin Conference in 1884."
+          de: "Zeitstrahl der Neuzeit. Hervorgehoben sind die Kolonien in der Zeit des Imperialismus von 1880 bis 1914. Davor: Industrialisierung um 1850 und Reichsgründung 1871. Im Abschnitt: die Berliner Konferenz 1884."
+          en: "Timeline of modern times. Highlighted are the colonies in the age of imperialism from 1880 to 1914. Before it: industrialisation about 1850 and the German Empire in 1871. Inside: the Berlin Conference in 1884."
       - type: single-choice
         id: schaetzung
         text:
@@ -210,8 +214,8 @@ blocks:
           - { de: Brasilien, en: Brazil }
           - { de: Argentinien, en: Argentina }
         explanation:
-          de: "Brasilien und Argentinien waren schon lange unabhängige Staaten und keine Kolonien europäischer Mächte."
-          en: "Brazil and Argentina had long been independent states and were not colonies of European powers."
+          de: "Brasilien und Argentinien waren schon lange unabhängige Staaten und keine Kolonien europäischer Staaten."
+          en: "Brazil and Argentina had long been independent states and were not colonies of European states."
       - type: multiple-choice
         id: neu-dazu
         text:

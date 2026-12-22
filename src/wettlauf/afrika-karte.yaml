@@ -14,43 +14,51 @@ blocks:
       - type: text
         text:
           de: |
-            Auf der Berliner Konferenz 1884/85 vereinbarten die Kolonialmächte Regeln. Danach begann der Wettlauf um Afrika. Nach dieser Seite kannst du beschreiben, wie Afrika zwischen 1880 und 1914 aufgeteilt wurde.
+            Auf der Berliner Konferenz 1884/85 vereinbarten die Kolonialmächte (Staaten mit Kolonien) Regeln. Danach begann der Wettlauf um Afrika. Nach dieser Seite kannst du beschreiben, wie Afrika zwischen 1880 und 1914 aufgeteilt wurde.
           en: |
-            At the Berlin Conference of 1884/85 the colonial powers agreed rules. Then the race for Africa began. After this page you can describe how Africa was divided up between 1880 and 1914.
+            At the Berlin Conference of 1884/85 the colonial powers (states with colonies) agreed rules. Then the race for Africa began. After this page you can describe how Africa was divided up between 1880 and 1914.
       - type: single-choice
         id: unabhaengig
         text:
-          de: "Vergleiche zwei Karten von Afrika, um 1880 und um 1914: Was zeigt die Karte um 1914 vor allem?"
-          en: "Compare two maps of Africa, about 1880 and about 1914: what does the map of about 1914 mainly show?"
+          de: "Um 1880 hielten europäische Staaten in Afrika vor allem Küstenstreifen. Um 1914 waren dort nur noch Äthiopien und Liberia unabhängig. Wie kam es dazu?"
+          en: "About 1880 European states held mainly coastal strips in Africa. By about 1914 only Ethiopia and Liberia were still independent there. How did this happen?"
         options:
           - text:
               {
-                de: "Der größte Teil Afrikas wurde in gut dreißig Jahren aufgeteilt",
-                en: "Most of Africa was divided up in a little over thirty years",
+                de: "Die Staaten drängten nach der Konferenz von den Küsten ins Landesinnere",
+                en: "After the conference the states pushed from the coasts far inland",
               }
             correct: true
             info:
               {
-                de: "Nach der Berliner Konferenz ging die Aufteilung sehr schnell.",
-                en: "After the Berlin Conference the division went very fast.",
+                de: "Jeder Staat wollte sich Land sichern, bevor ein Rivale es tat.",
+                en: "Each state wanted to secure land before a rival did.",
               }
           - text:
               {
-                de: "Die Aufteilung verlief seit dem Mittelalter in kleinen gleichmäßigen Schritten",
-                en: "The division went on in small even steps since the Middle Ages",
+                de: "Die Konferenz verteilte 1884/85 das Landesinnere auf einer Karte",
+                en: "The conference shared out the inland on a map in 1884/85",
               }
             correct: false
-            info: { de: "Bis 1880 war es nur ein Bruchteil.", en: "Until 1880 it was only a fraction." }
+            info:
+              {
+                de: "Die Konferenz legte nur Regeln fest und teilte Afrika nicht auf.",
+                en: "The conference only laid down rules and did not divide up Africa.",
+              }
           - text:
               {
-                de: "Die Kolonialmächte gaben zwischen 1880 und 1914 große Gebiete wieder auf",
-                en: "Between 1880 and 1914 the colonial powers gave up large areas again",
+                de: "Die afrikanischen Herrscher gaben ihre Länder nach der Konferenz freiwillig ab",
+                en: "African rulers gave up their lands voluntarily after the conference",
               }
             correct: false
-            info: { de: "Die Gebiete wurden mehr, nicht weniger.", en: "The areas grew, they did not shrink." }
+            info:
+              {
+                de: "Die Menschen dort wurden nicht gefragt, und manche wehrten sich.",
+                en: "The people there were not asked, and some fought back.",
+              }
         explanation:
-          de: "Zwischen 1880 und 1914 wurde Afrika fast ganz aufgeteilt."
-          en: "Between 1880 and 1914 Africa was almost entirely divided up."
+          de: "In gut dreißig Jahren wurde Afrika fast ganz aufgeteilt."
+          en: "In a little over thirty years almost all of Africa was divided up."
   - type: section
     id: erklaerung
     title: { de: "Grenzen wie mit dem Lineal", en: "Borders as if drawn with a ruler" }
@@ -60,11 +68,11 @@ blocks:
           de: |
             **Wer bekam was?** Großbritannien und Frankreich hatten um 1914 die größten Gebiete. Auch Belgien (Kongo), das Deutsche Reich, Portugal und Italien (zum Beispiel Libyen) hatten Kolonien. Nur Äthiopien und Liberia blieben unabhängig.
 
-            **Grenzen vom Schreibtisch.** Viele Grenzen zogen Europäer in Europa am Schreibtisch, oft **gerade wie mit dem Lineal**. So teilten die Mächte Land untereinander auf, ohne es zu kennen. Darüber sprach der britische Premierminister (Regierungschef) Lord Salisbury 1890 selbst:
+            **Grenzen vom Schreibtisch.** Viele Grenzen zogen Europäer in Europa am Schreibtisch, oft **gerade wie mit dem Lineal**. Die Kolonialmächte schlossen darüber Verträge miteinander, oft ohne das Land zu kennen. Wer ein Land nicht kennt, zieht auf der Karte leicht einfach eine gerade Linie. Darüber sprach der britische Premierminister (Regierungschef) Lord Salisbury 1890 selbst:
           en: |
             **Who got what?** About 1914 Britain and France had the largest areas. Belgium (Congo), the German Empire, Portugal and Italy (for example Libya) had colonies too. Only Ethiopia and Liberia stayed independent.
 
-            **Borders from a desk.** Europeans drew many borders at desks in Europe, often **straight as with a ruler**. In this way the powers divided land among themselves without knowing it. The British prime minister (head of government) Lord Salisbury spoke about this himself in 1890:
+            **Borders from a desk.** Europeans drew many borders at desks in Europe, often **straight as with a ruler**. The colonial powers made treaties about them with each other, often without knowing the land. Someone who does not know a land can easily just draw a straight line on the map. The British prime minister (head of government) Lord Salisbury spoke about this himself in 1890:
       - type: quote
         text:
           de: "Wir haben Linien auf Karten gezogen, in Gegenden, in die noch nie ein weißer Mensch seinen Fuß gesetzt hat. Wir haben einander Berge, Flüsse und Seen geschenkt. Nur wussten wir nicht genau, wo diese Berge, Flüsse und Seen lagen."

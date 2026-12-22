@@ -19,12 +19,16 @@ blocks:
             Drei Politiker begründeten selbst, warum ihr Land Kolonien brauche. Weil sie andere überzeugen wollten, sind ihre Worte eine Quelle für ihre Sicht, nicht für die Wahrheit.
 
             **Achtung:** Das erste Zitat enthält rassistische Sätze, also Sätze, die Menschen nach ihrer Herkunft abwerten. Sie sind falsch. Du liest sie trotzdem, weil sie verraten, wie Ferry dachte.
+
+            **Worte aus den Zitaten:** Ferry nennt die Kolonialpolitik „Tochter der Industriepolitik“. Er meint: Sie folgt aus der Politik für die Fabriken. Der Brite Cecil Rhodes meint mit dem „Reich“ das britische Empire, das Weltreich seines Landes. „Brotfrage“ heißt: Es geht darum, ob die Menschen genug zum Leben haben. Der Deutsche Bernhard von Bülow verlangt einen „Platz an der Sonne“, also auch Kolonien. Dabei will er niemanden „in den Schatten stellen“, das heißt verdrängen.
           en: |
             Now you know who had which colonies. But **why** did states want colonies? After this page you can name motives (reasons for acting) for **imperialism** and back them with sources. Imperialism is a state's drive to extend its power over other countries.
 
             Three politicians said themselves why their country needed colonies. They wanted to convince others. So their words are a source for their view, not for the truth.
 
             **Warning:** The first quotation contains racist sentences, which rank people by their origin. They are false. You still read them because they reveal how Ferry thought.
+
+            **Words in the quotations:** Ferry calls colonial policy the “daughter of industrial policy”. He means that it follows from the policy for factories. The Briton Cecil Rhodes means by “the Empire” the British Empire, his country's world-wide realm. “A bread and butter question” means that it is about whether people have enough to live on. The German Bernhard von Bülow demands a “place in the sun”, that is colonies too. But he does not want to put anyone “in the shade”, which means pushing them aside.
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
@@ -40,8 +44,8 @@ blocks:
             ausschnitt: { de: "Ausschnitt", en: "Close-up" }
             kaestchen: { de: "Maßstab: Epochen.", en: "Scale: periods." }
             satz:
-              de: "Zeitstrahl der Neuzeit. Hervorgehoben ist der Imperialismus von 1880 bis 1914. Davor liegen die Industrialisierung und die Gründung des Deutschen Reichs 1871."
-              en: "Timeline of modern times. Highlighted is imperialism from 1880 to 1914. Before it come industrialisation and the founding of the German Empire in 1871."
+              de: "Zeitstrahl der Neuzeit. Hervorgehoben sind die Kolonien in der Zeit des Imperialismus von 1880 bis 1914. Davor liegen die Industrialisierung und die Gründung des Deutschen Reichs 1871."
+              en: "Timeline of modern times. Highlighted are the colonies in the age of imperialism from 1880 to 1914. Before it come industrialisation and the founding of the German Empire in 1871."
             ur: { de: "Ur­ge­schich­te", en: "Pre­his­tory" }
             antike: { de: "Antike", en: "Ancient times" }
             mittelalter: { de: "Mittel­alter", en: "Middle Ages" }
@@ -53,8 +57,8 @@ blocks:
             ereignisse: { de: "Eingetragen:", en: "Marked:" }
             davor: { de: "Davor schon eingetragen:", en: "Already marked before:" }
         nojs:
-          de: "Zeitstrahl der Neuzeit. Hervorgehoben ist der Imperialismus von 1880 bis 1914. Davor: Industrialisierung um 1850 und Reichsgründung 1871. Im Abschnitt: die Berliner Konferenz 1884."
-          en: "Timeline of modern times. Highlighted is imperialism from 1880 to 1914. Before it: industrialisation about 1850 and the German Empire in 1871. Inside: the Berlin Conference in 1884."
+          de: "Zeitstrahl der Neuzeit. Hervorgehoben sind die Kolonien in der Zeit des Imperialismus von 1880 bis 1914. Davor: Industrialisierung um 1850 und Reichsgründung 1871. Im Abschnitt: die Berliner Konferenz 1884."
+          en: "Timeline of modern times. Highlighted are the colonies in the age of imperialism from 1880 to 1914. Before it: industrialisation about 1850 and the German Empire in 1871. Inside: the Berlin Conference in 1884."
       # reading-text
       - type: quote
         text:
@@ -81,8 +85,8 @@ blocks:
           year: 1895
         source:
           {
-            de: "Überlieferung über mehrere Zitate (unter anderem Lenin 1916); Wortlaut ungeprüft; eigene Übersetzung, gekürzt",
-            en: "Passed down through several quotations (among them Lenin 1916); wording unchecked; own translation, shortened",
+            de: "Nur aus zweiter Hand bekannt (weitergegeben unter anderem bei Lenin 1916); Wortlaut ungeprüft; eigene Übersetzung, gekürzt",
+            en: "Known only at second hand (passed on by Lenin in 1916, among others); wording unchecked; own translation, shortened",
           }
         licence: gemeinfrei
       # reading-text
@@ -105,7 +109,7 @@ blocks:
           de: Wer sprach wann zu wem, und was wollte er erreichen? Das zeigt das Quellenkärtchen.
           en: Who spoke when to whom, and what did he want to achieve? The source card shows it.
       - type: table
-        caption: { de: "Quellenkärtchen zu den drei Reden", en: "Source card for the three speeches" }
+        caption: { de: "Quellenkärtchen zu den drei Zitaten", en: "Source card for the three quotations" }
         header:
           - { de: Quelle, en: Source }
           - { de: "Wer, wann, für wen, warum?", en: "Who, when, for whom, why?" }
@@ -118,8 +122,8 @@ blocks:
               }
           - - { de: "Rhodes", en: Rhodes }
             - {
-                de: "Britischer Unternehmer und Politiker, 1895, für Zuhörer. Er warb für das „Empire“, das britische Weltreich.",
-                en: "British businessman and politician, 1895, for listeners. He spoke up for the Empire, Britain's world-wide realm.",
+                de: "Britischer Unternehmer und Politiker, 1895, in einem Gespräch, das ein Zuhörer weitergab. Er warb für das „Empire“, das britische Weltreich.",
+                en: "British businessman and politician, 1895, in a conversation passed on by a listener. He spoke up for the Empire, Britain's world-wide realm.",
               }
           - - { de: "Bülow", en: "Bülow" }
             - {
@@ -133,7 +137,7 @@ blocks:
       - type: text
         text:
           de: |
-            Historikerinnen und Historiker lesen aus solchen Stimmen vier Motive heraus.
+            Historikerinnen und Historiker lesen aus solchen und anderen Stimmen vier Motive heraus.
 
             **Wirtschaft:** Fabriken brauchten Rohstoffe wie Kautschuk. Außerdem brauchten sie Märkte, auf denen sie ihre Waren verkaufen konnten. Rhodes hoffte, so auch Arbeitslosigkeit und Bürgerkrieg zu verhindern.
 
@@ -143,7 +147,7 @@ blocks:
 
             **Siedlung und Mission:** Manche wollten Land zum Siedeln gewinnen, andere Menschen zum Christentum bekehren.
           en: |
-            Historians read four motives from such voices.
+            Historians read four motives from these and other voices.
 
             **Economy:** factories needed raw materials such as rubber. They also needed markets where they could sell their goods. Rhodes hoped that this would also prevent unemployment and civil war.
 
@@ -157,6 +161,7 @@ blocks:
         explanation:
           de: "Die falsche Ansicht, Menschen seien wegen ihrer Herkunft oder ihres Aussehens mehr oder weniger wert. Sie hat keine wissenschaftliche Grundlage."
           en: "The false view that people are worth more or less because of their origin or looks. It has no scientific basis."
+      # reading-text
       - type: text
         text:
           de: |
@@ -232,13 +237,13 @@ blocks:
             correct: false
             info: { de: "Er nennt Märkte und Land, nicht das Heer.", en: "He names markets and land, not the army." }
         explanation:
-          de: "Rhodes spricht zu seinen Landsleuten. Deshalb nennt er, was ihnen nützt."
-          en: "Rhodes speaks to his own countrymen. So he names what helps them."
+          de: "Rhodes ist Brite und denkt an seine Landsleute. Deshalb nennt er, was ihnen nützt."
+          en: "Rhodes is British and thinks of his own countrymen. So he names what helps them."
       - type: multiple-choice
         id: sicht-naoroji
         text:
-          de: "Was fehlt in den Reden von Ferry und Rhodes, wenn man Naorojis Sicht kennt? Es können mehrere Antworten richtig sein."
-          en: "What is missing in the speeches of Ferry and Rhodes, if you know Naoroji's view? More than one answer can be right."
+          de: "Was fehlt in den Aussagen von Ferry und Rhodes, wenn man Naorojis Sicht kennt? Es können mehrere Antworten richtig sein."
+          en: "What is missing in the statements of Ferry and Rhodes, if you know Naoroji's view? More than one answer can be right."
         options:
           - text:
               {
@@ -259,8 +264,8 @@ blocks:
             correct: true
             info:
               {
-                de: "Ferry, Rhodes und Bülow sprachen zu Europäern.",
-                en: "Ferry, Rhodes and Bülow spoke to Europeans.",
+                de: "Ferry, Rhodes und Bülow waren Europäer und dachten an ihre eigenen Länder.",
+                en: "Ferry, Rhodes and Bülow were Europeans and thought of their own countries.",
               }
           - text:
               {
@@ -270,8 +275,8 @@ blocks:
             correct: false
             info:
               {
-                de: "Es sind Reden von Politikern, die ihre Politik rechtfertigen wollten.",
-                en: "They are speeches by politicians who wanted to justify their policy.",
+                de: "Es sind Aussagen von Politikern, die ihre Politik rechtfertigen wollten.",
+                en: "They are statements by politicians who wanted to justify their policy.",
               }
         explanation:
           de: "Quellen der Kolonialmächte zeigen nur deren Sicht. Für ein ganzes Bild braucht man auch Stimmen der Menschen in den Kolonien."
