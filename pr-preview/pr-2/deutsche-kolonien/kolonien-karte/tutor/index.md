@@ -45,21 +45,33 @@ Die Kolonien des Deutschen Reichs auf einer Karte zeigen und erklären, wie das 
 
 **Leitfrage des Kapitels: Was bedeutete die deutsche Kolonialherrschaft für die Menschen dort, und wie gehen wir heute damit um?**
 
-Nach dieser Seite kannst du zeigen, welche Kolonien das Deutsche Reich hatte, und beschreiben, wie es sie erwarb. Du kennst schon aus dem Kapitel davor, dass Staaten Afrika und andere Gebiete aufteilten. Jetzt geht es um das Deutsche Reich.
+Nach dieser Seite kannst du zeigen, welche Kolonien das Deutsche Reich hatte, und beschreiben, wie es sie bekam. Im Kapitel davor hast du gesehen, dass europäische Staaten Afrika und andere Gebiete unter sich aufteilten. Jetzt geht es um das Deutsche Reich.
 
-Das Reich nannte seine Kolonien „**Schutzgebiete**“. Das Wort ist Sprache der Kolonialherren. Es sollte die Herrschaft wie Schutz aussehen lassen. Wir benutzen es nur in Anführungszeichen.
+Das Deutsche Reich nannte seine Kolonien „**Schutzgebiete**“. Das Wort ist Sprache der Kolonialherren: Die Herrschaft sollte wie Schutz aussehen. Deshalb benutzen wir es nur in Anführungszeichen.
 
-**Hinweis:** Dieses Kapitel behandelt Gewalt, Krieg und einen Völkermord. Die Menschen, die davon betroffen waren, kommen zuerst zu Wort.
+**Hinweis:** Dieses Kapitel behandelt Gewalt, Krieg und einen Völkermord. Auf der Seite über diesen Völkermord kommen zuerst die Betroffenen zu Wort.
+
+Der Zeitstrahl beantwortet die Frage: Wann hatte das Deutsche Reich Kolonien?
 
 Interaktiv: Zeitstrahl der Neuzeit. Hervorgehoben sind die deutschen Kolonien von 1884 bis 1919. Davor: Reichsgründung 1871 und Wettlauf um die Welt ab 1880. Im Abschnitt: 1904 Krieg gegen Herero und Nama, 1905 Maji-Maji-Krieg.
+
+Die Karte beantwortet die Frage: Wo lagen die Kolonien des Deutschen Reichs, und welche kamen nach 1885 dazu?
 
 Interaktiv: Karte von Afrika, Asien und dem Pazifik mit den deutschen Kolonien. Bis 1885: Togo, Kamerun, Deutsch-Südwestafrika, Deutsch-Ostafrika und Teile Neuguineas. Um 1914 dazu Kiautschou in China und Inseln im Pazifik.
 
 ### Wie das Reich zu Kolonien kam
 
-Reichskanzler Bismarck wollte zuerst keine Kolonien. Kaufleute drängten ihn. Der Bremer Kaufmann Adolf Lüderitz kaufte 1883 Land an der Küste im Südwesten Afrikas. 1884 stellte das Reich sein Gebiet unter seine Herrschaft. Dann folgten Togo und Kamerun (1884) sowie Deutsch-Ostafrika (1885), dort durch die Gesellschaft von Carl Peters. 1898 pachtete das Reich Kiautschou in China, 1899 kamen Inseln im Pazifik dazu. 1919 verlor das Reich alle Kolonien im Frieden von Versailles.
+**Kaufleute drängen.** Reichskanzler Bismarck, der Chef der Regierung, wollte zuerst keine Kolonien. Aber deutsche Kaufleute drängten ihn, weil sie in Übersee Geschäfte machten und dafür den Schutz des Reichs wollten. Schließlich sagte Bismarck Ja zu diesem Schutz.
 
-Verträge mit afrikanischen Anführern waren oft unklar. Die Menschen vor Ort wurden bei der Aufteilung nicht gefragt. Deutsch-Südwestafrika liegt im heutigen Namibia, Deutsch-Ostafrika im heutigen Tansania, Ruanda und Burundi. Die Gebiete auf der Karte sind ungefähr gezeichnet, Kiautschou größer als in Wirklichkeit.
+**Die ersten Kolonien.** Der Bremer Kaufmann Adolf Lüderitz kaufte 1883 Land an der Küste im Südwesten Afrikas. 1884 stellte das Reich sein Gebiet unter seine Herrschaft. 1884 folgten auch Togo und Kamerun. 1885 kam Deutsch-Ostafrika dazu, wo die Gesellschaft von Carl Peters Land erworben hatte.
+
+**Später.** 1898 pachtete (mietete für lange Zeit) das Reich Kiautschou in China, 1899 kamen Inseln im Pazifik dazu. 1919, nach dem Ersten Weltkrieg, verlor das Reich im Vertrag von Versailles alle Kolonien.
+
+**Die Menschen vor Ort.** Es gab zwar Verträge mit afrikanischen Anführern, aber sie waren oft unklar. Ob die Menschen unter deutscher Herrschaft leben wollten, fragte niemand.
+
+**Heute.** Deutsch-Südwestafrika liegt im heutigen Namibia, Deutsch-Ostafrika im heutigen Tansania, Ruanda und Burundi. Die Karte zeigt die Gebiete nur ungefähr, Kiautschou größer als in Wirklichkeit.
+
+**Wie begründeten die Herrschenden das?** Das zeigen zwei Texte aus der Zeit: eine Rede Bismarcks im Reichstag, dem deutschen Parlament, und ein Schutzbrief. Das ist eine Urkunde, mit der Kaiser Wilhelm I. einer Gesellschaft seinen „Schutz“ zusagte.
 
 > Und das bejahe ich, allerdings mit weniger Sicherheit vom Standpunkte der Zweckmäßigkeit – ich kann nicht voraussehen, was daraus wird – aber mit unbedingter Sicherheit vom Standpunkte der staatlichen Pflicht.
 >
@@ -69,14 +81,18 @@ Verträge mit afrikanischen Anführern waren oft unklar. Die Menschen vor Ort wu
 >
 > – Wilhelm I., Schutzbrief für die Gesellschaft für deutsche Kolonisation (Carl Peters), Ostafrika, 1885
 
+**In einfachen Worten:** Bismarck sagt: Ob sich Kolonien lohnen, weiß ich nicht. Aber der Staat muss seine Kaufleute schützen. Deshalb stimmte er trotz seiner Zweifel zu. Der Schutzbrief sagt: Die Gesellschaft hat um Schutz gebeten, und der Kaiser herrscht jetzt über diese Gebiete.
+
+Die Tabelle beantwortet die Frage: Wer spricht in den beiden Texten, zu wem – und wer kommt nicht zu Wort?
+
 Quellenkärtchen zu Schutzbrief und Rede:
 - Frage | Antwort
 - Wer, wann? | Bismarck 1884 (Rede), Kaiser Wilhelm I. 1885 (Urkunde)
 - Für wen? | Für die Abgeordneten und die Handelsgesellschaft
-- Wer fehlt? | Die Menschen vor Ort: Ihre Sicht kommt in beiden Texten nicht vor.
-- Absichtlich oder zufällig überliefert? | Absichtlich: Beide Texte sollten Herrschaft begründen.
+- Wer fehlt? | Die Menschen vor Ort: Beide Texte sagen nicht, was sie wollten.
+- Absichtlich für andere festgehalten? | Ja: Andere sollten beide Texte kennen. Die Texte sollten die Herrschaft begründen.
 
-Bild: Farbige Landkarte von Afrika und Südeuropa mit Staatsgrenzen und roten Schiffslinien; unten links ein Dampfschiff auf stürmischer See. Bildunterschrift: Afrika aus deutscher Sicht, 1914: eine Wandkarte mit Schiffslinien zwischen Hamburg und den Kolonien. Sie ist eine Quelle für die Sicht von Handel und Schifffahrt des Kaiserreichs. Von den Menschen vor Ort ist darauf nichts zu sehen.
+Bild: Farbige Landkarte von Afrika und Südeuropa mit Staatsgrenzen und roten Schiffslinien; unten links ein Dampfschiff auf stürmischer See. Bildunterschrift: Diese Wandkarte von 1914 beantwortet die Frage: Wie sahen deutsche Händler und Reeder Afrika? Sie zeigt die Schiffslinien zwischen Hamburg und den Kolonien. Die Menschen, die dort lebten, sieht man nicht.
 
 ### Übung
 
@@ -95,11 +111,11 @@ Bild: Farbige Landkarte von Afrika und Südeuropa mit Staatsgrenzen und roten Sc
 - Aufgabe: Wie kam das Deutsche Reich 1884 zu seinen ersten Kolonien?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Kaufleute erwarben Land und Verträge, danach stellte das Reich die Gebiete unter seinen Schutz – So begann es in Südwestafrika mit Lüderitz.
-  - ✗ Das Reich schickte Truppen, die Gebiete besetzten, und schloss danach Verträge mit den Herrschern – Am Anfang standen Händler, nicht das Heer.
-  - ✗ Afrikanische Herrscher baten das Reich um Schutz vor anderen Kolonialmächten – Die Bitte kam von Kaufleuten und Gesellschaften.
-- Lösung: Kaufleute erwarben Land und Verträge, danach stellte das Reich die Gebiete unter seinen Schutz
-- Erklärung: Die Aufteilung geschah über Verträge von Händlern und Beschlüsse in Berlin, ohne die Menschen vor Ort.
+  - ✓ Kaufleute erwarben Land und Verträge, danach stellte das Reich die Gebiete unter seine Herrschaft – So begann es im Südwesten Afrikas mit dem Kaufmann Lüderitz.
+  - ✗ Das Reich schickte Truppen, die Gebiete besetzten, und schloss erst danach Verträge mit Herrschern – Am Anfang standen Kaufleute, nicht Soldaten.
+  - ✗ Afrikanische Herrscher baten das Reich um Schutz vor anderen Kolonialmächten – Um „Schutz“ baten deutsche Kaufleute und ihre Gesellschaften.
+- Lösung: Kaufleute erwarben Land und Verträge, danach stellte das Reich die Gebiete unter seine Herrschaft
+- Erklärung: Zuerst sicherten sich Kaufleute Land und Verträge. Dann beschloss die Regierung in Berlin, dort zu herrschen. Ob die Menschen vor Ort das wollten, fragte sie nicht.
 - Link: [../?via=tutor#erwerb](../?via=tutor#erwerb)
 
 ### Aufgabe schutzgebiet
@@ -107,11 +123,11 @@ Bild: Farbige Landkarte von Afrika und Südeuropa mit Staatsgrenzen und roten Sc
 - Aufgabe: Bismarck sagt 1884, das Reich solle seinen Kaufleuten in Übersee „Reichsschutz“ gewähren. Wer wird in diesem Satz geschützt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Kaufleute des Reichs und ihre Geschäfte, nicht die Menschen vor Ort – Das Wort „Schutz“ meint hier die Händler.
-  - ✗ Die Menschen vor Ort vor Übergriffen durch andere europäische Mächte – Von ihnen ist in der Rede keine Rede.
-  - ✗ Händler und Menschen vor Ort, weil Handel allen nützt – Die Rede nennt nur die Untertanen des Reichs.
-- Lösung: Die Kaufleute des Reichs und ihre Geschäfte, nicht die Menschen vor Ort
-- Erklärung: Wörter einer Quelle zeigen deren Absicht. Hier: Herrschaft als Schutz bezeichnen.
+  - ✓ Die deutschen Kaufleute und ihre Geschäfte, nicht die Menschen vor Ort – Mit „Schutz“ meint Bismarck hier Hilfe für die Kaufleute.
+  - ✗ Die Menschen vor Ort vor Übergriffen durch andere europäische Mächte – Die Menschen vor Ort erwähnt Bismarck in diesem Satz nicht.
+  - ✗ Händler und Menschen vor Ort, weil Handel allen nützt – Bismarck spricht nur von den Kaufleuten des Reichs.
+- Lösung: Die deutschen Kaufleute und ihre Geschäfte, nicht die Menschen vor Ort
+- Erklärung: Die Wörter einer Quelle verraten ihre Absicht. Hier soll die Herrschaft wie Schutz klingen.
 - Link: [../?via=tutor#schutzgebiet](../?via=tutor#schutzgebiet)
 
 ### Aufgabe kolonie-staat
@@ -119,14 +135,14 @@ Bild: Farbige Landkarte von Afrika und Südeuropa mit Staatsgrenzen und roten Sc
 - Aufgabe: Welche Kolonie des Reichs liegt im Gebiet welches heutigen Staates?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
 - Lösung: Deutsch-Südwestafrika – Namibia; Deutsch-Ostafrika (Hauptteil) – Tansania; Kamerun – Kamerun; Kiautschou – China
-- Erklärung: Südafrika und Kenia grenzten an die deutschen Kolonien, standen aber unter britischer Herrschaft.
+- Erklärung: Südafrika und Kenia grenzten an deutsche Kolonien. Sie gehörten aber nicht dazu, weil dort Großbritannien herrschte.
 - Link: [../?via=tutor#kolonie-staat](../?via=tutor#kolonie-staat)
 
 ### Aufgabe erwerb-reihenfolge
 
 - Aufgabe: Bringe die Ereignisse in die richtige Reihenfolge, das früheste zuerst.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Lüderitz kauft Land an der Küste Südwestafrikas, 2. Togo und Kamerun werden unter die Herrschaft des Reichs gestellt, 3. Deutsch-Ostafrika entsteht, 4. Das Reich pachtet Kiautschou in China
+- Lösung: 1. Lüderitz kauft Land an der Küste im Südwesten Afrikas, 2. Das Reich stellt Togo und Kamerun unter seine Herrschaft, 3. Deutsch-Ostafrika kommt dazu, 4. Das Reich pachtet Kiautschou in China
 - Erklärung: 1883, 1884, 1885 und 1898.
 - Link: [../?via=tutor#erwerb-reihenfolge](../?via=tutor#erwerb-reihenfolge)
 
@@ -135,9 +151,9 @@ Bild: Farbige Landkarte von Afrika und Südeuropa mit Staatsgrenzen und roten Sc
 - Aufgabe: Wer bat laut dem Schutzbrief von 1885 den Kaiser um Schutz für Gebiete in Ostafrika?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Vorsitzenden der Gesellschaft für deutsche Kolonisation – Die Gesellschaft bat, nicht die Herrscher vor Ort.
-  - ✗ Die Herrscher der Gebiete in Ostafrika selbst – Der Text nennt die Gesellschaft als Bittsteller.
-  - ✗ Der Sultan von Sansibar für sein Reich – Der Text grenzt die Gebiete vom Reich des Sultans ab.
+  - ✓ Die Vorsitzenden der Gesellschaft für deutsche Kolonisation – Die Gesellschaft bat um Schutz, nicht die Herrscher vor Ort.
+  - ✗ Die Herrscher der Gebiete in Ostafrika selbst – Laut dem Text bat die Gesellschaft um den Schutz.
+  - ✗ Der Sultan von Sansibar für sein Reich – Laut dem Text liegen die Gebiete außerhalb des Reichs des Sultans.
 - Lösung: Die Vorsitzenden der Gesellschaft für deutsche Kolonisation
-- Erklärung: Die Quelle zeigt die Sicht der Gesellschaft und des Kaisers.
+- Erklärung: Der Schutzbrief zeigt nur, was die Gesellschaft und der Kaiser wollten, nicht die Sicht der Menschen vor Ort.
 - Link: [../?via=tutor#schutzbrief](../?via=tutor#schutzbrief)

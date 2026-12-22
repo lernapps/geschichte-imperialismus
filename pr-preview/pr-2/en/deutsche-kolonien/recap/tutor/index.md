@@ -41,7 +41,11 @@ This page is a recap: it goes over something the child should already know, and 
 
 A short recap: the founding of the German Empire in 1871.
 
-Can you do this already? **Founding of the German Empire:** I can explain how the German Empire was founded in 1871, after three wars, under Bismarck. Prussia fought wars against Denmark, Austria and France. The last war ended with the proclamation of the emperor at Versailles. The new empire wanted to count as a great power beside Britain and France. How states won colonies then, you learned in the chapter “The race for the world”. This chapter asks about the colonies of the German Empire.
+Can you do this already? **Founding of the German Empire:** I can explain how the German Empire came into being in 1871 under Bismarck.
+
+Prussia fought three wars one after another: against Denmark, against Austria and against France. After the third war the German emperor was proclaimed at Versailles. That is how the German Empire came into being.
+
+The new empire wanted to count as a great power, like Britain and France. These states owned colonies, and a strong state, people thought, needs them. How states won colonies then, you learned in the chapter “The race for the world”. This chapter is about the colonies of the German Empire.
 
 Short test: What linked the three wars of Prussia against Denmark, Austria and France?
 - They led under Bismarck to the founding of the German Empire ✓: The empire came into being in 1871 after the third war.

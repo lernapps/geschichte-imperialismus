@@ -41,7 +41,11 @@ Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon kön
 
 Kurze Wiederholung: Reichsgründung 1871.
 
-Kannst du das schon? **Reichsgründung 1871:** Ich kann erklären, wie das Deutsche Kaiserreich 1871 nach drei Kriegen unter Bismarck gegründet wurde. Preußen führte Kriege gegen Dänemark, Österreich und Frankreich. Der letzte Krieg endete mit der Kaiserproklamation in Versailles. Das neue Reich wollte neben Großbritannien und Frankreich als Großmacht gelten. Wie Staaten damals Kolonien gewannen, hast du im Kapitel „Wettlauf um die Welt“ gelernt. Dieses Kapitel fragt nach den Kolonien des Deutschen Reichs.
+Kannst du das schon? **Reichsgründung 1871:** Ich kann erklären, wie das Deutsche Kaiserreich 1871 unter Bismarck entstand.
+
+Preußen führte nacheinander drei Kriege: gegen Dänemark, gegen Österreich und gegen Frankreich. Nach dem dritten Krieg rief man in Versailles den deutschen Kaiser aus. So entstand das Deutsche Reich.
+
+Das neue Reich wollte als Großmacht gelten, so wie Großbritannien und Frankreich. Diese Staaten besaßen Kolonien, und ein starker Staat, so dachte man, braucht welche. Wie Staaten damals Kolonien gewannen, hast du im Kapitel „Wettlauf um die Welt“ gelernt. In diesem Kapitel geht es um die Kolonien des Deutschen Reichs.
 
 Kurztest: Was verband die drei Kriege Preußens gegen Dänemark, Österreich und Frankreich?
 - Sie führten unter Bismarck zur Gründung des Deutschen Reichs ✓: Das Reich entstand 1871 nach dem dritten Krieg.

@@ -45,21 +45,33 @@ Show the colonies of the German Empire on a map and explain how the empire acqui
 
 **Key question of the chapter: What did German colonial rule mean for the people there, and how do we deal with it today?**
 
-After this page you can show which colonies the German Empire had, and describe how it acquired them. From the chapter before you know that states divided up Africa and other areas. Now it is about the German Empire.
+After this page you can show which colonies the German Empire had, and describe how it got them. In the chapter before you saw that European states divided Africa and other areas among themselves. Now it is about the German Empire.
 
-The empire called its colonies “**protectorates**” (“Schutzgebiete”). The word is the language of the colonial rulers. It was meant to make rule look like protection. We use it only in quotation marks.
+The German Empire called its colonies “**protectorates**” (“Schutzgebiete”). The word is the language of the colonial rulers: their rule was meant to look like protection. That is why we use it only in quotation marks.
 
-**Note:** This chapter deals with violence, war and a genocide. The people affected speak first.
+**Note:** This chapter deals with violence, war and a genocide. On the page about that genocide, the people affected speak first.
+
+The timeline answers the question: when did the German Empire have colonies?
 
 Interactive: Timeline of modern times. Highlighted are the German colonies from 1884 to 1919. Before: the German Empire in 1871 and the race for the world from 1880. Inside: 1904 war against the Herero and Nama, 1905 Maji Maji war.
+
+The map answers the question: where were the colonies of the German Empire, and which were added after 1885?
 
 Interactive: Map of Africa, Asia and the Pacific with the German colonies. By 1885: Togo, Cameroon, German South West Africa, German East Africa and parts of New Guinea. About 1914 also Kiautschou in China and islands in the Pacific.
 
 ### How the empire came by colonies
 
-Chancellor Bismarck first did not want colonies. Merchants pressed him. The Bremen merchant Adolf Lüderitz bought land on the coast in the southwest of Africa in 1883. In 1884 the empire put his area under its rule. Then followed Togo and Cameroon (1884) and German East Africa (1885), there through the society of Carl Peters. In 1898 the empire leased Kiautschou in China, and in 1899 islands in the Pacific were added. In 1919 the empire lost all its colonies in the Treaty of Versailles.
+**Merchants press.** Chancellor Bismarck, the head of the government, did not want colonies at first. But German merchants pressed him, because they did business overseas and wanted the empire to protect it. In the end Bismarck said yes to this protection.
 
-Treaties with African leaders were often unclear. The people on the spot were not asked when the areas were divided up. German South West Africa lies in today's Namibia, German East Africa in today's Tanzania, Rwanda and Burundi. The areas on the map are drawn roughly, Kiautschou larger than in reality.
+**The first colonies.** The Bremen merchant Adolf Lüderitz bought land on the coast in the southwest of Africa in 1883. In 1884 the empire put his area under its rule. Togo and Cameroon followed in 1884 as well. In 1885 German East Africa was added, where the society of Carl Peters had acquired land.
+
+**Later.** In 1898 the empire leased (rented for a long time) Kiautschou in China, and in 1899 islands in the Pacific were added. In 1919, after the First World War, the empire lost all its colonies in the Treaty of Versailles.
+
+**The people there.** There were treaties with African leaders, but they were often unclear. Nobody asked whether the people wanted to live under German rule.
+
+**Today.** German South West Africa lies in today's Namibia, German East Africa in today's Tanzania, Rwanda and Burundi. The map shows the areas only roughly, Kiautschou larger than in reality.
+
+**How did the rulers justify this?** Two texts from the time show it: a speech by Bismarck in the Reichstag, the German parliament, and a letter of protection. That is a document in which Emperor Wilhelm I promised a society his “protection”.
 
 > And I say yes to that, though with less certainty from the point of view of expediency – I cannot foresee what will come of it – but with absolute certainty from the point of view of the duty of the state.
 >
@@ -69,14 +81,18 @@ Treaties with African leaders were often unclear. The people on the spot were no
 >
 > – Wilhelm I., Letter of protection for the Society for German Colonisation (Carl Peters), East Africa, 1885
 
+**In plain words:** Bismarck says: I do not know whether colonies pay off. But the state must protect its merchants. So he agreed despite his doubts. The letter of protection says: the society asked for protection, and the emperor now rules over these areas.
+
+The table answers the question: who speaks in the two texts, to whom – and who does not get a say?
+
 Source card for the letter of protection and the speech:
 - Question | Answer
 - Who, when? | Bismarck 1884 (speech), Emperor Wilhelm I 1885 (document)
 - For whom? | For the deputies and the trading company
-- Who is missing? | The people on the spot: their view appears in neither text.
-- Unintentional or intentional? | Intentional: both texts were meant to justify rule.
+- Who is missing? | The people there: neither text says what they wanted.
+- Recorded on purpose for others? | Yes: others were meant to know both texts. The texts were meant to justify the rule.
 
-Picture: Colour map of Africa and southern Europe with state borders and red shipping lines; at the bottom left a steamship on rough seas. Caption: Africa from a German point of view, 1914: a wall map with shipping lines between Hamburg and the colonies. It is a source for the view of trade and shipping of the empire. The people living there do not appear on it.
+Picture: Colour map of Africa and southern Europe with state borders and red shipping lines; at the bottom left a steamship on rough seas. Caption: This wall map of 1914 answers the question: how did German traders and shipowners see Africa? It shows the shipping lines between Hamburg and the colonies. You do not see the people who lived there.
 
 ### Practice
 
@@ -95,11 +111,11 @@ Picture: Colour map of Africa and southern Europe with state borders and red shi
 - Task: How did the German Empire come by its first colonies in 1884?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Merchants acquired land and treaties, then the empire placed the areas under its protection – That is how it began in the southwest with Lüderitz.
-  - ✗ The empire sent troops who occupied areas, and then made treaties with the rulers – Traders came first, not the army.
-  - ✗ African rulers asked the empire for protection from other colonial powers – The request came from merchants and societies.
-- Solution: Merchants acquired land and treaties, then the empire placed the areas under its protection
-- Explanation: The division came through traders' treaties and decisions in Berlin, without the people on the spot.
+  - ✓ Merchants acquired land and treaties, then the empire put the areas under its rule – That is how it began in the southwest of Africa with the merchant Lüderitz.
+  - ✗ The empire sent troops who occupied areas, and then made treaties with the rulers – Merchants came first, not soldiers.
+  - ✗ African rulers asked the empire for protection from other colonial powers – German merchants and their societies asked for “protection”.
+- Solution: Merchants acquired land and treaties, then the empire put the areas under its rule
+- Explanation: First merchants secured land and treaties. Then the government in Berlin decided to rule there. It did not ask whether the people there wanted that.
 - Link: [../?via=tutor#erwerb](../?via=tutor#erwerb)
 
 ### Exercise schutzgebiet
@@ -107,11 +123,11 @@ Picture: Colour map of Africa and southern Europe with state borders and red shi
 - Task: Bismarck says in 1884 that the empire should grant its merchants overseas the “protection of the empire”. Who is protected in this sentence?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The merchants of the empire and their business, not the people on the spot – The word “protection” means the traders here.
-  - ✗ The people on the spot from attacks by other European powers – They are not mentioned in the speech.
-  - ✗ Traders and people on the spot, because trade benefits everyone – The speech names only the subjects of the empire.
-- Solution: The merchants of the empire and their business, not the people on the spot
-- Explanation: The words of a source show its purpose. Here: calling rule protection.
+  - ✓ The German merchants and their business, not the people who lived there – By “protection” Bismarck means help for the merchants here.
+  - ✗ The people on the spot from attacks by other European powers – Bismarck does not mention the people there in this sentence.
+  - ✗ Traders and people on the spot, because trade benefits everyone – Bismarck speaks only of the merchants of the empire.
+- Solution: The German merchants and their business, not the people who lived there
+- Explanation: The words of a source reveal its purpose. Here rule is meant to sound like protection.
 - Link: [../?via=tutor#schutzgebiet](../?via=tutor#schutzgebiet)
 
 ### Exercise kolonie-staat
@@ -119,14 +135,14 @@ Picture: Colour map of Africa and southern Europe with state borders and red shi
 - Task: Which colony of the empire lies in the area of which present-day state?
 - Answer format: match each item on the left with one on the right
 - Solution: German South West Africa – Namibia; German East Africa (main part) – Tanzania; Cameroon – Cameroon; Kiautschou – China
-- Explanation: South Africa and Kenya bordered the German colonies, but were under British rule.
+- Explanation: South Africa and Kenya bordered German colonies. They did not belong to them, because Britain ruled there.
 - Link: [../?via=tutor#kolonie-staat](../?via=tutor#kolonie-staat)
 
 ### Exercise erwerb-reihenfolge
 
 - Task: Put the events in the right order, the earliest first.
 - Answer format: put the items in the right order (the app shows them shuffled)
-- Solution: 1. Lüderitz buys land on the coast of South West Africa, 2. Togo and Cameroon are put under the rule of the empire, 3. German East Africa comes into being, 4. The empire leases Kiautschou in China
+- Solution: 1. Lüderitz buys land on the coast in the southwest of Africa, 2. The empire puts Togo and Cameroon under its rule, 3. German East Africa is added, 4. The empire leases Kiautschou in China
 - Explanation: 1883, 1884, 1885 and 1898.
 - Link: [../?via=tutor#erwerb-reihenfolge](../?via=tutor#erwerb-reihenfolge)
 
@@ -135,9 +151,9 @@ Picture: Colour map of Africa and southern Europe with state borders and red shi
 - Task: According to the letter of protection of 1885, who asked the emperor for protection for areas in East Africa?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The chairmen of the Society for German Colonisation – The society asked, not the rulers on the spot.
-  - ✗ The rulers of the areas in East Africa themselves – The text names the society as petitioner.
-  - ✗ The sultan of Zanzibar for his realm – The text sets the areas apart from the realm of the sultan.
+  - ✓ The chairmen of the Society for German Colonisation – The society asked for protection, not the rulers there.
+  - ✗ The rulers of the areas in East Africa themselves – According to the text, the society asked for protection.
+  - ✗ The sultan of Zanzibar for his realm – According to the text, the areas lie outside the realm of the sultan.
 - Solution: The chairmen of the Society for German Colonisation
-- Explanation: The source shows the view of the society and of the emperor.
+- Explanation: The letter shows only what the society and the emperor wanted, not the view of the people there.
 - Link: [../?via=tutor#schutzbrief](../?via=tutor#schutzbrief)

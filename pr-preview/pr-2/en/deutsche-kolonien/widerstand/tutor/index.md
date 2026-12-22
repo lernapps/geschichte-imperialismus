@@ -41,29 +41,45 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 Describe how people in the German colonies resisted, with Witbooi's words and the Maji Maji war.
 
-### A no to “protection”
+### Witbooi says no to “protection”
 
 **Note:** This page is also about war. There are no pictures of violence.
 
-After this page you can describe with two examples how people in the German colonies resisted. The page before was about the war against the Herero and Nama. Here the people speak for themselves.
+After this page you can describe with two examples how people in the German colonies resisted, that is, fought against the rule. The page before was about the war against the Herero and Nama.
 
-Hendrik Witbooi was a Kaptein, a chief of the Nama. In 1892 a German representative offered him “protection”. Witbooi wrote in his diary what he replied. His language is Dutch (Cape Dutch). Here is a short excerpt in the original, below it our own translation. It is not checked by experts:
+The timeline answers the question: when did these struggles happen?
 
 Interactive: Timeline of modern times. Highlighted are the German colonies from 1884 to 1919. Before: the German Empire in 1871 and the race for the world from 1880. Inside: 1904 war against the Herero and Nama, 1905 Maji Maji war.
 
-Picture: Black-and-white photo of an older man in a light hat and dark jacket standing outdoors, resting his hand on a rifle. Caption: Hendrik Witbooi (um 1830–1905), captain of the Witbooi Nama, who resisted German rule for many years. The photo comes from Leutwein's book of 1908, a book of the colonial rulers.
+Picture: Black-and-white photo of an older man in a light hat and dark jacket standing outdoors, resting his hand on a rifle. Caption: Hendrik Witbooi (um 1830–1905), Kaptein (chief) of the Witbooi Nama, who resisted German rule for many years. The photo comes from Leutwein's book of 1908, a book of the colonial rulers.
+
+**The offer.** Hendrik Witbooi was a Kaptein, the chief of a Nama group. In 1892 a German representative offered him “protection”. That would have meant: the German Empire rules over him. Witbooi wrote his reply in his diary, in Dutch (Cape Dutch).
+
+A short excerpt in the original follows, below it our own translation. Experts have not checked it. “Stand under” means: being under another's protection.
 
 > “… want hy staat onder, en al wat onderstaan, is maar een onderdaan, van dien, die hem bescherm […] en deze Afrika is een land van ons rooi hoofden.” Our translation: “… for whoever stands under, is only a subject of the one who protects him […] and this Africa is a land of us red chiefs.”
 >
 > – Hendrik Witbooi, Diary, record of a talk with a German representative, 1892
 
-Witbooi says: whoever stands under the protection of another is only that person's subject. In 1892 he refused. “Red chiefs” is what Witbooi calls the chiefs of the Africans here. The colonial troops fought Witbooi in 1893 and 1894, first under von François, then under Leutwein, until he submitted in 1894. In October 1904 Witbooi wrote to Leutwein that he had stood ten years under German law. Then he himself took up arms. He died in 1905.
+**Witbooi's reasons.** Witbooi says: whoever lets another protect him becomes that person's subject. He wanted to stay free, because Africa belongs to the chiefs of the Africans. He calls them “red chiefs”. That is why he refused in 1892.
+
+**War and submission.** The Germans wanted Witbooi to accept their rule. So the German troops (they were called the “Schutztruppe”, protection force) fought him in 1893 and 1894, first under Captain von François, then under Leutwein. In 1894 Witbooi submitted.
+
+**Ten years later.** In October 1904 Witbooi wrote to Leutwein that he had stood ten years under German law. In that time many people in Africa had died without being guilty. Then he took up arms himself. He died in 1905.
 
 ### The Maji Maji war in German East Africa
 
-In German East Africa, in today's Tanzania, many communities resisted from 1905 to 1907 in the **Maji Maji war**. “Maji” means “water” in Kiswahili. Many believed that blessed water protected them from bullets. This belief united many communities in resistance. The people had to pay taxes and to work on cotton fields ordered by the colonial administration. German troops also waged the war against fields and stores. A famine followed from it. Research estimates the dead at at least 75,000, higher estimates up to 300,000.
+**The situation.** German East Africa lies in today's Tanzania, Rwanda and Burundi. The people there had to pay taxes and grow cotton on fields, because the German administration ordered it.
 
-There are statements of participants in archives and books. We could not check any wording and therefore show none. That is a gap of this page. In 2023 the federal president visited the Maji Maji museum in Songea. The last page is about that.
+**The goals.** Many communities would no longer accept this. They resisted from 1905 to 1907 in the **Maji Maji war**. The Germans wanted to keep their rule and therefore waged war against them.
+
+**The water.** “Maji” means “water” in Kiswahili, a language of East Africa. Many believed that blessed water protected them from bullets. This belief united many communities in resistance.
+
+**The results.** German troops attacked not only fighters but also fields and stores, that is, the food. That is why a famine followed. Research estimates the dead at at least 75,000, higher estimates up to 300,000.
+
+**A gap.** There are statements of participants in archives and books. But we could not check any wording and therefore show none.
+
+**Remembering.** In 2023 the federal president visited the Maji Maji museum in Songea in Tanzania. The next page is about that.
 
 ### Practice
 
@@ -80,11 +96,11 @@ There are statements of participants in archives and books. We could not check a
 - Task: Witbooi refused the offer of German “protection” in 1892. How did he justify it in the excerpt?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Whoever stands under the protection of another is only that person's subject – That is what he says in the excerpt.
+  - ✓ Whoever stands under the protection of another is only that person's subject – That is what Witbooi says in the excerpt.
   - ✗ Whoever lets himself be protected sooner or later loses his cattle to the protector – That is not in the excerpt.
   - ✗ A chief needs the protection of a stronger one in order to stay independent – He does not say that; he means the opposite.
 - Solution: Whoever stands under the protection of another is only that person's subject
-- Explanation: “Protection” meant for Witbooi accepting rule.
+- Explanation: For Witbooi “protection” meant accepting another's rule.
 - Link: [../?via=tutor#witbooi-schutz](../?via=tutor#witbooi-schutz)
 
 ### Exercise maji-ursachen
@@ -92,30 +108,30 @@ There are statements of participants in archives and books. We could not check a
 - Task: Which reasons for the Maji Maji war does the page name? More than one answer can be right.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Taxes demanded by the colonial administration – The taxes hit many families.
-  - ✓ Compulsory work on cotton fields – The administration ordered it.
+  - ✓ Taxes demanded by the German administration – The people had to pay them.
+  - ✓ Forced work on cotton fields – The German administration ordered this work.
   - ✗ The loss of pasture to German settlers – The page does not name this as a reason.
   - ✗ A drought that destroyed several harvests in a row – The page does not name this as a reason.
-- Solution: Taxes demanded by the colonial administration; Compulsory work on cotton fields
-- Explanation: Tax and compulsion hit people's everyday lives. The consequences of the war were hunger and many deaths.
+- Solution: Taxes demanded by the German administration; Forced work on cotton fields
+- Explanation: Taxes and forced work weighed on everyday life. That is why many resisted. The war brought hunger and many deaths.
 - Link: [../?via=tutor#maji-ursachen](../?via=tutor#maji-ursachen)
 
 ### Exercise luecke
 
-- Task: The page shows no wording from a participant in the Maji Maji war. What follows for the picture you form?
+- Task: You want to know what the fighters in the Maji Maji war wanted themselves. Which find helps you most?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The view of the participants is missing, I look for further testimonies from them – Naming a gap is part of working with sources.
-  - ✗ Participants wrote nothing down, so there is no view from them – There are statements, they are only hard to access.
-  - ✗ Reports of the administration reliably give the view of the participants – Reports of the administration show their own view.
-- Solution: The view of the participants is missing, I look for further testimonies from them
-- Explanation: Whoever reads only reports of the rulers sees only one side.
+  - ✓ The account of a former fighter, written down years later, which I compare with others – A participant speaks here. Because time has passed, you compare the words.
+  - ✗ A report of the German administration from the war, written close to the events – It is close to the events but mainly shows how the administration saw the war.
+  - ✗ A speech of today in which a federal president remembers the victims of colonial rule – The speech shows how people remember today. The speaker was not there.
+- Solution: The account of a former fighter, written down years later, which I compare with others
+- Explanation: What people wanted you learn best from them. If you read only reports of the rulers, you learn only their view.
 - Link: [../?via=tutor#luecke](../?via=tutor#luecke)
 
 ### Exercise widerstand-reihenfolge
 
 - Task: Put the events in the right order, the earliest first.
 - Answer format: put the items in the right order (the app shows them shuffled)
-- Solution: 1. Witbooi refuses the offer of German “protection”, 2. The colonial troops fight Witbooi until he submits, 3. The war against the Herero and Nama begins, 4. In the south of East Africa the Maji Maji war begins
+- Solution: 1. Witbooi refuses the offer of German “protection”, 2. German troops fight Witbooi until he submits, 3. The war against the Herero and Nama begins, 4. In the south of East Africa the Maji Maji war begins
 - Explanation: 1892, 1893/94, 1904 (Herero and Nama) and 1905 (Maji Maji).
 - Link: [../?via=tutor#widerstand-reihenfolge](../?via=tutor#widerstand-reihenfolge)

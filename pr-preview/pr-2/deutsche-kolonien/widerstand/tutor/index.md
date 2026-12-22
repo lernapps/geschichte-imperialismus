@@ -41,29 +41,45 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Beschreiben, wie Menschen in den deutschen Kolonien sich wehrten, mit Witboois Worten und dem Maji-Maji-Krieg.
 
-### Ein Nein zum „Schutz“
+### Witbooi sagt Nein zum „Schutz“
 
 **Hinweis:** Diese Seite handelt auch von Krieg. Es gibt keine Bilder von Gewalt.
 
-Nach dieser Seite kannst du an zwei Beispielen beschreiben, wie Menschen in den deutschen Kolonien Widerstand leisteten. Auf der Seite davor ging es um den Krieg gegen Herero und Nama. Hier kommen die Menschen selbst zu Wort.
+Nach dieser Seite kannst du an zwei Beispielen beschreiben, wie Menschen in den deutschen Kolonien Widerstand leisteten, sich also gegen die Herrschaft wehrten. Auf der Seite davor ging es um den Krieg gegen Herero und Nama.
 
-Hendrik Witbooi war Kaptein, ein Oberhaupt der Nama. 1892 bot ihm ein deutscher Vertreter „Schutz“ an. Witbooi schrieb dazu in sein Tagebuch, was er antwortete. Seine Sprache ist Niederländisch (Kapholländisch). Hier steht ein kurzer Auszug im Original, darunter unsere eigene Übersetzung. Sie ist nicht von Fachleuten geprüft:
+Der Zeitstrahl beantwortet die Frage: Wann gab es diese Kämpfe?
 
 Interaktiv: Zeitstrahl der Neuzeit. Hervorgehoben sind die deutschen Kolonien von 1884 bis 1919. Davor: Reichsgründung 1871 und Wettlauf um die Welt ab 1880. Im Abschnitt: 1904 Krieg gegen Herero und Nama, 1905 Maji-Maji-Krieg.
 
-Bild: Schwarz-weißes Foto eines älteren Mannes mit hellem Hut und dunkler Jacke, der im Freien steht und sich auf ein Gewehr stützt. Bildunterschrift: Hendrik Witbooi (um 1830–1905), Kaptein der Witbooi-Nama, der sich lange gegen die deutsche Herrschaft wehrte. Das Foto stammt aus Leutweins Buch von 1908, einem Buch der Kolonialherren.
+Bild: Schwarz-weißes Foto eines älteren Mannes mit hellem Hut und dunkler Jacke, der im Freien steht und sich auf ein Gewehr stützt. Bildunterschrift: Hendrik Witbooi (um 1830–1905), Kaptein (Oberhaupt) der Witbooi-Nama, der sich lange gegen die deutsche Herrschaft wehrte. Das Foto stammt aus Leutweins Buch von 1908, einem Buch der Kolonialherren.
+
+**Das Angebot.** Hendrik Witbooi war Kaptein, das Oberhaupt einer Gruppe der Nama. 1892 bot ihm ein deutscher Vertreter „Schutz“ an. Das sollte heißen: Das Deutsche Reich herrscht über ihn. Witbooi schrieb seine Antwort in sein Tagebuch, auf Niederländisch (Kapholländisch).
+
+Es folgt ein kurzer Auszug im Original, darunter unsere eigene Übersetzung. Fachleute haben sie nicht geprüft. „Darunter stehen“ meint: unter dem Schutz eines anderen stehen.
 
 > „… want hy staat onder, en al wat onderstaan, is maar een onderdaan, van dien, die hem bescherm […] en deze Afrika is een land van ons rooi hoofden.“ Unsere Übersetzung: „… denn wer darunter steht, ist nur ein Untertan dessen, der ihn beschützt […] und dieses Afrika ist ein Land von uns roten Häuptlingen.“
 >
 > – Hendrik Witbooi, Tagebuch, Aufzeichnung eines Gesprächs mit einem deutschen Vertreter, 1892
 
-Witbooi sagt: Wer unter dem Schutz eines anderen steht, ist nur dessen Untertan. Er lehnte 1892 ab. „Rote Häuptlinge“ nennt Witbooi hier die Häuptlinge der Afrikaner. Die Schutztruppe bekämpfte Witbooi 1893 und 1894, zuerst unter von François, dann unter Leutwein, bis er sich 1894 unterwarf. Im Oktober 1904 schrieb Witbooi Leutwein, er habe zehn Jahre unter deutschem Gesetz gestanden. Dann griff er selbst zu den Waffen. Er starb 1905.
+**Witboois Gründe.** Witbooi sagt: Wer sich von einem anderen schützen lässt, wird dessen Untertan. Er wollte frei bleiben, denn Afrika gehöre den Oberhäuptern der Afrikaner. Er nennt sie „rote Häuptlinge“. Deshalb lehnte er 1892 ab.
+
+**Krieg und Unterwerfung.** Die Deutschen wollten, dass Witbooi ihre Herrschaft anerkennt. Deshalb bekämpften ihn die deutschen Truppen (sie hießen „Schutztruppe“) 1893 und 1894, zuerst unter Hauptmann von François, dann unter Leutwein. 1894 unterwarf sich Witbooi.
+
+**Zehn Jahre später.** Im Oktober 1904 schrieb Witbooi an Leutwein, er habe zehn Jahre unter deutschem Gesetz gestanden. In dieser Zeit seien viele Menschen in Afrika ohne Schuld umgekommen. Dann griff er selbst zu den Waffen. Er starb 1905.
 
 ### Der Maji-Maji-Krieg in Deutsch-Ostafrika
 
-In Deutsch-Ostafrika, im heutigen Tansania, wehrten sich von 1905 bis 1907 viele Gemeinschaften im **Maji-Maji-Krieg**. „Maji“ heißt in Kiswahili „Wasser“. Viele glaubten, geweihtes Wasser schütze sie vor Kugeln. Dieser Glaube verband viele Gemeinschaften im Widerstand. Die Menschen mussten Steuern zahlen und auf Feldern für Baumwolle arbeiten, die die Kolonialverwaltung anordnete. Deutsche Truppen führten den Krieg auch gegen Felder und Vorräte. Daraus folgte eine Hungersnot. Die Forschung schätzt die Toten auf mindestens 75.000, nach höheren Schätzungen bis zu 300.000.
+**Lage.** Deutsch-Ostafrika liegt im heutigen Tansania, Ruanda und Burundi. Die Menschen dort mussten Steuern zahlen und auf Feldern Baumwolle anbauen, weil die deutsche Verwaltung es befahl.
 
-Von Beteiligten gibt es Aussagen in Archiven und Büchern. Wir konnten keinen Wortlaut prüfen und zeigen darum keinen. Das ist eine Lücke dieser Seite. Im Jahr 2023 besuchte der Bundespräsident das Maji-Maji-Museum in Songea. Davon handelt die letzte Seite.
+**Ziele.** Viele Gemeinschaften wollten das nicht länger hinnehmen. Sie wehrten sich von 1905 bis 1907 im **Maji-Maji-Krieg**. Die Deutschen wollten ihre Herrschaft behalten und führten deshalb Krieg gegen sie.
+
+**Das Wasser.** „Maji“ heißt in Kiswahili, einer Sprache Ostafrikas, „Wasser“. Viele glaubten, geweihtes Wasser schütze sie vor Kugeln. Dieser Glaube verband viele Gemeinschaften im Widerstand.
+
+**Die Folgen.** Deutsche Truppen griffen nicht nur Kämpfer an, sondern auch Felder und Vorräte, also die Nahrung. Deshalb kam es zu einer Hungersnot. Die Forschung schätzt die Toten auf mindestens 75.000, nach höheren Schätzungen bis zu 300.000.
+
+**Eine Lücke.** Von Beteiligten gibt es Aussagen in Archiven und Büchern. Wir konnten aber keinen Wortlaut prüfen und zeigen deshalb keinen.
+
+**Erinnern.** 2023 besuchte der Bundespräsident das Maji-Maji-Museum in Songea in Tansania. Davon handelt die nächste Seite.
 
 ### Übung
 
@@ -80,11 +96,11 @@ Von Beteiligten gibt es Aussagen in Archiven und Büchern. Wir konnten keinen Wo
 - Aufgabe: Witbooi lehnte 1892 das Angebot deutschen „Schutzes“ ab. Wie begründete er es in dem Auszug?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Wer unter dem Schutz eines anderen steht, ist nur dessen Untertan – So sagt er es im Auszug.
+  - ✓ Wer unter dem Schutz eines anderen steht, ist nur dessen Untertan – So sagt Witbooi es im Auszug.
   - ✗ Wer sich schützen lässt, verliert früher oder später sein Vieh an den Beschützer – Das steht nicht im Auszug.
-  - ✗ Ein Häuptling braucht den Schutz eines Stärkeren, um selbstständig zu bleiben – Das sagt er nicht, er meint das Gegenteil.
+  - ✗ Ein Oberhaupt braucht den Schutz eines Stärkeren, um selbstständig zu bleiben – Das sagt er nicht, er meint das Gegenteil.
 - Lösung: Wer unter dem Schutz eines anderen steht, ist nur dessen Untertan
-- Erklärung: „Schutz“ bedeutete für Witbooi, Herrschaft anzuerkennen.
+- Erklärung: Für Witbooi hieß „Schutz“: die Herrschaft eines anderen anerkennen.
 - Link: [../?via=tutor#witbooi-schutz](../?via=tutor#witbooi-schutz)
 
 ### Aufgabe maji-ursachen
@@ -92,30 +108,30 @@ Von Beteiligten gibt es Aussagen in Archiven und Büchern. Wir konnten keinen Wo
 - Aufgabe: Welche Gründe für den Maji-Maji-Krieg nennt die Seite? Es können mehrere Antworten richtig sein.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Steuern, die die Kolonialverwaltung verlangte – Die Steuern trafen viele Familien.
-  - ✓ Pflichtarbeit auf Feldern für Baumwolle – Die Verwaltung ordnete sie an.
+  - ✓ Steuern, die die deutsche Verwaltung verlangte – Die Menschen mussten sie zahlen.
+  - ✓ Befohlene Arbeit auf Feldern für Baumwolle – Die deutsche Verwaltung befahl diese Arbeit.
   - ✗ Der Verlust von Weideland an deutsche Siedler – Das nennt die Seite nicht als Grund.
   - ✗ Eine Dürre, die mehrere Ernten hintereinander vernichtete – Das nennt die Seite nicht als Grund.
-- Lösung: Steuern, die die Kolonialverwaltung verlangte; Pflichtarbeit auf Feldern für Baumwolle
-- Erklärung: Steuer und Zwang trafen den Alltag der Menschen. Die Folgen des Krieges waren Hunger und viele Tote.
+- Lösung: Steuern, die die deutsche Verwaltung verlangte; Befohlene Arbeit auf Feldern für Baumwolle
+- Erklärung: Steuern und befohlene Arbeit belasteten den Alltag. Deshalb wehrten sich viele. Der Krieg brachte Hunger und viele Tote.
 - Link: [../?via=tutor#maji-ursachen](../?via=tutor#maji-ursachen)
 
 ### Aufgabe luecke
 
-- Aufgabe: Die Seite zeigt keinen Wortlaut eines Beteiligten am Maji-Maji-Krieg. Was folgt daraus für das Bild, das du dir machst?
+- Aufgabe: Du willst wissen, was die Kämpfer im Maji-Maji-Krieg selbst wollten. Welcher Fund hilft dir dabei am meisten?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Sicht der Beteiligten fehlt, ich suche weitere Zeugnisse von ihnen – Eine Lücke zu nennen gehört zur Quellenarbeit.
-  - ✗ Beteiligte haben nichts aufgeschrieben, darum gibt es keine Sicht von ihnen – Es gibt Aussagen, sie sind nur schwer zugänglich.
-  - ✗ Berichte der Verwaltung geben die Sicht der Beteiligten zuverlässig wieder – Berichte der Verwaltung zeigen deren eigene Sicht.
-- Lösung: Die Sicht der Beteiligten fehlt, ich suche weitere Zeugnisse von ihnen
-- Erklärung: Wer nur Berichte der Herrschenden liest, sieht nur eine Seite.
+  - ✓ Die Erzählung eines früheren Kämpfers, Jahre später aufgeschrieben, die ich mit anderen vergleiche – Hier spricht ein Beteiligter selbst. Weil Zeit vergangen ist, vergleichst du seine Worte.
+  - ✗ Ein Bericht der deutschen Verwaltung aus dem Krieg, der nah am Geschehen geschrieben wurde – Er ist nah am Geschehen, zeigt aber vor allem, wie die Verwaltung den Krieg sah.
+  - ✗ Eine Rede von heute, in der ein Bundespräsident der Opfer der Kolonialherrschaft gedenkt – Die Rede zeigt, wie man heute erinnert. Der Redner war nicht dabei.
+- Lösung: Die Erzählung eines früheren Kämpfers, Jahre später aufgeschrieben, die ich mit anderen vergleiche
+- Erklärung: Was Menschen wollten, erfährst du am besten von ihnen selbst. Liest du nur Berichte der Herrschenden, erfährst du nur deren Sicht.
 - Link: [../?via=tutor#luecke](../?via=tutor#luecke)
 
 ### Aufgabe widerstand-reihenfolge
 
 - Aufgabe: Bringe die Ereignisse in die richtige Reihenfolge, das früheste zuerst.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Witbooi lehnt das Angebot deutschen „Schutzes“ ab, 2. Die Schutztruppe kämpft gegen Witbooi, bis dieser sich unterwirft, 3. Der Krieg gegen Herero und Nama beginnt, 4. Im Süden Ostafrikas beginnt der Maji-Maji-Krieg
+- Lösung: 1. Witbooi lehnt das Angebot deutschen „Schutzes“ ab, 2. Deutsche Truppen kämpfen gegen Witbooi, bis er sich unterwirft, 3. Der Krieg gegen Herero und Nama beginnt, 4. Im Süden Ostafrikas beginnt der Maji-Maji-Krieg
 - Erklärung: 1892, 1893/94, 1904 (Herero und Nama) und 1905 (Maji-Maji).
 - Link: [../?via=tutor#widerstand-reihenfolge](../?via=tutor#widerstand-reihenfolge)

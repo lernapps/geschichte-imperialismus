@@ -20,11 +20,11 @@ Parents and teachers see here what the tutor gets. [To the page](../)
 
 ## Where the child is
 
-- The child's first message names this page and, for each exercise, the number of the task the child has in front of it, e.g. `?uebung=belege`. Look the numbers up below with the exercises. If the child comes with “Help”, `uebung=` names the exercise and `abschnitt=` its section.
+- The child's first message names this page and, for each exercise, the number of the task the child has in front of it, e.g. `?uebung=kritik-erklaerung`. Look the numbers up below with the exercises. If the child comes with “Help”, `uebung=` names the exercise and `abschnitt=` its section.
 - If the message says “The app says: …”, the app showed that for the child's input. Build on it without repeating it.
 - A line like “…, no. 16: right on try 2.” comes from “Back” in the app: the exercise, the number and how far the child got with it.
 - “I practised on …:” comes from “Back to the tutor”: this page with the numbers, then for each task practised how it went, a wrong one with the input and the app's message. Start with the wrong ones, one after the other.
-- Every task has a link: the address of the page, that is of this tutor page without `tutor/` and without `?…`, with the number and `via=tutor`, e.g. `…/deutsche-kolonien/erinnerung/?via=tutor#belege`. Always send it as a full address, with the scheme and host of this tutor page (e.g. `https://`). For a further task take another number of the exercise and say its text. Add: “Solve it in the app, then press ‘Back’. Paste the line here.”
+- Every task has a link: the address of the page, that is of this tutor page without `tutor/` and without `?…`, with the number and `via=tutor`, e.g. `…/deutsche-kolonien/erinnerung/?via=tutor#kritik-erklaerung`. Always send it as a full address, with the scheme and host of this tutor page (e.g. `https://`). For a further task take another number of the exercise and say its text. Add: “Solve it in the app, then press ‘Back’. Paste the line here.”
 
 ## Special requirements
 
@@ -43,11 +43,13 @@ Describe how German colonial times are remembered today, and answer the key ques
 
 ### Traces and words of today
 
-After this page you can describe how German colonial times are remembered today, and answer the key question of the chapter. On the pages before you got to know colonies, war and resistance.
+After this page you can describe how German colonial times are remembered today, and answer the key question of the chapter. On the pages before you got to know the colonies, war and resistance.
 
-**Remembrance:** In 2023 the federal president visited the Maji Maji museum in Songea in Tanzania. He said there:
+The timeline answers the question: how long ago were German colonial times?
 
 Interactive: Timeline of modern times. Highlighted are the German colonies from 1884 to 1919. Before: the German Empire in 1871 and the race for the world from 1880. Inside: 1904 war against the Herero and Nama, 1905 Maji Maji war.
+
+**Asking for forgiveness.** The federal president is Germany's head of state. In 2023 he spoke in the Maji Maji museum in Songea in Tanzania, and in 2024 in Windhoek, the capital of Namibia, at the funeral of President Geingob. Both times it was about responsibility for colonial times:
 
 > I bow to the victims of German colonial rule. And as German federal president I would like to ask for forgiveness for what Germans did here to your ancestors.
 >
@@ -59,54 +61,94 @@ Interactive: Timeline of modern times. Highlighted are the German colonies from 
 
 ### What is disputed
 
-**The Joint Declaration:** In 2021 the federal government and the government of Namibia negotiated a declaration. Germany recognises the genocide and wants to support projects in Namibia. In 2021 it was only initialled, not signed, and it is not ratified. We could not check the current state. Representatives of the Herero and Nama criticise that they were not sufficiently involved in the negotiations. We could not check the wording and therefore do not quote it.
+**The Joint Declaration.** In order to reconcile, the governments of Germany and Namibia negotiated about colonial times. In 2021 the negotiators agreed on a declaration. In it Germany recognises the genocide and wants to support projects in Namibia.
 
-**Traces in your town:** Streets, monuments and museums recall colonial times. People argue about whether streets should bear the names of colonial rulers and whether museums must give back things taken in colonies. The Benin Bronzes in the chapter before showed this. In 2019 the state of Baden-Württemberg gave the Bible and the whip of Hendrik Witbooi back to Namibia. **Your task:** look in your town for such a trace and ask who is honoured there and who is missing.
+**Its status.** In 2021 the declaration was only initialled, that is, marked with the negotiators' initials, but not signed. It is not ratified, that is, finally approved. We could not check the current state or the wording.
+
+**The criticism.** Representatives of the Herero and Nama criticise that the governments did not involve them enough. They want a say, because it is about their ancestors.
+
+**Traces in your town.** Streets, monuments and museums recall colonial times. People argue about such traces: should streets bear the names of colonial rulers? Must museums give back things taken from colonies? Some things are already back: in 2019 the state of Baden-Württemberg gave Hendrik Witbooi's Bible and whip back to Namibia. The Benin Bronzes from the chapter before belong to this dispute too. But they do not come from a German colony: British soldiers took them in 1897.
+
+**Your task:** look for such a trace in your town. Who is honoured there, and who is missing?
+
+- Exercise `kritik-erklaerung` (below)
 
 ### My judgement on the key question
 
 **Key question: What did German colonial rule mean for the people there, and how do we deal with it today?**
 
-Note down an answer of two sentences for yourself. Name two pieces of evidence from the chapter and say from whose view they come. A **fact** can be backed with sources. A **value judgement** says whether something was just or unjust, and relies on evidence.
+Note down an answer of two sentences for yourself. Name two pieces of evidence from the chapter and say from whose view they come.
+
+Tell these apart: a **fact** can be backed with sources. A **value judgement** says whether something was just or unjust. A value judgement needs evidence too.
 
 ### Practice
 
 - Exercise `belege` (below)
 
-- Exercise `kritik-erklaerung` (below)
-
 - Exercise `aussage-art` (below)
 
-### Exercise belege
+- Exercise `widerstand-gruende` (below)
 
-- Task: Which evidence from the chapter supports this answer: colonial rule meant violence and loss for many people? More than one answer can be right.
-- Answer format: choose all right answers
-- Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Maharero names violence and usury by traders as the cause of the war – A person affected describes the everyday life of rule.
-  - ✓ Trotha ordered the people of the Herero to be driven out of the land or shot – A perpetrator source itself proves the violence.
-  - ✓ Kariko reports that no peace was offered to him after the Waterberg – A Herero describes his experience; the source needs comparing.
-  - ✗ The empire leased Kiautschou in China in 1898 – That is true, but it says nothing about violence against people.
-  - ✗ The empire lost all its colonies in 1919 – That is true, but it proves neither violence nor loss for the people on the spot.
-- Solution: Maharero names violence and usury by traders as the cause of the war; Trotha ordered the people of the Herero to be driven out of the land or shot; Kariko reports that no peace was offered to him after the Waterberg
-- Explanation: Good evidence shows voices of those affected and sources of the perpetrators.
-- Link: [../?via=tutor#belege](../?via=tutor#belege)
+- Exercise `anders-handeln` (below)
 
 ### Exercise kritik-erklaerung
 
 - Task: Why is the Joint Declaration of 2021 criticised by representatives of the Herero and Nama?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ They see themselves as not sufficiently involved in the negotiations – The two governments negotiated.
+  - ✓ They see themselves as not sufficiently involved in the negotiations – The governments of Germany and Namibia negotiated.
   - ✗ They reject any apology by Germany on principle – That is not on the page.
   - ✗ They demand that only Namibia sign the declaration – That is not on the page.
 - Solution: They see themselves as not sufficiently involved in the negotiations
-- Explanation: It is about who takes part in the decision, a question already asked in Berlin in 1884.
+- Explanation: It is about who takes part in the decision. Already when the empire took over, it did not ask the people there.
 - Link: [../?via=tutor#kritik-erklaerung](../?via=tutor#kritik-erklaerung)
+
+### Exercise belege
+
+- Task: Which evidence from the chapter supports this answer: colonial rule meant violence and loss for many people? More than one answer can be right.
+- Answer format: choose all right answers
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✓ Maharero names killings of Herero by white people as a cause of the war – A person affected describes how people met violence under the rule.
+  - ✓ Trotha ordered the people of the Herero to be driven out of the land or shot – An order by a perpetrator proves the violence.
+  - ✓ Kariko reports that no peace was offered to him after the Waterberg – A Herero describes what he went through. Compare the source with others.
+  - ✗ The empire leased Kiautschou in China in 1898 – That is true, but it says nothing about violence against people.
+  - ✗ The empire lost all its colonies in 1919 – That is true, but it proves neither violence nor loss for the people on the spot.
+- Solution: Maharero names killings of Herero by white people as a cause of the war; Trotha ordered the people of the Herero to be driven out of the land or shot; Kariko reports that no peace was offered to him after the Waterberg
+- Explanation: Good evidence comes from those affected and from sources of the perpetrators, and it fits the answer you support.
+- Link: [../?via=tutor#belege](../?via=tutor#belege)
 
 ### Exercise aussage-art
 
-- Task: Match each statement to what it is.
-- Answer format: match each item on the left with one on the right
-- Solution: The empire leased Kiautschou in China in 1898. – Fact; Colonial rule was unjust because the people were not allowed to take part in the decision. – Value judgement; Trotha's proclamation was aimed at a whole people, so it counts as evidence of genocide. – Reasoning with evidence
-- Explanation: A judgement needs evidence. A fact can be checked in sources.
+- Task: Which statements are value judgements and not facts? More than one answer can be right.
+- Answer format: choose all right answers
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✓ German rule over the colonies was unjust. – “Unjust” rates the rule.
+  - ✗ Trotha's proclamation was aimed at a whole people. – You can check this in the wording of the proclamation.
+  - ✓ The governments should have involved the Herero and Nama more. – “Should have” says what would have been right.
+  - ✗ Representatives of the Herero and Nama criticise the declaration. – That they criticise can be checked, even though the criticism itself rates.
+- Solution: German rule over the colonies was unjust.; The governments should have involved the Herero and Nama more.
+- Explanation: A fact can be checked in sources. A value judgement rates something and needs evidence.
 - Link: [../?via=tutor#aussage-art](../?via=tutor#aussage-art)
+
+### Exercise widerstand-gruende
+
+- Task: Describe in your own words what the situation of the people in German South West Africa and German East Africa was like, and what led them to resist German rule.
+- Answer format: type it in their own words, or write it on paper and take a photo of the sheet
+- A good answer has (P1, P2 … as the app names them):
+  - P1 (content) Situation and reasons in South West Africa: lost land and cattle, usury and killings; Witbooi did not want to be a subject. Source: [/deutsche-kolonien/herero-nama/#stimmen](../../../deutsche-kolonien/herero-nama/#stimmen)
+  - P2 (content) Situation and reasons in East Africa: taxes and forced work on cotton fields. Source: [/deutsche-kolonien/widerstand/#maji](../../../deutsche-kolonien/widerstand/#maji)
+  - P3 (form) Join the reasons with “because” or “so”.
+- Model answer: In South West Africa the Herero and Nama lost land and cattle under German rule. Traders demanded far too high interest, and white people killed Herero. So the Herero took up arms in 1904. Witbooi had already refused “protection” in 1892, because he did not want to be a subject. In East Africa the people had to pay taxes and grow cotton on command. So many communities resisted.
+- How to help: the app shows the points only after the answer; the child ticks which ones the answer has, and “missing P2, P4” names the others. If you lack the answer, ask the child to paste it or to attach the photo of the sheet. Check point by point, the ticked ones too, and say first what went well. For a missing point, ask a question that leads to it and name its source. Do not give away the model answer before the child has tried again. For a point of form, show with one of the child's sentences how it gets better.
+- Link: [../?via=tutor#widerstand-gruende](../?via=tutor#widerstand-gruende)
+
+### Exercise anders-handeln
+
+- Task: Many people in the German colonies took up arms to defend themselves. What would have had to change from outside for the people to act differently? “From outside” means here: in what the Germans did, that is, the government, the troops and the traders.
+- Answer format: type it in their own words, or write it on paper and take a photo of the sheet
+- A good answer has (P1, P2 … as the app names them):
+  - P1 (content) The Germans had to change: no taking of land and cattle, no usury, no violence. Source: [/deutsche-kolonien/herero-nama/#stimmen](../../../deutsche-kolonien/herero-nama/#stimmen)
+  - P2 (content) No force and no imposed rule: the people would have had to decide for themselves. Source: [/deutsche-kolonien/widerstand/#einstieg](../../../deutsche-kolonien/widerstand/#einstieg)
+- Model answer: The reasons for resistance came from the colonial power and the traders. So they would have had to change: leave people their land and cattle, demand no usurious interest, punish violence instead of using it, force no taxes and no work. And they would have had to respect a no like Witbooi's. This answer explains the resistance, not the genocide. Nothing excuses the genocide: those who ordered it and carried it out are responsible.
+- How to help: the app shows the points only after the answer; the child ticks which ones the answer has, and “missing P2, P4” names the others. If you lack the answer, ask the child to paste it or to attach the photo of the sheet. Check point by point, the ticked ones too, and say first what went well. For a missing point, ask a question that leads to it and name its source. Do not give away the model answer before the child has tried again. For a point of form, show with one of the child's sentences how it gets better.
+- Link: [../?via=tutor#anders-handeln](../?via=tutor#anders-handeln)
