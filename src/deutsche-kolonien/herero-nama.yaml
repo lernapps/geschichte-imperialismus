@@ -23,9 +23,11 @@ blocks:
 
             Nach dieser Seite kannst du beschreiben, was die Herero und Nama erlebten, und eine Quelle der Täter einordnen.
 
-            **Lage vor dem Krieg:** Die **Herero** und die **Nama** lebten mit anderen im Südwesten Afrikas, im heutigen Namibia. Unter deutscher Herrschaft verloren sie Land und Vieh. 1904 begann der Krieg.
+            **Lage vor dem Krieg:** Die **Herero** und die **Nama** lebten mit anderen im Südwesten Afrikas, im heutigen Namibia. Unter deutscher Herrschaft verloren sie Land und Vieh. Händler nahmen Herero für Schulden mit Gewalt Rinder weg, und Weiße töteten Herero. Deshalb griffen die Herero 1904 zu den Waffen, im Oktober auch Hendrik Witbooi mit seinen Nama.
 
-            **Krieg und Völkermord:** Deutsche Truppen führten bis 1908 Krieg gegen Herero und Nama und verübten dabei einen **Völkermord**. Im August 1904 besiegten sie die Herero am Berg Waterberg und drängten sie in die Wüste. Dort verdursteten viele. Später starben viele Überlebende in Lagern. Die Bundesregierung erkennt den Völkermord seit 2021 an.
+            **Krieg und Völkermord:** Deutsche Truppen führten bis 1908 Krieg gegen Herero und Nama und verübten dabei einen **Völkermord**. Im August 1904 besiegten sie die Herero am Berg Waterberg und drängten sie in die Wüste. Dort verdursteten viele. Später starben viele Überlebende in Lagern, in denen man sie gefangen hielt.
+
+            **Anerkennung:** Die Bundesregierung erkennt den Völkermord seit 2021 an.
 
             Der Zeitstrahl beantwortet die Frage: Wann war dieser Krieg?
           en: |
@@ -33,9 +35,11 @@ blocks:
 
             After this page you can describe what the Herero and Nama went through, and judge a source from the perpetrators.
 
-            **Before the war:** the **Herero** and the **Nama** lived, with others, in the southwest of Africa, in today's Namibia. Under German rule they lost land and cattle. In 1904 the war began.
+            **Before the war:** the **Herero** and the **Nama** lived, with others, in the southwest of Africa, in today's Namibia. Under German rule they lost land and cattle. Traders took cattle from Herero by force for debts, and white people killed Herero. So the Herero took up arms in 1904, and in October Hendrik Witbooi and his Nama did too.
 
-            **War and genocide:** German troops waged war against the Herero and Nama until 1908 and committed a **genocide** in doing so. In August 1904 they defeated the Herero at the Waterberg mountain and drove them into the desert. There many died of thirst. Later many survivors died in camps. The German government has recognised the genocide since 2021.
+            **War and genocide:** German troops waged war against the Herero and Nama until 1908 and committed a **genocide** in doing so. In August 1904 they defeated the Herero at the Waterberg mountain and drove them into the desert. There many died of thirst. Later many survivors died in camps where they were held prisoner.
+
+            **Recognition:** the German government has recognised the genocide since 2021.
 
             The timeline answers the question: when was this war?
       - type: vue-component
@@ -101,9 +105,9 @@ blocks:
       - type: text
         text:
           de: |
-            **Ein zweiter Herero über die Gründe.** Drei Jahre später erzählte ein anderer Herero einem Missionar, was zum Krieg geführt hatte.
+            **Ein zweiter Herero über die Gründe.** Drei Jahre später erzählte ein anderer Herero einem Missionar, was zum Krieg geführt hatte. Sein Name ist nicht überliefert; wir nennen ihn den Herero-Zeugen. „Stuurmann“ sind bei ihm Kaufleute, „sh“ heißt Schilling (eine Münze), „nach Jahresfrist“ heißt nach einem Jahr.
           en: |
-            **A second Herero on the reasons.** Three years later another Herero told a missionary what had led to the war.
+            **A second Herero on the reasons.** Three years later another Herero told a missionary what had led to the war. His name is not recorded; we call him the Herero witness. “Stuurmann” means merchants, “sh” means shilling (a coin).
       - type: quote
         text:
           de: "Der Krieg ist von ganz kleinen Dingen gekommen, und hätte nicht [zu] kommen brauchen. Einmal waren es die „Stuurmann“ [Kaufleute] mit ihrem schrecklichen Wucher und eigenmächtigem, gewaltsamen Eintreiben. Für 1 sh Schuld wollten sie nach Jahresfrist 5 sh […]"
@@ -182,9 +186,9 @@ blocks:
       - type: text
         text:
           de: |
-            **Warum die Herero kämpften.** Maharero bat auch den Nama-Kaptein (das Oberhaupt) Hendrik Witbooi um Beistand. Er schrieb ihm:
+            **Warum die Herero kämpften.** Maharero bat auch Hendrik Witbooi, den Kaptein (das Oberhaupt) einer Gruppe der Nama, um Beistand. Er schrieb ihm:
           en: |
-            **Why the Herero fought.** Maharero also asked Hendrik Witbooi, a Nama Kaptein (chief), for support. He wrote to him:
+            **Why the Herero fought.** Maharero also asked Hendrik Witbooi, the Kaptein (chief) of a Nama group, for support. He wrote to him:
       - type: quote
         text:
           de: "Laß uns lieber zusammen sterben und nicht sterben durch Mißhandlung, Gefängnis oder auf allerlei andere Weise."
@@ -209,8 +213,8 @@ blocks:
           de: "Schwarz-weißes Foto von drei stehenden Männern in Hüten vor einem Wagenrad und einem kahlen Baum; der mittlere trägt eine Uniform."
           en: "Black-and-white photo of three standing men in hats in front of a wagon wheel and a bare tree; the man in the middle wears a uniform."
         caption:
-          de: "1896: Hendrik Witbooi (links), Gouverneur Leutwein (Mitte) und Samuel Maharero (rechts). Damals kämpften Witbooi und Maharero noch auf der Seite der Deutschen gegen andere Gruppen. Trotzdem führten beide acht Jahre später Krieg gegen die deutsche Herrschaft. Das Foto stammt aus Leutweins Buch von 1908, einem Buch der Kolonialherren."
-          en: "1896: Hendrik Witbooi (left), Governor Leutwein (centre) and Samuel Maharero (right). At that time Witbooi and Maharero still fought on the side of the Germans against other groups. Yet eight years later both waged war against German rule. The photo comes from Leutwein's book of 1908, a book of the colonial rulers."
+          de: "1896: Hendrik Witbooi (links), Gouverneur Leutwein (Mitte) und Samuel Maharero (rechts). Damals kämpften Witbooi und Maharero noch auf der Seite der Deutschen gegen andere Gruppen. Acht Jahre später kämpften beide gegen die deutsche Herrschaft. Warum, liest du auf dieser Seite und auf der Seite über den Widerstand. Das Foto stammt aus Leutweins Buch von 1908, einem Buch der Kolonialherren."
+          en: "1896: Hendrik Witbooi (left), Governor Leutwein (centre) and Samuel Maharero (right). At that time Witbooi and Maharero still fought on the side of the Germans against other groups. Eight years later both fought against German rule. Why, you can read on this page and on the page about resistance. The photo comes from Leutwein's book of 1908, a book of the colonial rulers."
         source:
           {
             de: "Theodor Leutwein, Elf Jahre Gouverneur in Deutsch-Südwestafrika, 1908, S. 113 (archive.org)",
@@ -232,14 +236,14 @@ blocks:
           author: Daniel Kariko
           work:
             {
-              de: "Aussage eines Unterhäuptlings der Herero in einem britischen Regierungsbericht (Blue Book)",
-              en: "Statement of an under-chief of the Herero in a British government report (Blue Book)",
+              de: "Aussage eines Unter-Oberhaupts der Herero im „Blue Book“ (Blaubuch), einem britischen Regierungsbericht",
+              en: "Statement of an under-chief of the Herero in the “Blue Book”, a British government report",
             }
           year: 1918
         source:
           {
-            de: "Report on the Natives of South-West Africa and Their Treatment by Germany, London 1918, S. 63 f., archive.org; Auszug; deutsch eigene Übersetzung; die Textfassung ist nicht am Faksimile geprüft",
-            en: "Report on the Natives of South-West Africa and Their Treatment by Germany, London 1918, p. 63 f., archive.org; excerpt; the text was not checked against the facsimile",
+            de: "Report on the Natives of South-West Africa and Their Treatment by Germany, London 1918, S. 63 f., archive.org; Auszug; deutsch eigene Übersetzung; die Textfassung ist nicht am Faksimile (dem Abbild der Originalseite) geprüft",
+            en: "Report on the Natives of South-West Africa and Their Treatment by Germany, London 1918, p. 63 f., archive.org; excerpt; the text was not checked against the facsimile (the image of the original page)",
           }
         licence: gemeinfrei
       - type: text
@@ -262,8 +266,8 @@ blocks:
               }
           - - { de: "Für wen, warum?", en: "For whom, why?" }
             - {
-                de: "Die britische Regierung. Sie führte im Ersten Weltkrieg gegen Deutschland Krieg und verfolgte mit dem Bericht eigene Ziele.",
-                en: "The British government. It was at war with Germany in the First World War and had its own aims with the report.",
+                de: "Die britische Regierung. Sie führte im Ersten Weltkrieg gegen Deutschland Krieg und verfolgte mit dem Bericht auch politische Absichten. Welche genau, klärt diese Seite nicht.",
+                en: "The British government. It was at war with Germany in the First World War and also had political intentions with the report. Which exactly, this page does not settle.",
               }
   # reading-text
   - type: section
@@ -301,17 +305,17 @@ blocks:
       - type: text
         text:
           de: |
-            **Einordnung des Aufrufs.** „Weiber“ war ein abwertendes Wort für Frauen. Der Aufruf war ein Befehl, kein Gesetz. Trotha richtete ihn gegen ein ganzes Volk, auch gegen Frauen und Kinder.
+            **Einordnung des Aufrufs.** „Weiber“ war ein abwertendes Wort für Frauen. Mit dem Aufruf befahl ein General, auf Menschen zu schießen. Er richtete sich gegen ein ganzes Volk, auch gegen Frauen und Kinder.
 
             **Die Toten.** Die Forschung schätzt: Von etwa 60.000 bis 80.000 Herero lebten 1911 nur noch rund 15.000. Von etwa 20.000 Nama starb bis zu die Hälfte.
 
-            **Das Ziel der Regierung.** Reichskanzler Bülow sagte 1906 im Reichstag, es gehe um „die Frage, ob wir unsere Kolonie behaupten wollen oder nicht“. Die Regierung wollte also ihre Herrschaft behalten. Das erklärt ihr Ziel, rechtfertigt aber keine Gewalt.
+            **Das Ziel der Regierung.** Reichskanzler Bülow, der Chef der Regierung, sagte 1906 im Reichstag, dem deutschen Parlament, es gehe um „die Frage, ob wir unsere Kolonie behaupten wollen oder nicht“. „Behaupten“ heißt hier: die Herrschaft gegen die Herero und Nama behalten. Als Menschen kommen sie in der Rede nicht vor. Das Ziel der Regierung rechtfertigt keine Gewalt.
           en: |
-            **Judging the proclamation.** “Weiber” was a demeaning word for women. The proclamation was an order, not a law. Trotha aimed it at a whole people, also at women and children.
+            **Judging the proclamation.** “Weiber” was a demeaning word for women. With the proclamation a general ordered that people be shot at. He aimed it at a whole people, also at women and children.
 
             **The dead.** Research estimates: of about 60,000 to 80,000 Herero only about 15,000 were still alive in 1911. Of about 20,000 Nama, up to half died.
 
-            **The government's goal.** Chancellor Bülow said in the Reichstag in 1906 that it was about “the question whether we want to hold our colony or not”. So the government wanted to keep its rule. This explains its goal but does not justify any violence.
+            **The government's goal.** Chancellor Bülow, the head of the government, said in the Reichstag, the German parliament, in 1906 that it was about “the question whether we want to hold our colony or not”. “Hold” means here: keeping the rule against the Herero and Nama. They do not appear as people in the speech. The government's goal does not justify any violence.
   - type: section
     id: uebung
     title: { de: Übung, en: Practice }
@@ -319,41 +323,41 @@ blocks:
       - type: single-choice
         id: trotha
         text:
-          de: "Wen betraf Trothas Aufruf vom Oktober 1904, und warum gilt er als Beleg für einen Völkermord?"
-          en: "Whom did Trotha's proclamation of October 1904 concern, and why is it regarded as evidence of a genocide?"
+          de: "Alle drei Aussagen über Trothas Aufruf vom Oktober 1904 treffen zu. Welche davon macht ihn zum Beleg für einen Völkermord?"
+          en: "All three statements about Trotha's proclamation of October 1904 are true. Which of them makes it evidence of a genocide?"
         options:
           - text:
               {
-                de: "Ein ganzes Volk einschließlich Frauen und Kinder, die vertrieben oder beschossen werden sollten",
-                en: "A whole people including women and children, who were to be driven out or shot at",
+                de: "Er droht allen Herero mit Vertreibung oder Tod, auch den Frauen und Kindern",
+                en: "It threatens all Herero with expulsion or death, women and children too",
               }
             correct: true
             info:
               {
-                de: "Trotha zielte auf die ganze Gruppe, nicht nur auf Kämpfer.",
-                en: "Trotha aimed at the whole group, not only at fighters.",
+                de: "Ein Völkermord richtet sich gegen ein ganzes Volk oder große Teile davon.",
+                en: "A genocide is aimed at a whole people or large parts of it.",
               }
           - text:
               {
-                de: "Nur die Anführer des Aufstands, die für ihre Taten erschossen werden sollten",
-                en: "Only the leaders of the uprising, who were to be shot for their deeds",
+                de: "Er ist der Befehl eines Generals, der die deutschen Truppen in einem Krieg führt",
+                en: "It is the order of a general who leads the German troops in a war",
               }
             correct: false
             info:
               {
-                de: "Der Aufruf nennt jeden Herero, nicht nur Anführer.",
-                en: "The proclamation names every Herero, not only leaders.",
+                de: "Auch im Krieg gibt es viele Befehle. Entscheidend ist, gegen wen sich ein Befehl richtet.",
+                en: "There are many orders in war. What matters is whom an order is aimed at.",
               }
           - text:
               {
-                de: "Nur bewaffnete Kämpfer, die das Land nach einer Niederlage verlassen mussten",
-                en: "Only armed fighters, who had to leave the land after a defeat",
+                de: "Er nennt Frauen mit einem abwertenden Wort und zeigt damit seine Verachtung",
+                en: "It uses a demeaning word for women and so shows contempt",
               }
             correct: false
             info:
               {
-                de: "Er gilt für jeden Herero, mit oder ohne Gewehr.",
-                en: "It applies to every Herero, with or without a gun.",
+                de: "Verachtung allein ist noch kein Völkermord. Entscheidend ist, was mit den Menschen geschehen soll.",
+                en: "Contempt alone is not yet genocide. What matters is what is to happen to the people.",
               }
         explanation:
           de: "Ein Völkermord will ein Volk ganz oder zu großen Teilen vernichten. Trothas Befehl meinte ein ganzes Volk."
@@ -439,11 +443,15 @@ blocks:
               de: "Deutsche Truppen besiegen die Herero am Waterberg",
               en: "German troops defeat the Herero at the Waterberg",
             }
-          - { de: "Trotha erlässt den Aufruf an die Herero", en: "Trotha issues the proclamation to the Herero" }
+          - { de: "Trotha richtet seinen Aufruf an die Herero", en: "Trotha issues his proclamation to the Herero" }
           - {
-              de: "Die Bundesregierung erkennt den Völkermord an",
-              en: "The federal government recognises the genocide",
+              de: "Der Herero-Zeuge erzählt einem Missionar die Kriegsgründe",
+              en: "The Herero witness tells a missionary the causes of the war",
+            }
+          - {
+              de: "Ein britischer Regierungsbericht veröffentlicht Karikos Aussage",
+              en: "A British government report publishes Kariko's statement",
             }
         explanation:
-          de: "März 1904, August 1904, Oktober 1904, 2021."
-          en: "March 1904, August 1904, October 1904, 2021."
+          de: "März 1904, August 1904, Oktober 1904, 1907 und 1918."
+          en: "March 1904, August 1904, October 1904, 1907 and 1918."

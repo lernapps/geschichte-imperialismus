@@ -20,7 +20,7 @@ blocks:
 
             Das Deutsche Reich nannte seine Kolonien „**Schutzgebiete**“. Das Wort ist Sprache der Kolonialherren: Die Herrschaft sollte wie Schutz aussehen. Deshalb benutzen wir es nur in Anführungszeichen.
 
-            **Hinweis:** Dieses Kapitel behandelt Gewalt, Krieg und einen Völkermord. Die Menschen, die davon betroffen waren, kommen zuerst zu Wort.
+            **Hinweis:** Dieses Kapitel behandelt Gewalt, Krieg und einen Völkermord. Auf der Seite über diesen Völkermord kommen zuerst die Betroffenen zu Wort.
 
             Der Zeitstrahl beantwortet die Frage: Wann hatte das Deutsche Reich Kolonien?
           en: |
@@ -30,7 +30,7 @@ blocks:
 
             The German Empire called its colonies “**protectorates**” (“Schutzgebiete”). The word is the language of the colonial rulers: their rule was meant to look like protection. That is why we use it only in quotation marks.
 
-            **Note:** This chapter deals with violence, war and a genocide. The people affected speak first.
+            **Note:** This chapter deals with violence, war and a genocide. On the page about that genocide, the people affected speak first.
 
             The timeline answers the question: when did the German Empire have colonies?
       - type: vue-component
@@ -113,29 +113,29 @@ blocks:
       - type: text
         text:
           de: |
-            **Kaufleute drängen.** Reichskanzler Bismarck, der Chef der Regierung, wollte zuerst keine Kolonien. Aber deutsche Kaufleute drängten ihn, weil sie in Übersee Geschäfte machten und dafür den Schutz des Reichs wollten.
+            **Kaufleute drängen.** Reichskanzler Bismarck, der Chef der Regierung, wollte zuerst keine Kolonien. Aber deutsche Kaufleute drängten ihn, weil sie in Übersee Geschäfte machten und dafür den Schutz des Reichs wollten. Schließlich sagte Bismarck Ja zu diesem Schutz.
 
             **Die ersten Kolonien.** Der Bremer Kaufmann Adolf Lüderitz kaufte 1883 Land an der Küste im Südwesten Afrikas. 1884 stellte das Reich sein Gebiet unter seine Herrschaft. 1884 folgten auch Togo und Kamerun. 1885 kam Deutsch-Ostafrika dazu, wo die Gesellschaft von Carl Peters Land erworben hatte.
 
             **Später.** 1898 pachtete (mietete für lange Zeit) das Reich Kiautschou in China, 1899 kamen Inseln im Pazifik dazu. 1919, nach dem Ersten Weltkrieg, verlor das Reich im Vertrag von Versailles alle Kolonien.
 
-            **Die Menschen vor Ort.** Niemand fragte sie, als das Reich die Gebiete unter seine Herrschaft stellte. Verträge mit afrikanischen Anführern waren oft unklar.
+            **Die Menschen vor Ort.** Es gab zwar Verträge mit afrikanischen Anführern, aber sie waren oft unklar. Ob die Menschen unter deutscher Herrschaft leben wollten, fragte niemand.
 
             **Heute.** Deutsch-Südwestafrika liegt im heutigen Namibia, Deutsch-Ostafrika im heutigen Tansania, Ruanda und Burundi. Die Karte zeigt die Gebiete nur ungefähr, Kiautschou größer als in Wirklichkeit.
 
-            **Wie begründeten die Herrschenden das?** Das zeigen zwei Texte aus der Zeit: eine Rede von Bismarck und ein Schutzbrief. Das ist eine Urkunde, mit der Kaiser Wilhelm I. einer Gesellschaft seinen „Schutz“ zusagte.
+            **Wie begründeten die Herrschenden das?** Das zeigen zwei Texte aus der Zeit: eine Rede Bismarcks im Reichstag, dem deutschen Parlament, und ein Schutzbrief. Das ist eine Urkunde, mit der Kaiser Wilhelm I. einer Gesellschaft seinen „Schutz“ zusagte.
           en: |
-            **Merchants press.** Chancellor Bismarck, the head of the government, did not want colonies at first. But German merchants pressed him, because they did business overseas and wanted the empire to protect it.
+            **Merchants press.** Chancellor Bismarck, the head of the government, did not want colonies at first. But German merchants pressed him, because they did business overseas and wanted the empire to protect it. In the end Bismarck said yes to this protection.
 
             **The first colonies.** The Bremen merchant Adolf Lüderitz bought land on the coast in the southwest of Africa in 1883. In 1884 the empire put his area under its rule. Togo and Cameroon followed in 1884 as well. In 1885 German East Africa was added, where the society of Carl Peters had acquired land.
 
             **Later.** In 1898 the empire leased (rented for a long time) Kiautschou in China, and in 1899 islands in the Pacific were added. In 1919, after the First World War, the empire lost all its colonies in the Treaty of Versailles.
 
-            **The people there.** Nobody asked them when the empire put the areas under its rule. Treaties with African leaders were often unclear.
+            **The people there.** There were treaties with African leaders, but they were often unclear. Nobody asked whether the people wanted to live under German rule.
 
             **Today.** German South West Africa lies in today's Namibia, German East Africa in today's Tanzania, Rwanda and Burundi. The map shows the areas only roughly, Kiautschou larger than in reality.
 
-            **How did the rulers justify this?** Two texts from the time show it: a speech by Bismarck and a letter of protection. That is a document in which Emperor Wilhelm I promised a society his “protection”.
+            **How did the rulers justify this?** Two texts from the time show it: a speech by Bismarck in the Reichstag, the German parliament, and a letter of protection. That is a document in which Emperor Wilhelm I promised a society his “protection”.
       # reading-text
       - type: quote
         text:
@@ -171,14 +171,19 @@ blocks:
         source:
           {
             de: "27. Februar 1885, gegengezeichnet von Bismarck; Abdruck: GHDI; Satz mehrfach gekürzt (Namen und Verträge fehlen); Oberhoheit = Herrschaft; englisch eigene Übersetzung",
-            en: "27 February 1885, countersigned by Bismarck; reprint: GHDI; sentence shortened; English own translation",
+            en: "27 February 1885, countersigned by Bismarck; reprint: GHDI; sentence shortened several times (names and treaties are missing); Oberhoheit = rule; English own translation",
           }
         licence: gemeinfrei
+      # reading-text
       - type: text
         text:
           de: |
+            **In einfachen Worten:** Bismarck sagt: Ob sich Kolonien lohnen, weiß ich nicht. Aber der Staat muss seine Kaufleute schützen. Deshalb stimmte er trotz seiner Zweifel zu. Der Schutzbrief sagt: Die Gesellschaft hat um Schutz gebeten, und der Kaiser herrscht jetzt über diese Gebiete.
+
             Die Tabelle beantwortet die Frage: Wer spricht in den beiden Texten, zu wem – und wer kommt nicht zu Wort?
           en: |
+            **In plain words:** Bismarck says: I do not know whether colonies pay off. But the state must protect its merchants. So he agreed despite his doubts. The letter of protection says: the society asked for protection, and the emperor now rules over these areas.
+
             The table answers the question: who speaks in the two texts, to whom – and who does not get a say?
       - type: table
         caption:
@@ -203,10 +208,10 @@ blocks:
                 de: "Die Menschen vor Ort: Beide Texte sagen nicht, was sie wollten.",
                 en: "The people there: neither text says what they wanted.",
               }
-          - - { de: "Absichtlich oder zufällig überliefert?", en: "Passed on on purpose or by chance?" }
+          - - { de: "Absichtlich für andere festgehalten?", en: "Recorded on purpose for others?" }
             - {
-                de: "Absichtlich: Beide Texte sollten die Herrschaft begründen.",
-                en: "On purpose: both texts were meant to justify the rule.",
+                de: "Ja: Andere sollten beide Texte kennen. Die Texte sollten die Herrschaft begründen.",
+                en: "Yes: others were meant to know both texts. The texts were meant to justify the rule.",
               }
       - type: figure
         image: images/afrika-karte-1914-friederichsen.jpg
@@ -263,8 +268,8 @@ blocks:
                 en: "German merchants and their societies asked for “protection”.",
               }
         explanation:
-          de: "Zuerst sicherten sich Kaufleute Land und Verträge. Dann beschloss die Regierung in Berlin, dort zu herrschen. Die Menschen vor Ort fragte sie nicht."
-          en: "First merchants secured land and treaties. Then the government in Berlin decided to rule there. It did not ask the people who lived there."
+          de: "Zuerst sicherten sich Kaufleute Land und Verträge. Dann beschloss die Regierung in Berlin, dort zu herrschen. Ob die Menschen vor Ort das wollten, fragte sie nicht."
+          en: "First merchants secured land and treaties. Then the government in Berlin decided to rule there. It did not ask whether the people there wanted that."
       - type: single-choice
         id: schutzgebiet
         text:
