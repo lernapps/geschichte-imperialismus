@@ -208,17 +208,6 @@ blocks:
         options:
           - text:
               {
-                de: "Neue Märkte und Siedlungsland sollen die Unruhe im eigenen Land verringern",
-                en: "New markets and land to settle should reduce unrest at home",
-              }
-            correct: true
-            info:
-              {
-                de: "Genau: Kolonien sollen Probleme zu Hause lösen.",
-                en: "Exactly: colonies should solve problems at home.",
-              }
-          - text:
-              {
                 de: "Die Kolonien sollen den Menschen dort Arbeit und Wohlstand bringen",
                 en: "The colonies should bring work and prosperity to the people there",
               }
@@ -227,6 +216,17 @@ blocks:
               {
                 de: "Davon spricht Rhodes nicht. Die Menschen in den Kolonien kommen in seinen Worten nicht vor.",
                 en: "Rhodes does not say this. The people in the colonies do not appear in his words.",
+              }
+          - text:
+              {
+                de: "Neue Märkte und Siedlungsland sollen die Unruhe im eigenen Land verringern",
+                en: "New markets and land to settle should reduce unrest at home",
+              }
+            correct: true
+            info:
+              {
+                de: "Genau: Kolonien sollen Probleme zu Hause lösen.",
+                en: "Exactly: colonies should solve problems at home.",
               }
           - text:
               {
@@ -257,17 +257,6 @@ blocks:
               }
           - text:
               {
-                de: "Die Begründungen zeigen nur die Sicht der Kolonialmächte.",
-                en: "The reasons show only the view of the colonial powers.",
-              }
-            correct: true
-            info:
-              {
-                de: "Ferry, Rhodes und Bülow waren Europäer und dachten an ihre eigenen Länder.",
-                en: "Ferry, Rhodes and Bülow were Europeans and thought of their own countries.",
-              }
-          - text:
-              {
                 de: "Alle drei Begründungen stimmen und sind unabhängig geprüft.",
                 en: "All three reasons are correct and independently checked.",
               }
@@ -276,6 +265,17 @@ blocks:
               {
                 de: "Es sind Aussagen von Politikern, die ihre Politik rechtfertigen wollten.",
                 en: "They are statements by politicians who wanted to justify their policy.",
+              }
+          - text:
+              {
+                de: "Die Begründungen zeigen nur die Sicht der Kolonialmächte.",
+                en: "The reasons show only the view of the colonial powers.",
+              }
+            correct: true
+            info:
+              {
+                de: "Ferry, Rhodes und Bülow waren Europäer und dachten an ihre eigenen Länder.",
+                en: "Ferry, Rhodes and Bülow were Europeans and thought of their own countries.",
               }
         explanation:
           de: "Quellen der Kolonialmächte zeigen nur deren Sicht. Für ein ganzes Bild braucht man auch Stimmen der Menschen in den Kolonien."

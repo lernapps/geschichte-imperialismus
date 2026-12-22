@@ -25,17 +25,6 @@ blocks:
         options:
           - text:
               {
-                de: "Die Staaten drängten nach der Konferenz von den Küsten ins Landesinnere",
-                en: "After the conference the states pushed from the coasts far inland",
-              }
-            correct: true
-            info:
-              {
-                de: "Jeder Staat wollte sich Land sichern, bevor ein Rivale es tat.",
-                en: "Each state wanted to secure land before a rival did.",
-              }
-          - text:
-              {
                 de: "Die Konferenz verteilte 1884/85 das Landesinnere auf einer Karte",
                 en: "The conference shared out the inland on a map in 1884/85",
               }
@@ -44,6 +33,17 @@ blocks:
               {
                 de: "Die Konferenz legte nur Regeln fest und teilte Afrika nicht auf.",
                 en: "The conference only laid down rules and did not divide up Africa.",
+              }
+          - text:
+              {
+                de: "Die Staaten drängten nach der Konferenz von den Küsten ins Landesinnere",
+                en: "After the conference the states pushed from the coasts far inland",
+              }
+            correct: true
+            info:
+              {
+                de: "Jeder Staat wollte sich Land sichern, bevor ein Rivale es tat.",
+                en: "Each state wanted to secure land before a rival did.",
               }
           - text:
               {
@@ -121,13 +121,6 @@ blocks:
           de: "Welche zwei Staaten beherrschten um 1914 die größten Teile Afrikas?"
           en: "Which two states ruled the largest parts of Africa about 1914?"
         options:
-          - text: { de: "Großbritannien und Frankreich", en: "Britain and France" }
-            correct: true
-            info:
-              {
-                de: "Sie hatten die größten Gebiete von Nordafrika bis zum Kap.",
-                en: "They had the largest areas from North Africa to the Cape.",
-              }
           - text: { de: "Deutsches Reich und Italien", en: "German Empire and Italy" }
             correct: false
             info: { de: "Beide kamen spät und bekamen kleinere Gebiete.", en: "Both came late and got smaller areas." }
@@ -137,6 +130,13 @@ blocks:
               {
                 de: "Der Kongo war riesig, aber Großbritannien und Frankreich hatten mehr.",
                 en: "The Congo was huge, but Britain and France had more.",
+              }
+          - text: { de: "Großbritannien und Frankreich", en: "Britain and France" }
+            correct: true
+            info:
+              {
+                de: "Sie hatten die größten Gebiete von Nordafrika bis zum Kap.",
+                en: "They had the largest areas from North Africa to the Cape.",
               }
         explanation:
           de: "Großbritannien und Frankreich waren die großen Kolonialmächte."
@@ -199,17 +199,6 @@ blocks:
         options:
           - text:
               {
-                de: "Sie wollten Streit und Kriege um neue Grenzen vermeiden",
-                en: "They wanted to avoid disputes and wars over new borders",
-              }
-            correct: true
-            info:
-              {
-                de: "Neue Grenzen hätten viele Konflikte ausgelöst.",
-                en: "New borders would have set off many conflicts.",
-              }
-          - text:
-              {
                 de: "Sie hielten die Grenzen für gerecht, weil sie alte Gemeinschaften abbildeten",
                 en: "They thought the borders fair because they reflected old communities",
               }
@@ -225,6 +214,17 @@ blocks:
               {
                 de: "Es war ein Beschluss der afrikanischen Staaten selbst.",
                 en: "It was a decision of the African states themselves.",
+              }
+          - text:
+              {
+                de: "Sie wollten Streit und Kriege um neue Grenzen vermeiden",
+                en: "They wanted to avoid disputes and wars over new borders",
+              }
+            correct: true
+            info:
+              {
+                de: "Neue Grenzen hätten viele Konflikte ausgelöst.",
+                en: "New borders would have set off many conflicts.",
               }
         explanation:
           de: "Die Staaten Afrikas entschieden selbst, wie sie mit diesem Erbe der Kolonialzeit umgehen."
