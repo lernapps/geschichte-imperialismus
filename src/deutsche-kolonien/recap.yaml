@@ -46,3 +46,12 @@ blocks:
           { de: "Es ging um die Einheit der deutschen Staaten.", en: "They were about the unity of the German states." }
     right: { de: "Richtig.", en: "Right." }
     wrong: { de: "Lies die Wiederholung noch einmal.", en: "Read the recap once more." }
+scope:
+  de: |
+    Kurze Wiederholung zur Reichsgründung 1871. Unter Bismarck führte Preußen nacheinander Krieg gegen Dänemark, Österreich und Frankreich; diese drei Kriege führten zur Gründung des Deutschen Reichs. Nach dem Krieg gegen Frankreich wurde in Versailles der deutsche Kaiser ausgerufen. Die Kriege dienten weder dem Erwerb von Kolonien, den es erst ab 1884 gab, noch der Vorherrschaft auf dem Meer, sondern es ging um die Einheit der deutschen Staaten.
+
+    Das neue Reich wollte wie Großbritannien und Frankreich als Großmacht gelten. Weil diese Staaten Kolonien besaßen und man meinte, ein starker Staat brauche welche, schließt sich die Frage nach den deutschen Kolonien an. Wie Staaten damals Kolonien gewannen, ist aus dem Kapitel „Wettlauf um die Welt“ vorausgesetzt.
+  en: |
+    A short recap of the founding of the German Empire in 1871. Under Bismarck, Prussia waged war one after another against Denmark, Austria and France; these three wars led to the founding of the German Empire. After the war against France the German emperor was proclaimed at Versailles. The wars served neither to win colonies, which the empire acquired only from 1884, nor supremacy at sea; they were about the unity of the German states.
+
+    The new empire wanted to count as a great power like Britain and France. Because these states owned colonies and people thought a strong state needs them, the question of the German colonies follows. How states won colonies then is assumed from the chapter “The race for the world”.
