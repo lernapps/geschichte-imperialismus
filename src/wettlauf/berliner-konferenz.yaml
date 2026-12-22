@@ -33,6 +33,7 @@ blocks:
             - { name: { de: Berliner Konferenz, en: Berlin Conference }, jahr: 1884 }
           texte:
             massstab: { de: "Maßstab: die Neuzeit", en: "Scale: modern times" }
+            ausschnitt: { de: "Ausschnitt", en: "Close-up" }
             kaestchen: { de: "Maßstab: Epochen.", en: "Scale: periods." }
             satz:
               de: "Zeitstrahl der Neuzeit. Hervorgehoben ist der Imperialismus von 1880 bis 1914. Davor liegen die deutsche Reichsgründung 1871 und die Industrialisierung."
