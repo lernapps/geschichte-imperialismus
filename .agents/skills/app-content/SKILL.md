@@ -23,20 +23,30 @@ Kapitel `deutsche-kolonien` (`src/deutsche-kolonien/`, Kompetenz `deutsche-kolon
 
 ## Content structure
 
-Jede Seite: Abschnitte `einstieg` (Ziel in zwei Sätzen, Zeitstrahl, erste Aufgabe oder Quelle), Erklärung (Abschnitt-IDs je nach Inhalt), `uebung` (4–5 Übungen verschiedener Art). Jede Seite zeigt den Zeitstrahl (G-01, Abschnitt 1880–1914, Name „Kolonien“ kurz wegen Rand bei 360 px). Leitfrage steht auf `weltkarte` und `heute` (Urteil). Höchstens 350 Wörter Text je Seite; nie fünf Textblöcke hintereinander.
+Jede Seite: Abschnitte `einstieg` (Ziel in zwei Sätzen, Zeitstrahl, erste Aufgabe oder Quelle), Erklärung (Abschnitt-IDs je nach Inhalt), `uebung` (4–5 Übungen verschiedener Art). Jede Seite außer den Wiederholungen zeigt den Zeitstrahl (G-01, Name „Kolonien“; Abschnitt 1880–1914 in Kapitel 1, 1884–1919 in Kapitel 2). Leitfrage steht auf `weltkarte` und `heute` (Urteil). Höchstens 350 Wörter Text je Seite; nie fünf Textblöcke hintereinander.
 
 ## Terminology
 
-Du-Form, einfache Sprache. „Kolonisierte“ (Menschen in einer Kolonie), „Kolonialmacht“, „Imperialismus“. Glossar (je einmal in der App definiert): Kolonie, Imperialismus (`weltkarte`), Rassismus (`motive`), Zwangsarbeit (`leben-unter-herrschaft`), Benin-Bronzen (`heute`). Wo ein Begriff auf einer anderen Seite wieder vorkommt, kurz im Text erklären. Wörter wie „Eingeborene“ nur im Zitat einer Quelle. Rassistische Aussagen stehen nur als Quelle der Zeit mit Einordnung.
+Du-Form, einfache Sprache. „Kolonisierte“ (Menschen in einer Kolonie), „Kolonialmacht“, „Imperialismus“. Glossar (je einmal in der App definiert): Kolonie, Imperialismus (`weltkarte`), Rassismus (`motive`), Zwangsarbeit (`leben-unter-herrschaft`), Benin-Bronzen (`heute`), Völkermord (`herero-nama`). Wo ein Begriff auf einer anderen Seite wieder vorkommt, kurz im Text erklären. Wörter wie „Eingeborene“ nur im Zitat einer Quelle. Rassistische Aussagen stehen nur als Quelle der Zeit mit Einordnung.
 
 ## Exercise patterns
 
 - Quelle einem Motiv zuordnen: `matching` mit Zitat links, Motiv rechts (motive, zitat-motiv).
 - Wessen Sicht: `matching` Aussage -> Sprecher (leben-unter-herrschaft, sicht).
-- Karte lesen: Übung fragt nach Wissen, das die `KarteAnzeige` der Seite zeigt (weltkarte, neu-dazu; afrika-karte, land-macht).
+- Karte lesen: Übung fragt nach Wissen, das die `KarteAnzeige` der Seite zeigt (weltkarte, neu-dazu). `afrika-karte` hat noch keine Karte: Was `land-macht` fragt, steht im Text.
+- Erst lehren, dann fragen: Jede Falle einer Übung wird vorher auf derselben Seite erklärt (Ausnahme: die Schätzaufgabe `schaetzung` und die Kapitel-Rückblicke `belege`).
 - Reihenfolge: `ordering` ohne Zahl in den Optionen; Jahre stehen in der Rückmeldung.
 - Urteil: `multiple-choice` Belege, `single-choice` Urteilsart (heute).
 - Falsche Optionen sind glaubhaft und ähnlich lang.
+
+## Components
+
+Je Komponente eine Zeile. Die Einführung steht nur auf der genannten Seite; spätere Seiten nennen nur die Aufgabe („Zeitstrahl: …?“, „Karte: …?“). Beide zeigen nur.
+
+| Name, Einführung | Bedienung, Begriffe, Beschriftungen, Farben |
+|---|---|
+| `ZeitstrahlAnzeige`, `wettlauf/weltkarte` | Nur lesen. Begriffe: Balken, „Ausschnitt“, Zahl im Kreis. Beschriftungen auf allen Seiten gleich: „Maßstab: große Zeitleiste“, Balken „Kolonien“, „Eingetragen:“, „Davor schon eingetragen:“ (en: “Scale: large timeline”, “Colonies”, “Close-up”, “Marked:”, “Already marked before:”). |
+| `KarteAnzeige`, `wettlauf/weltkarte` | Stand mit zwei Knöpfen wählen („Um 1880“/„Um 1914“, Kapitel 2 „Bis 1885“/„Um 1914“; Pfeiltasten). Begriffe: Stand, Muster, Liste, neu (dicker Rand). Legende „Gebiete:“, „Orte:“, „(neu)“. Farbe und Muster gehören zum Staat, auch für die deutschen Kolonien (alle Muster 3). |
 
 ## Figures
 

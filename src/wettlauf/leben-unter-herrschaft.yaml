@@ -16,19 +16,19 @@ blocks:
           de: |
             **Was bedeutete die Kolonialherrschaft für die Menschen?** Nach dieser Seite kannst du das am Beispiel Kongo beschreiben. **Kolonisierte** nennen wir die Menschen, die in einer Kolonie unter fremder Herrschaft lebten.
 
-            Ab 1885 hieß der Kongo „Kongo-Freistaat“. Der Name klingt frei, doch das Land gehörte dem belgischen König Leopold II. persönlich. Erst 1908 übernahm es der belgische Staat. Firmen verdienten dort an Kautschuk, aus dem man zum Beispiel Reifen machte.
+            Ab 1885 hieß der Kongo „Kongo-Freistaat“. Doch das Land gehörte dem belgischen König Leopold II. persönlich. Erst 1908 übernahm es der belgische Staat. Firmen verdienten dort an Kautschuk, etwa für Reifen.
 
             **Zwang zum Sammeln.** Deshalb verlangten sie und die Beamten von jedem Dorf eine bestimmte Menge. Wer sie nicht lieferte, wurde bestraft oder verlor Angehörige als **Geiseln** (Gefangene, mit denen man Druck macht).
 
-            1903 reiste der britische Konsul (ein Vertreter seines Staates im Ausland) Roger Casement durch den Kongo. Er sprach mit einem Wachposten einer Kautschukfirma, der selbst Kongolese war. Seine Antworten kennen wir nur aus Casements Bericht:
+            Zeitstrahl: In welcher Zeit geschah das?
           en: |
             **What did colonial rule mean for the people?** After this page you can describe it with the example of the Congo. **The colonised** is the name for the people who lived in a colony under foreign rule.
 
-            From 1885 the Congo was called the “Congo Free State”. The name sounds free, but the land belonged personally to the Belgian king Leopold II. Only in 1908 did the Belgian state take it over. Companies there made money from rubber, which was used for tyres, for example.
+            From 1885 the Congo was called the “Congo Free State”. But the land belonged personally to the Belgian king Leopold II. Only in 1908 did the Belgian state take it over. Companies there made money from rubber, for tyres for example.
 
             **Forced to collect.** So they and the officials demanded a set quantity from each village. Whoever did not deliver it was punished or lost relatives as **hostages** (prisoners used to apply pressure).
 
-            In 1903 the British consul (a representative of his state abroad) Roger Casement travelled through the Congo. He talked to a guard of a rubber company, who was Congolese himself. We know his answers only from Casement's report:
+            Timeline: at what time did this happen?
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
@@ -40,7 +40,7 @@ blocks:
           ereignisse:
             - { name: { de: Berliner Konferenz, en: Berlin Conference }, jahr: 1884 }
           texte:
-            massstab: { de: "Maßstab: die Neuzeit", en: "Scale: modern times" }
+            massstab: { de: "Maßstab: große Zeitleiste", en: "Scale: large timeline" }
             ausschnitt: { de: "Ausschnitt", en: "Close-up" }
             kaestchen: { de: "Maßstab: Epochen.", en: "Scale: periods." }
             satz:
@@ -59,6 +59,12 @@ blocks:
         nojs:
           de: "Zeitstrahl der Neuzeit. Hervorgehoben sind die Kolonien in der Zeit des Imperialismus von 1880 bis 1914. Davor: Industrialisierung um 1850 und Reichsgründung 1871. Im Abschnitt: die Berliner Konferenz 1884."
           en: "Timeline of modern times. Highlighted are the colonies in the age of imperialism from 1880 to 1914. Before it: industrialisation about 1850 and the German Empire in 1871. Inside: the Berlin Conference in 1884."
+      - type: text
+        text:
+          de: |
+            1903 reiste der britische Konsul (ein Vertreter seines Staates im Ausland) Roger Casement durch den Kongo. Er sprach mit einem Wachposten einer Kautschukfirma, der selbst Kongolese war. Seine Antworten kennen wir nur aus Casements Bericht:
+          en: |
+            In 1903 the British consul (a representative of his state abroad) Roger Casement travelled through the Congo. He talked to a guard of a rubber company, who was Congolese himself. We know his answers only from Casement's report:
       # reading-text
       - type: quote
         text:

@@ -18,13 +18,13 @@ blocks:
 
             Nach dieser Seite kannst du an zwei Beispielen beschreiben, wie Menschen in den deutschen Kolonien Widerstand leisteten, sich also gegen die Herrschaft wehrten.
 
-            Der Zeitstrahl beantwortet die Frage: Wann gab es diese Kämpfe?
+            Zeitstrahl: Wann gab es diese Kämpfe?
           en: |
             **Note:** This page is also about war. There are no pictures of violence.
 
             After this page you can describe with two examples how people in the German colonies resisted, that is, fought against the rule.
 
-            The timeline answers the question: when did these struggles happen?
+            Timeline: when did these struggles happen?
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
@@ -37,7 +37,7 @@ blocks:
             - { name: { de: Krieg gegen Herero und Nama, en: War against the Herero and Nama }, jahr: 1904 }
             - { name: { de: Maji-Maji-Krieg, en: Maji Maji war }, jahr: 1905 }
           texte:
-            massstab: { de: "Maßstab: die Neuzeit", en: "Scale: modern times" }
+            massstab: { de: "Maßstab: große Zeitleiste", en: "Scale: large timeline" }
             ausschnitt: { de: "Ausschnitt", en: "Close-up" }
             kaestchen: { de: "Maßstab: Epochen.", en: "Scale: periods." }
             satz:
@@ -123,23 +123,23 @@ blocks:
           de: |
             **Lage.** Deutsch-Ostafrika liegt im heutigen Tansania, Ruanda und Burundi. Die Menschen dort mussten Steuern zahlen und auf Feldern Baumwolle anbauen, weil die deutsche Verwaltung es befahl.
 
-            **Ziele.** Viele Gemeinschaften wollten das nicht länger hinnehmen. Sie wehrten sich von 1905 bis 1907 im **Maji-Maji-Krieg**. Die Deutschen wollten ihre Herrschaft behalten und führten deshalb Krieg gegen sie.
+            **Ziele.** Viele Gemeinschaften wehrten sich deshalb von 1905 bis 1907 im **Maji-Maji-Krieg**. Die Deutschen wollten ihre Herrschaft behalten und führten deshalb Krieg gegen sie.
 
-            **Das Wasser.** „Maji“ heißt in Kiswahili, einer Sprache Ostafrikas, „Wasser“. Viele glaubten, geweihtes Wasser schütze sie vor Kugeln. Dieser Glaube verband viele Gemeinschaften im Widerstand.
+            **Das Wasser.** „Maji“ heißt in Kiswahili, einer Sprache Ostafrikas, „Wasser“. Viele glaubten, geweihtes Wasser schütze sie vor Kugeln. Dieser Glaube verband sie im Widerstand.
 
-            **Die Folgen.** Deutsche Truppen griffen nicht nur Kämpfer an, sondern auch Felder und Vorräte, also die Nahrung. Deshalb kam es zu einer Hungersnot. Die Forschung schätzt die Toten auf mindestens 75.000, nach höheren Schätzungen bis zu 300.000.
+            **Die Folgen.** Deutsche Truppen griffen auch Felder und Vorräte an, also die Nahrung. Deshalb kam es zu einer Hungersnot. Die Forschung schätzt die Toten auf mindestens 75.000, nach höheren Schätzungen bis zu 300.000.
 
-            **Eine Lücke.** Von Beteiligten gibt es Aussagen in Archiven und Büchern. Wir konnten aber keinen Wortlaut prüfen und zeigen deshalb keinen.
+            **Eine Lücke.** Von Beteiligten gibt es Aussagen in Archiven und Büchern. Wir konnten aber keinen Wortlaut prüfen und zeigen deshalb keinen. Was Kämpfer wollten, sagen am ehesten sie selbst, Herrschende zeigen ihre eigene Sicht.
           en: |
             **The situation.** German East Africa lies in today's Tanzania, Rwanda and Burundi. The people there had to pay taxes and grow cotton on fields, because the German administration ordered it.
 
-            **The goals.** Many communities would no longer accept this. They resisted from 1905 to 1907 in the **Maji Maji war**. The Germans wanted to keep their rule and therefore waged war against them.
+            **The goals.** So many communities resisted from 1905 to 1907 in the **Maji Maji war**. The Germans wanted to keep their rule and therefore waged war against them.
 
-            **The water.** “Maji” means “water” in Kiswahili, a language of East Africa. Many believed that blessed water protected them from bullets. This belief united many communities in resistance.
+            **The water.** “Maji” means “water” in Kiswahili, a language of East Africa. Many believed that blessed water protected them from bullets. This belief united them in resistance.
 
-            **The results.** German troops attacked not only fighters but also fields and stores, that is, the food. That is why a famine followed. Research estimates the dead at at least 75,000, higher estimates up to 300,000.
+            **The results.** German troops also attacked fields and stores, that is, the food. That is why a famine followed. Research estimates the dead at at least 75,000, higher estimates up to 300,000.
 
-            **A gap.** There are statements of participants in archives and books. But we could not check any wording and therefore show none.
+            **A gap.** There are statements of participants in archives and books. But we could not check any wording and therefore show none. What fighters wanted is best told by themselves; rulers show their own view.
   - type: section
     id: uebung
     title: { de: Übung, en: Practice }

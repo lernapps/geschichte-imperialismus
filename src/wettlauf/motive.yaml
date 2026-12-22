@@ -16,19 +16,23 @@ blocks:
           de: |
             Doch **warum** wollten Staaten Kolonien? Nach dieser Seite kannst du Motive (Beweggründe) für den **Imperialismus** nennen und an Quellen belegen. Imperialismus ist das Streben eines Staates, seine Macht über andere Länder auszudehnen.
 
-            Drei Politiker begründeten selbst, warum ihr Land Kolonien brauche. Weil sie andere überzeugen wollten, sind ihre Worte eine Quelle für ihre Sicht, nicht für die Wahrheit.
+            Drei Politiker begründeten selbst, warum ihr Land Kolonien brauche. Sie wollten überzeugen: Ihre Worte zeigen ihre Sicht, nicht die Wahrheit.
 
-            **Achtung:** Das erste Zitat enthält rassistische Sätze, also Sätze, die Menschen nach ihrer Herkunft abwerten. Sie sind falsch. Du liest sie trotzdem, weil sie verraten, wie Ferry dachte.
+            **Achtung:** Das erste Zitat enthält rassistische Sätze, also Sätze, die Menschen nach ihrer Herkunft abwerten. Sie sind falsch. Sie verraten aber, wie Ferry dachte.
 
             **Worte aus den Zitaten:** Ferry nennt die Kolonialpolitik „Tochter der Industriepolitik“. Er meint: Sie folgt aus der Politik für die Fabriken. Der Brite Cecil Rhodes meint mit dem „Reich“ das britische Empire, das Weltreich seines Landes. „Brotfrage“ heißt: Es geht darum, ob die Menschen genug zum Leben haben. Der Deutsche Bernhard von Bülow verlangt einen „Platz an der Sonne“, also auch Kolonien. Dabei will er niemanden „in den Schatten stellen“, das heißt verdrängen.
+
+            Zeitstrahl: Wann war die Berliner Konferenz?
           en: |
             But **why** did states want colonies? After this page you can name motives (reasons for acting) for **imperialism** and back them with sources. Imperialism is a state's drive to extend its power over other countries.
 
-            Three politicians said themselves why their country needed colonies. They wanted to convince others. So their words are a source for their view, not for the truth.
+            Three politicians said themselves why their country needed colonies. They wanted to convince: their words show their view, not the truth.
 
-            **Warning:** The first quotation contains racist sentences, which rank people by their origin. They are false. You still read them because they reveal how Ferry thought.
+            **Warning:** The first quotation contains racist sentences, which rank people by their origin. They are false. But they reveal how Ferry thought.
 
             **Words in the quotations:** Ferry calls colonial policy the “daughter of industrial policy”. He means that it follows from the policy for factories. The Briton Cecil Rhodes means by “the Empire” the British Empire, his country's world-wide realm. “A bread and butter question” means that it is about whether people have enough to live on. The German Bernhard von Bülow demands a “place in the sun”, that is colonies too. But he does not want to put anyone “in the shade”, which means pushing them aside.
+
+            Timeline: when was the Berlin Conference?
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
@@ -40,7 +44,7 @@ blocks:
           ereignisse:
             - { name: { de: Berliner Konferenz, en: Berlin Conference }, jahr: 1884 }
           texte:
-            massstab: { de: "Maßstab: die Neuzeit", en: "Scale: modern times" }
+            massstab: { de: "Maßstab: große Zeitleiste", en: "Scale: large timeline" }
             ausschnitt: { de: "Ausschnitt", en: "Close-up" }
             kaestchen: { de: "Maßstab: Epochen.", en: "Scale: periods." }
             satz:

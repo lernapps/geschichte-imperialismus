@@ -29,7 +29,7 @@ blocks:
 
             **Anerkennung:** Die Bundesregierung erkennt den Völkermord seit 2021 an.
 
-            Der Zeitstrahl beantwortet die Frage: Wann war dieser Krieg?
+            Zeitstrahl: Wann war dieser Krieg?
           en: |
             **Note:** This page is about war and genocide. There are no pictures of violence.
 
@@ -41,7 +41,7 @@ blocks:
 
             **Recognition:** the German government has recognised the genocide since 2021.
 
-            The timeline answers the question: when was this war?
+            Timeline: when was this war?
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
@@ -54,7 +54,7 @@ blocks:
             - { name: { de: Krieg gegen Herero und Nama, en: War against the Herero and Nama }, jahr: 1904 }
             - { name: { de: Maji-Maji-Krieg, en: Maji Maji war }, jahr: 1905 }
           texte:
-            massstab: { de: "Maßstab: die Neuzeit", en: "Scale: modern times" }
+            massstab: { de: "Maßstab: große Zeitleiste", en: "Scale: large timeline" }
             ausschnitt: { de: "Ausschnitt", en: "Close-up" }
             kaestchen: { de: "Maßstab: Epochen.", en: "Scale: periods." }
             satz:
@@ -249,9 +249,9 @@ blocks:
       - type: text
         text:
           de: |
-            Die Tabelle beantwortet die Frage: Wer hat Karikos Aussage veröffentlicht, und warum?
+            Die Tabelle beantwortet die Frage: Wer hat Karikos Aussage veröffentlicht, und warum? Wer etwas veröffentlicht, verfolgt oft eigene Ziele. Deshalb ist die Aussage nicht automatisch falsch: Du vergleichst sie mit anderen Quellen.
           en: |
-            The table answers the question: who published Kariko's statement, and why?
+            The table answers the question: who published Kariko's statement, and why? Whoever publishes something often has aims of their own. That does not make the statement false: you compare it with other sources.
       - type: table
         caption: { de: "Quellenkärtchen zu Kariko", en: "Source card for Kariko" }
         header:

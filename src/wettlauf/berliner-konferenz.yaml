@@ -14,13 +14,17 @@ blocks:
       - type: text
         text:
           de: |
-            Europäische Staaten wollten Kolonien, und sie waren dabei Rivalen. Deshalb brauchten sie Regeln für ihren Wettstreit um Afrika. Darum ging es bei einem Treffen im Winter 1884/85. Nach dieser Seite kannst du erklären, wie Europa Afrika aufteilte und wer dabei nicht gefragt wurde.
+            Europäische Staaten wollten Kolonien, und sie waren dabei Rivalen. Deshalb brauchten sie Regeln für ihren Wettstreit um Afrika. Darum ging es 1884/85. Nach dieser Seite kannst du erklären, wie Europa Afrika aufteilte und wer dabei nicht gefragt wurde.
 
             Der deutsche Reichskanzler (Chef der Regierung) Otto von Bismarck leitete in Berlin eine Konferenz. Deutschland und Frankreich hatten dazu eingeladen. 14 Staaten nahmen teil: europäische Staaten, das Osmanische Reich (um die heutige Türkei) und die USA. Die Berliner Konferenz tagte vom 15. November 1884 bis zum 26. Februar 1885.
+
+            Zeitstrahl: Was geschah vor der Konferenz?
           en: |
-            European states wanted colonies, and they were rivals. So they needed rules for their competition for Africa. A meeting in the winter of 1884/85 dealt with this. After this page you can explain how Europe divided Africa and who was not asked.
+            European states wanted colonies, and they were rivals. So they needed rules for their competition for Africa. This was the topic in 1884/85. After this page you can explain how Europe divided Africa and who was not asked.
 
             The German chancellor (head of government) Otto von Bismarck led a conference in Berlin. Germany and France had issued the invitations. 14 states took part: European states, the Ottoman Empire (around today's Turkey) and the USA. The Berlin Conference met from 15 November 1884 to 26 February 1885.
+
+            Timeline: what happened before the conference?
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
@@ -32,7 +36,7 @@ blocks:
           ereignisse:
             - { name: { de: Berliner Konferenz, en: Berlin Conference }, jahr: 1884 }
           texte:
-            massstab: { de: "Maßstab: die Neuzeit", en: "Scale: modern times" }
+            massstab: { de: "Maßstab: große Zeitleiste", en: "Scale: large timeline" }
             ausschnitt: { de: "Ausschnitt", en: "Close-up" }
             kaestchen: { de: "Maßstab: Epochen.", en: "Scale: periods." }
             satz:
@@ -109,11 +113,11 @@ blocks:
           de: |
             **Spielregeln statt Aufteilung.** Die Konferenz teilte Afrika **nicht** auf einer Karte auf. Die Staaten vereinbarten Regeln. Der Handel auf den Flüssen Kongo und Niger sollte frei sein. Ein Staat durfte Küstengebiet nur beanspruchen, wenn er es **wirklich besetzte** („effektive Besetzung“). Außerdem erkannte die Konferenz den Kongo als Besitz des belgischen Königs Leopold II. an.
 
-            **Die Folge: ein Wettlauf.** Danach wollte jeder Staat der erste sein. Auch das Land hinter den Küsten wollten die Staaten haben. Deshalb drängten sie ins Landesinnere, um es sich zu sichern.
+            **Die Folge: ein Wettlauf.** Danach wollte jeder Staat der erste sein. Deshalb drängten die Staaten auch ins Land hinter den Küsten. 1914 begann dann der Erste Weltkrieg.
           en: |
             **Rules instead of a division.** The conference did **not** divide Africa up on a map. The states agreed rules. Trade on the rivers Congo and Niger should be free. A state could claim coastal land only if it **really occupied** it (“effective occupation”). The conference also recognised the Congo as the property of the Belgian king Leopold II.
 
-            **The result: a race.** After that each state wanted to be first. The states also wanted the land behind the coasts. So they pushed inland to secure it for themselves.
+            **The result: a race.** After that each state wanted to be first. So the states also pushed into the land behind the coasts. In 1914 the First World War then began.
       - type: multiple-choice
         id: beschluesse
         text:

@@ -22,7 +22,7 @@ blocks:
 
             **Hinweis:** Dieses Kapitel behandelt Gewalt, Krieg und einen Völkermord. Dazu hörst du zuerst die Betroffenen.
 
-            Der Zeitstrahl beantwortet die Frage: Wann hatte das Deutsche Reich Kolonien?
+            Zeitstrahl: Wann hatte das Reich Kolonien?
           en: |
             **Key question of the chapter: What did German colonial rule mean for the people there, and how do we deal with it today?**
 
@@ -32,7 +32,7 @@ blocks:
 
             **Note:** This chapter deals with violence, war and a genocide. About it you hear the people affected first.
 
-            The timeline answers the question: when did the German Empire have colonies?
+            Timeline: when did the empire have colonies?
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
@@ -45,7 +45,7 @@ blocks:
             - { name: { de: Krieg gegen Herero und Nama, en: War against the Herero and Nama }, jahr: 1904 }
             - { name: { de: Maji-Maji-Krieg, en: Maji Maji war }, jahr: 1905 }
           texte:
-            massstab: { de: "Maßstab: die Neuzeit", en: "Scale: modern times" }
+            massstab: { de: "Maßstab: große Zeitleiste", en: "Scale: large timeline" }
             ausschnitt: { de: "Ausschnitt", en: "Close-up" }
             kaestchen: { de: "Maßstab: Epochen.", en: "Scale: periods." }
             satz:
@@ -67,9 +67,9 @@ blocks:
       - type: text
         text:
           de: |
-            Die Karte beantwortet die Frage: Wo lagen die Kolonien des Deutschen Reichs, und welche kamen nach 1885 dazu? Sie zeigt die Gebiete nur ungefähr, Kiautschou größer als in Wirklichkeit.
+            Karte: Wo lagen die Kolonien, und was kam nach 1885 dazu? Wähle den Stand „Um 1914“. Alle Gebiete haben das Muster des Deutschen Reichs, wie auf der Weltkarte. Sie sind nur ungefähr gezeichnet, Kiautschou größer als in Wirklichkeit.
           en: |
-            The map answers the question: where were the colonies of the German Empire, and which were added after 1885? It shows the areas only roughly, Kiautschou larger than in reality.
+            Map: where were the colonies, and what was added after 1885? Choose the stage “About 1914”. All areas have the pattern of the German Empire, as on the world map. They are drawn only roughly, Kiautschou larger than in reality.
       - type: vue-component
         component: KarteAnzeige
         props:
@@ -98,11 +98,11 @@ blocks:
             gebiete: { de: "Gebiete:", en: "Areas:" }
             orte: { de: "Orte:", en: "Places:" }
             neu: { de: "neu", en: "new" }
-            neuLegende: { de: "Neu:", en: "New:" }
+            neuLegende: { de: "neu", en: "new" }
             schmal:
               de: "Die Kürzel stehen in der Karte, die Namen in der Liste."
               en: "The letters are in the map, the names in the list."
-            karte: { de: "Karte der Kolonialreiche.", en: "Map of the colonial empires." }
+            karte: { de: "Karte der deutschen Kolonien.", en: "Map of the German colonies." }
         nojs:
           de: "Karte von Afrika, Asien und dem Pazifik mit den deutschen Kolonien. Bis 1885: Togo, Kamerun, Deutsch-Südwestafrika, Deutsch-Ostafrika und Teile Neuguineas. Um 1914 dazu Kiautschou in China und Inseln im Pazifik."
           en: "Map of Africa, Asia and the Pacific with the German colonies. By 1885: Togo, Cameroon, German South West Africa, German East Africa and parts of New Guinea. About 1914 also Kiautschou in China and islands in the Pacific."
@@ -119,7 +119,7 @@ blocks:
 
             **Später.** 1898 pachtete (mietete für lange Zeit) das Reich Kiautschou in China, 1899 kamen Inseln im Pazifik dazu. 1919, nach dem Ersten Weltkrieg, verlor das Reich im Vertrag von Versailles alle Kolonien.
 
-            **Die Menschen vor Ort.** Es gab zwar Verträge mit afrikanischen Anführern, aber sie waren oft unklar. Ob die Menschen unter deutscher Herrschaft leben wollten, fragte niemand.
+            **Die Menschen vor Ort.** Verträge mit afrikanischen Anführern waren oft unklar. Ob die Menschen unter deutscher Herrschaft leben wollten, fragte niemand.
 
             **Wie begründeten die Herrschenden das?** Das zeigen eine Rede Bismarcks im Reichstag, dem deutschen Parlament, und ein Schutzbrief: eine Urkunde, mit der Kaiser Wilhelm I. einer Gesellschaft „Schutz“ zusagte.
           en: |
@@ -129,7 +129,7 @@ blocks:
 
             **Later.** In 1898 the empire leased (rented for a long time) Kiautschou in China, and in 1899 islands in the Pacific were added. In 1919, after the First World War, the empire lost all its colonies in the Treaty of Versailles.
 
-            **The people there.** There were treaties with African leaders, but they were often unclear. Nobody asked whether the people wanted to live under German rule.
+            **The people there.** Treaties with African leaders were often unclear. Nobody asked whether the people wanted to live under German rule.
 
             **How did the rulers justify this?** This is shown by a speech by Bismarck in the Reichstag, the German parliament, and a letter of protection: a document in which Emperor Wilhelm I promised a society “protection”.
       # reading-text
@@ -214,7 +214,7 @@ blocks:
           de: "Farbige Landkarte von Afrika und Südeuropa mit Staatsgrenzen und roten Schiffslinien; unten links ein Dampfschiff auf stürmischer See."
           en: "Colour map of Africa and southern Europe with state borders and red shipping lines; at the bottom left a steamship on rough seas."
         caption:
-          de: "Diese Wandkarte von 1914 beantwortet die Frage: Wie sahen deutsche Händler und Reeder Afrika? Sie zeigt die Schiffslinien zwischen Hamburg und den Kolonien. Die Menschen, die dort lebten, sieht man nicht."
+          de: "Diese Wandkarte von 1914 beantwortet die Frage: Wie sahen deutsche Händler und Schiffseigner Afrika? Sie zeigt die Schiffslinien zwischen Hamburg und den Kolonien. Die Menschen, die dort lebten, sieht man nicht."
           en: "This wall map of 1914 answers the question: how did German traders and shipowners see Africa? It shows the shipping lines between Hamburg and the colonies. You do not see the people who lived there."
         source:
           {
@@ -373,12 +373,16 @@ blocks:
                 de: "Laut dem Text bat die Gesellschaft um den Schutz.",
                 en: "According to the text, the society asked for protection.",
               }
-          - text: { de: "Der Sultan von Sansibar für sein Reich", en: "The sultan of Zanzibar for his realm" }
+          - text:
+              {
+                de: "Der Kaufmann Adolf Lüderitz für sein Land an der Küste",
+                en: "The merchant Adolf Lüderitz for his land on the coast",
+              }
             correct: false
             info:
               {
-                de: "Laut dem Text liegen die Gebiete außerhalb des Reichs des Sultans.",
-                en: "According to the text, the areas lie outside the realm of the sultan.",
+                de: "Lüderitz kaufte Land im Südwesten Afrikas, nicht in Ostafrika.",
+                en: "Lüderitz bought land in the southwest of Africa, not in East Africa.",
               }
         explanation:
           de: "Der Schutzbrief zeigt nur, was die Gesellschaft und der Kaiser wollten, nicht die Sicht der Menschen vor Ort."
@@ -391,7 +395,7 @@ scope:
 
     Erwerb: Reichskanzler Bismarck, der Chef der Regierung, wollte zuerst keine Kolonien. Deutsche Kaufleute mit Geschäften in Übersee drängten ihn, weil sie den Schutz des Reichs wollten. Kaufleute erwarben zuerst Land und Verträge, dann stellte das Reich die Gebiete unter seine Herrschaft. Der Bremer Kaufmann Adolf Lüderitz kaufte 1883 Land an der Küste im Südwesten Afrikas, das Reich übernahm 1884 die Herrschaft darüber; 1884 folgten Togo und Kamerun, 1885 Deutsch-Ostafrika, wo die Gesellschaft von Carl Peters Land erworben hatte. Die Verträge mit afrikanischen Anführern waren oft unklar. Ob die Menschen vor Ort unter deutscher Herrschaft leben wollten, fragte niemand.
 
-    Quellen zur Begründung der Herrschaft: Bismarck sagte 1884 im Reichstag, dem deutschen Parlament, zum Reichsschutz für Kaufleute in Übersee Ja: Er konnte nicht voraussehen, ob es zweckmäßig sei, sah darin aber sicher eine Pflicht des Staates. Geschützt werden sollten die deutschen Kaufleute und ihre Geschäfte, nicht die Menschen vor Ort. Im Schutzbrief von 1885 bestätigte Kaiser Wilhelm I., dass die Vorsitzenden der Gesellschaft für deutsche Kolonisation um Schutz für ihre Erwerbungen in Ostafrika gebeten hatten und dass er die Oberhoheit (Herrschaft) angenommen und die Gebiete unter seinen Schutz gestellt hatte. Nicht die Herrscher vor Ort und nicht der Sultan von Sansibar baten darum. Beide Texte richteten sich an andere (Abgeordnete, Handelsgesellschaft), sollten die Herrschaft begründen und sagen nichts darüber, was die Menschen vor Ort wollten. Die Wortwahl einer Quelle verrät ihre Absicht. Eine Wandkarte von 1914 aus Hamburg zeigt Afrika aus der Sicht von Händlern und Reedern mit den Schiffslinien zu den Kolonien, die Bewohner sind darauf nicht zu sehen.
+    Quellen zur Begründung der Herrschaft: Bismarck sagte 1884 im Reichstag, dem deutschen Parlament, zum Reichsschutz für Kaufleute in Übersee Ja: Er konnte nicht voraussehen, ob es zweckmäßig sei, sah darin aber sicher eine Pflicht des Staates. Geschützt werden sollten die deutschen Kaufleute und ihre Geschäfte, nicht die Menschen vor Ort. Im Schutzbrief von 1885 bestätigte Kaiser Wilhelm I., dass die Vorsitzenden der Gesellschaft für deutsche Kolonisation um Schutz für ihre Erwerbungen in Ostafrika gebeten hatten und dass er die Oberhoheit (Herrschaft) angenommen und die Gebiete unter seinen Schutz gestellt hatte. Nicht die Herrscher vor Ort baten darum; Lüderitz kaufte Land im Südwesten, nicht in Ostafrika. Beide Texte richteten sich an andere (Abgeordnete, Handelsgesellschaft), sollten die Herrschaft begründen und sagen nichts darüber, was die Menschen vor Ort wollten. Die Wortwahl einer Quelle verrät ihre Absicht. Eine Wandkarte von 1914 aus Hamburg zeigt Afrika aus der Sicht von Händlern und Reedern mit den Schiffslinien zu den Kolonien, die Bewohner sind darauf nicht zu sehen.
   en: |
     Key question of the chapter: what did German colonial rule mean for the people there, and how do we deal with it today? European states had divided Africa and other areas among themselves. The German colonies existed from 1884 to 1919. “Protectorates” (“Schutzgebiete”) is the language of the colonial rulers, because their rule was meant to look like protection; so the word appears only in quotation marks. The chapter deals with violence, war and a genocide.
 
@@ -399,4 +403,4 @@ scope:
 
     Acquisition: Chancellor Bismarck, the head of the government, did not want colonies at first. German merchants doing business overseas pressed him, because they wanted the empire's protection. Merchants first acquired land and treaties, then the empire put the areas under its rule. The Bremen merchant Adolf Lüderitz bought land on the coast in the southwest of Africa in 1883, and the empire took over rule there in 1884; Togo and Cameroon followed in 1884, German East Africa in 1885, where the society of Carl Peters had acquired land. The treaties with African leaders were often unclear. Nobody asked whether the people there wanted to live under German rule.
 
-    Sources on how the rule was justified: in 1884 Bismarck said yes in the Reichstag, the German parliament, to the empire's protection for merchants overseas: he could not foresee whether it was expedient, but was certain it was a duty of the state. Those to be protected were the German merchants and their business, not the people who lived there. In the letter of protection of 1885 Emperor Wilhelm I confirmed that the chairmen of the Society for German Colonisation had asked for protection for their acquisitions in East Africa and that he had accepted sovereignty (rule) and placed the areas under his protection. Neither the local rulers nor the sultan of Zanzibar asked for it. Both texts were addressed to others (deputies, trading company), were meant to justify the rule and say nothing about what the people there wanted. The words of a source reveal its purpose. A wall map of 1914 from Hamburg shows Africa from the view of traders and shipowners, with shipping lines to the colonies; the inhabitants cannot be seen on it.
+    Sources on how the rule was justified: in 1884 Bismarck said yes in the Reichstag, the German parliament, to the empire's protection for merchants overseas: he could not foresee whether it was expedient, but was certain it was a duty of the state. Those to be protected were the German merchants and their business, not the people who lived there. In the letter of protection of 1885 Emperor Wilhelm I confirmed that the chairmen of the Society for German Colonisation had asked for protection for their acquisitions in East Africa and that he had accepted sovereignty (rule) and placed the areas under his protection. The local rulers did not ask for it; Lüderitz bought land in the southwest, not in East Africa. Both texts were addressed to others (deputies, trading company), were meant to justify the rule and say nothing about what the people there wanted. The words of a source reveal its purpose. A wall map of 1914 from Hamburg shows Africa from the view of traders and shipowners, with shipping lines to the colonies; the inhabitants cannot be seen on it.
