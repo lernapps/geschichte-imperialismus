@@ -10,13 +10,13 @@ blocks:
   - type: text
     text:
       de: |
-        Kannst du das schon? **Industrialisierung in Deutschland:** Ich kann erklären, wie die Industrialisierung in Deutschland ablief und welche Rolle die Eisenbahn und der Zollverein (ein Zusammenschluss deutscher Staaten ohne Zölle untereinander) dabei spielten. Fabriken stellten viel mehr Waren her als Handwerker. Dafür brauchten sie Rohstoffe und Käufer.
+        Kannst du das schon? **Industrialisierung in Deutschland:** Ich kann erklären, wie die Industrialisierung in Deutschland ablief. Ich weiß auch, warum die Eisenbahn und der Zollverein dabei wichtig waren: Die Eisenbahn brachte Waren schneller und billiger ans Ziel. Im Zollverein hatten sich deutsche Staaten zusammengeschlossen, um untereinander keine Zölle (Abgaben an der Grenze) zu verlangen. So ließen sich Waren leichter verkaufen. Fabriken stellten viel mehr Waren her als Handwerker. Deshalb brauchten sie viele Rohstoffe und viele Käufer.
 
-        **Liberalismus und Nationalismus:** Ich kann erklären, was Liberale (die Freiheit und Rechte wollten) und Nationale (die einen gemeinsamen Staat wollten) im 19. Jahrhundert forderten. Viele Menschen wollten einen eigenen Nationalstaat und waren stolz auf ihre Nation. Das Deutsche Reich entstand 1871.
+        **Liberalismus und Nationalismus:** Ich kann erklären, was Liberale und Nationale im 19. Jahrhundert forderten. Die Liberalen wollten Freiheit und Rechte, die Nationalen einen gemeinsamen Staat. Viele Menschen waren stolz auf ihre Nation und wollten deshalb einen eigenen Nationalstaat. Das Deutsche Reich entstand 1871.
       en: |
-        Can you do this already? **Industrialisation in Germany:** I can explain how industrialisation went in Germany and what role the railway and the customs union played. Factories made far more goods than craftspeople. They needed raw materials and buyers.
+        Can you do this already? **Industrialisation in Germany:** I can explain how industrialisation went in Germany. I also know why the railway and the customs union mattered: the railway carried goods faster and more cheaply. In the customs union, German states had joined together so that they charged each other no customs duties (fees at the border). This made goods easier to sell. Factories made far more goods than craftspeople. So they needed many raw materials and many buyers.
 
-        **Liberalism and nationalism:** I can explain what liberals and nationalists demanded in the 19th century. Many people wanted a nation state of their own and were proud of their nation. The German Empire was founded in 1871.
+        **Liberalism and nationalism:** I can explain what liberals and nationalists demanded in the 19th century. Liberals wanted freedom and rights, nationalists wanted one shared state. Many people were proud of their nation and therefore wanted a nation state of their own. The German Empire was founded in 1871.
   - type: self-test
     question:
       de: "Was brauchten Fabriken besonders dringend, um viele Waren herzustellen und zu verkaufen?"
@@ -29,14 +29,21 @@ blocks:
           }
         correct: true
         info:
-          { de: "Genau, das wird im Imperialismus wichtig.", en: "Exactly, and that becomes important in imperialism." }
+          {
+            de: "Genau. Das wird wichtig, wenn Staaten Kolonien erobern.",
+            en: "Exactly. This becomes important when states conquer colonies.",
+          }
       - text:
           {
             de: "Mehr Handwerker, die jede Ware einzeln von Hand herstellen",
             en: "More craftspeople who make each good by hand",
           }
         correct: false
-        info: { de: "Fabriken ersetzten viel Handarbeit.", en: "Factories replaced much handwork." }
+        info:
+          {
+            de: "Fabriken ersetzten viel Handarbeit durch Maschinen.",
+            en: "Factories replaced much handwork with machines.",
+          }
       - text:
           {
             de: "Weniger Eisenbahnen, damit Waren nicht so weit reisen",
@@ -50,7 +57,7 @@ blocks:
           }
     right:
       {
-        de: "Richtig. Rohstoffe und Märkte werden als Nächstes wichtig.",
-        en: "Right. The first page starts from this.",
+        de: "Richtig. Rohstoffe und Märkte werden in diesem Kapitel wichtig.",
+        en: "Right. Raw materials and markets matter in this chapter.",
       }
     wrong: { de: "Lies die Wiederholung noch einmal.", en: "Read the recap once more." }
