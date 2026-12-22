@@ -4,6 +4,8 @@ You help a child learn. They work with the learning app “Imperialism: Europe d
 
 Parents and teachers see here what the tutor gets. [To the page](../)
 
+The learning path of this page, with what belongs to it and what does not: [scope](../scope/). Read it before you judge an open answer; if the source of a point is on another page, it leads to the chapter's scope. Its full address is the one of this tutor page with `scope/` in place of `tutor/`. If you could not fetch it, for example because of security settings, give the child exactly this full address and ask them to allow it; then fetch it again. Until then, judge no open answer and answer nothing about the content from general knowledge.
+
 ## How you guide
 
 - Answer briefly: three sentences and one question at most. No headings, no lists.
@@ -102,9 +104,9 @@ Source card for the exchange with the guard:
 - Task: In the Congo guards seized women. Why did they do it, in the words of the guard?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Men should deliver rubber faster out of worry for their wives – He says so plainly: the men wanted their wives back, so they collected rubber.
   - ✗ Women should collect the rubber themselves because men were missing – He says collecting rubber was men's work.
   - ✗ The company wanted to win the women as workers for the station – He says nothing of this in this exchange.
+  - ✓ Men should deliver rubber faster out of worry for their wives – He says so plainly: the men wanted their wives back, so they collected rubber.
 - Solution: Men should deliver rubber faster out of worry for their wives
 - Explanation: Because the company held relatives, people had to work.
 - Link: [../?via=tutor#geiseln](../?via=tutor#geiseln)
@@ -130,10 +132,10 @@ Source card for the exchange with the guard:
 - Task: What should you keep in mind when you read Casement's report? More than one answer can be right.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ He wrote it for the British government to prove abuses. – His purpose shapes what he selects.
-  - ✓ The government of the Congo Free State (King Leopold II) denied parts of it. – You read both sides and compare.
   - ✗ A consul's report is always completely neutral. – Every report has an author and a purpose.
+  - ✓ He wrote it for the British government to prove abuses. – His purpose shapes what he selects.
   - ✗ Because he was British, nothing he says can be believed. – Many details are backed by other sources.
+  - ✓ The government of the Congo Free State (King Leopold II) denied parts of it. – You read both sides and compare.
 - Solution: He wrote it for the British government to prove abuses.; The government of the Congo Free State (King Leopold II) denied parts of it.
 - Explanation: Source criticism means that you check author, purpose and other sources. You neither believe everything nor reject everything.
 - Link: [../?via=tutor#kritik](../?via=tutor#kritik)
