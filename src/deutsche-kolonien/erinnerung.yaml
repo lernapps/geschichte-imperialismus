@@ -34,6 +34,7 @@ blocks:
             - { name: { de: Maji-Maji-Krieg, en: Maji Maji war }, jahr: 1905 }
           texte:
             massstab: { de: "Maßstab: die Neuzeit", en: "Scale: modern times" }
+            ausschnitt: { de: "Ausschnitt", en: "Close-up" }
             kaestchen: { de: "Maßstab: Epochen.", en: "Scale: periods." }
             satz:
               de: "Zeitstrahl der Neuzeit. Hervorgehoben sind die deutschen Kolonien von 1884 bis 1919. Davor liegen die Reichsgründung 1871 und der Wettlauf um die Welt."
